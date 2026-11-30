@@ -1,12 +1,12 @@
 {
- "coletado_em_utc": "2026-11-30T11:43:31",
+ "coletado_em_utc": "2026-11-30T18:59:55",
  "hoje": "2026-11-30",
  "cadernos": [
   {
    "dia": "2026-11-30",
    "caderno": "Parte I (Poder Executivo)",
    "arquivo": "rj/doerj/2026-11-30_parte-i-poder-executivo.txt",
-   "bytes_pdf": 5822210,
+   "bytes_pdf": 5822202,
    "chars": 729677,
    "itens_sumario": 163
   },
