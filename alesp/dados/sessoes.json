@@ -146,7 +146,7 @@
   "numero": 56,
   "situacao": "Convocada",
   "temIntegra": false,
-  "temMidias": false,
+  "temMidias": true,
   "temOrdemDoDia": false,
   "temPauta": false,
   "tipo": "Sessão Solene",
