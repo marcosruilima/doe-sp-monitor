@@ -1,7 +1,15 @@
 {
- "coletado_em": "2026-11-30T11:46:29.555644Z",
+ "coletado_em": "2026-11-30T19:13:31.704675Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "Pedágio da ponte Rio-Niterói vai ter aumento a partir desta terça-feira, 1º de dezembro",
+   "url": "https://extra.globo.com/rio/noticia/2026/11/pedagio-da-ponte-rio-niteroi-vai-ter-aumento-a-partir-desta-terca-feira-1o-de-dezembro.ghtml"
+  },
+  {
+   "titulo": "PM faz operação na Cidade de Deus e prende três; ação ocorre após cabeça humana e coroa de flores serem deixadas no 18º BPM",
+   "url": "https://extra.globo.com/rio/noticia/2026/11/pm-faz-operacao-na-cidade-de-deus-e-prende-tres-acao-ocorre-apos-cabeca-humana-e-coroa-de-flores-serem-deixadas-no-18o-bpm.ghtml"
+  },
   {
    "titulo": "Lei do ICMS deve ser sancionada nesta semana pelo governo do Rio",
    "url": "https://extra.globo.com/rio/noticia/2026/11/lei-do-icms-deve-ser-sancionada-nesta-semana-pelo-governo-do-rio.ghtml"
@@ -33,14 +41,6 @@
   {
    "titulo": "Vídeo: Prefeitura de Maricá desmonta presépio de Natal idealizada por Milton Cunha após críticas de moradores",
    "url": "https://extra.globo.com/rio/noticia/2026/11/prefeitura-de-marica-desmonta-presepio-de-natal-idealizada-por-milton-cunha-apos-criticas-de-moradores-estrutura-sera-refeita.ghtml"
-  },
-  {
-   "titulo": "Polícia prende homem suspeito de abusar sexualmente de cadela em Queimados",
-   "url": "https://extra.globo.com/rio/noticia/2026/11/policia-prende-homem-suspeito-de-abusar-sexualmente-de-cadela-em-queimados.ghtml"
-  },
-  {
-   "titulo": "Ex-governador Cláudio Castro passa a integrar defesa de Mumuzinho em disputa judicial milionária",
-   "url": "https://extra.globo.com/rio/noticia/2026/11/ex-governador-claudio-castro-passa-a-integrar-defesa-de-mumuzinho-em-disputa-judicial-milionaria.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
