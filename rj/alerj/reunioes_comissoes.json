@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-11-25",
-  "tipo": "1ª Reunião ORDINÁRIA",
-  "comissao": "Comissão de Ciência e Tecnologia",
-  "situacao": "",
-  "arquivo": "2026-11-25_comisso-de-cincia-e-tecnologia_15718b.txt"
- },
- {
-  "data": "2026-11-25",
-  "tipo": "24ª Reunião ORDINÁRIA",
-  "comissao": "Comissão de Constituição e Justiça",
-  "situacao": "",
-  "arquivo": "2026-11-25_comisso-de-constituio-e-justia_5aad4e.txt"
- },
- {
-  "data": "2026-11-25",
-  "tipo": "13ª Reunião EXTRAORDINÁRIA",
-  "comissao": "Comissão de Orçamento Finanças Fiscalização Financeira e Controle",
-  "situacao": "",
-  "arquivo": "2026-11-25_comisso-de-oramento-finanas-fiscalizao-f_7ee594.txt"
- },
- {
-  "data": "2026-11-26",
-  "tipo": "3ª Reunião EXTRAORDINÁRIA",
-  "comissao": "Comissão de Defesa dos Direitos Humanos e Cidadania",
-  "situacao": "",
-  "arquivo": "2026-11-26_comisso-de-defesa-dos-direitos-humanos-e_f08afd.txt"
- },
- {
-  "data": "2026-11-26",
-  "tipo": "7ª Reunião ORDINÁRIA",
-  "comissao": "Comissão de Normas Internas e Proposições Externas",
-  "situacao": "",
-  "arquivo": "2026-11-26_comisso-de-normas-internas-e-proposies-e_29c970.txt"
- },
- {
   "data": "2026-11-30",
   "tipo": "5ª Reunião EXTRAORDINÁRIA",
   "comissao": "Comissão de Emendas Constitucionais e Vetos",
@@ -42,11 +7,25 @@
   "arquivo": "2026-11-30_comisso-de-emendas-constitucionais-e-vet_4dd368.txt"
  },
  {
+  "data": "2026-12-01",
+  "tipo": "11ª Reunião EXTRAORDINÁRIA",
+  "comissao": "Comissão de Constituição e Justiça",
+  "situacao": "",
+  "arquivo": "2026-12-01_comisso-de-constituio-e-justia_fe922e.txt"
+ },
+ {
   "data": "2026-12-02",
   "tipo": "Audiência Pública",
   "comissao": "Comissão de Defesa do Meio Ambiente",
   "situacao": "",
   "arquivo": "2026-12-02_comisso-de-defesa-do-meio-ambiente_18ecd9.txt"
+ },
+ {
+  "data": "2026-12-03",
+  "tipo": "Audiência Pública",
+  "comissao": "Comissão de Defesa dos Direitos da Mulher",
+  "situacao": "",
+  "arquivo": "2026-12-03_comisso-de-defesa-dos-direitos-da-mulher_81ddcf.txt"
  },
  {
   "data": "2026-12-09",
