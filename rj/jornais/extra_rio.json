@@ -1,7 +1,15 @@
 {
- "coletado_em": "2026-12-01T12:49:01.562946Z",
+ "coletado_em": "2026-12-01T20:08:12.352387Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "Governo do Rio vai inaugurar duas unidades do Café do Trabalhador em Duque de Caxias",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/governo-do-rio-vai-inaugurar-duas-unidades-do-cafe-do-trabalhador-em-duque-de-caxias.ghtml"
+  },
+  {
+   "titulo": "Praia, boteco, 'sofisticação sem esforço' e improviso: 'estilo carioca de ser' vira patrimônio cultural imaterial do Rio",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/praia-boteco-sofisticacao-sem-esforco-e-improviso-estilo-carioca-de-ser-vira-patrimonio-cultural-imaterial-do-rio.ghtml"
+  },
   {
    "titulo": "Operação Asfixia: ação contra o Comando Vermelho na Região Serrana tem 10 presos",
    "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/operacao-asixia-acao-contra-o-comando-vermelho-na-regiao-serrana-tem-10-presos.ghtml"
@@ -33,14 +41,6 @@
   {
    "titulo": "Presidentes das escolas votam proposta para acabar com o rebaixamento no próximo carnaval",
    "url": "https://extra.globo.com/famosos/noticia/2026/12/presidentes-das-escolas-votam-proposta-para-acabar-com-o-rebaixamento-no-proximo-carnaval.ghtml"
-  },
-  {
-   "titulo": "Suspeito de participação em execução de bombeiro e de estudante tem prisão mantida em audiência de custódia",
-   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/suspeito-de-participacao-em-execucao-de-bombeiro-e-de-estudante-tem-prisao-mantida-em-audiencia-de-custodia.ghtml"
-  },
-  {
-   "titulo": "Policial civil foragido é preso pela PF no Galeão ao desembarcar de voo vindo de Miami",
-   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/11/policial-civil-foragido-e-preso-pela-pf-no-galeao-ao-desembarcar-de-voo-vindo-de-miami.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
