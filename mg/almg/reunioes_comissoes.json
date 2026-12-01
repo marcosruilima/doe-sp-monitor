@@ -175,6 +175,16 @@
  {
   "data": "2026-12-01",
   "idTipo": "2",
+  "idCom": "5",
+  "dia": "01",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "15:00",
+  "arquivo": "mg/almg/pautas/2026-12-01_1500_comissao_com5_tipo2.txt"
+ },
+ {
+  "data": "2026-12-01",
+  "idTipo": "2",
   "idCom": "1075",
   "dia": "01",
   "mes": "12",
@@ -244,6 +254,26 @@
  },
  {
   "data": "2026-12-02",
+  "idTipo": "1",
+  "idCom": "800",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "10:00",
+  "arquivo": "mg/almg/pautas/2026-12-02_1000_comissao_com800_tipo1.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "1",
+  "idCom": "1076",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "10:00",
+  "arquivo": "mg/almg/pautas/2026-12-02_1000_comissao_com1076_tipo1.txt"
+ },
+ {
+  "data": "2026-12-02",
   "idTipo": "2",
   "idCom": "675",
   "dia": "02",
@@ -274,6 +304,86 @@
  },
  {
   "data": "2026-12-02",
+  "idTipo": "1",
+  "idCom": "10",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "10:30",
+  "arquivo": "mg/almg/pautas/2026-12-02_1030_comissao_com10_tipo1.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "1",
+  "idCom": "489",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "13:30",
+  "arquivo": "mg/almg/pautas/2026-12-02_1330_comissao_com489_tipo1.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "2",
+  "idCom": "1077",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "13:30",
+  "arquivo": "mg/almg/pautas/2026-12-02_1330_comissao_com1077_tipo2.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "2",
+  "idCom": "1075",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "13:45",
+  "arquivo": "mg/almg/pautas/2026-12-02_1345_comissao_com1075_tipo2.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "2",
+  "idCom": "10",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "13:45",
+  "arquivo": "mg/almg/pautas/2026-12-02_1345_comissao_com10_tipo2.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "2",
+  "idCom": "1132",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "13:50",
+  "arquivo": "mg/almg/pautas/2026-12-02_1350_comissao_com1132_tipo2.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "2",
+  "idCom": "1132",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "14:00",
+  "arquivo": "mg/almg/pautas/2026-12-02_1400_comissao_com1132_tipo2.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "2",
+  "idCom": "1261",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "14:00",
+  "arquivo": "mg/almg/pautas/2026-12-02_1400_comissao_com1261_tipo2.txt"
+ },
+ {
+  "data": "2026-12-02",
   "idTipo": "2",
   "idCom": "508",
   "dia": "02",
@@ -281,6 +391,46 @@
   "ano": "2026",
   "hr": "14:15",
   "arquivo": "mg/almg/pautas/2026-12-02_1415_comissao_com508_tipo2.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "1",
+  "idCom": "13",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "14:15",
+  "arquivo": "mg/almg/pautas/2026-12-02_1415_comissao_com13_tipo1.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "2",
+  "idCom": "1261",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "14:15",
+  "arquivo": "mg/almg/pautas/2026-12-02_1415_comissao_com1261_tipo2.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "1",
+  "idCom": "850",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "15:00",
+  "arquivo": "mg/almg/pautas/2026-12-02_1500_comissao_com850_tipo1.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "1",
+  "idCom": "959",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "15:00",
+  "arquivo": "mg/almg/pautas/2026-12-02_1500_comissao_com959_tipo1.txt"
  },
  {
   "data": "2026-12-02",
@@ -295,12 +445,32 @@
  {
   "data": "2026-12-02",
   "idTipo": "2",
+  "idCom": "799",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "15:30",
+  "arquivo": "mg/almg/pautas/2026-12-02_1530_comissao_com799_tipo2.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "2",
   "idCom": "675",
   "dia": "02",
   "mes": "12",
   "ano": "2026",
   "hr": "16:00",
   "arquivo": "mg/almg/pautas/2026-12-02_1600_comissao_com675_tipo2.txt"
+ },
+ {
+  "data": "2026-12-02",
+  "idTipo": "1",
+  "idCom": "585",
+  "dia": "02",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "16:00",
+  "arquivo": "mg/almg/pautas/2026-12-02_1600_comissao_com585_tipo1.txt"
  },
  {
   "data": "2026-12-03",
@@ -321,6 +491,16 @@
   "ano": "2026",
   "hr": "10:00",
   "arquivo": "mg/almg/pautas/2026-12-03_1000_comissao_com8_tipo2.txt"
+ },
+ {
+  "data": "2026-12-03",
+  "idTipo": "1",
+  "idCom": "1261",
+  "dia": "03",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "10:00",
+  "arquivo": "mg/almg/pautas/2026-12-03_1000_comissao_com1261_tipo1.txt"
  },
  {
   "data": "2026-12-03",
@@ -361,6 +541,36 @@
   "ano": "2026",
   "hr": "16:00",
   "arquivo": "mg/almg/pautas/2026-12-03_1600_comissao_com799_tipo2.txt"
+ },
+ {
+  "data": "2026-12-09",
+  "idTipo": "2",
+  "idCom": "1261",
+  "dia": "09",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "14:00",
+  "arquivo": "mg/almg/pautas/2026-12-09_1400_comissao_com1261_tipo2.txt"
+ },
+ {
+  "data": "2026-12-09",
+  "idTipo": "2",
+  "idCom": "1261",
+  "dia": "09",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "14:15",
+  "arquivo": "mg/almg/pautas/2026-12-09_1415_comissao_com1261_tipo2.txt"
+ },
+ {
+  "data": "2026-12-10",
+  "idTipo": "2",
+  "idCom": "489",
+  "dia": "10",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "13:00",
+  "arquivo": "mg/almg/pautas/2026-12-10_1300_comissao_com489_tipo2.txt"
  },
  {
   "data": "2026-12-11",

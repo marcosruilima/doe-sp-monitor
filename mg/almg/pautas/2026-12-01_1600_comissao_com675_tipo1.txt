@@ -232,6 +232,7 @@ PL Projeto de Lei 2038/2020
  Declara de utilidade pública a Associação Santuário Ponto de Luz, com sede no Município de Guidoval.
  Autoria:
  Dep. Tito Torres
+ Situação: Parecer pela aprovação.
  Relatoria: Dep. Mauro Tramonte
 PL Projeto de Lei 3007/2024
  PL
@@ -242,6 +243,7 @@ PL Projeto de Lei 3007/2024
  Declara de utilidade pública o Centro Cultural Casa do Teatro, com sede no Município de Conselheiro Lafaiete.
  Autoria:
  Dep. Luizinho
+ Situação: Parecer pela aprovação.
  Relatoria: Dep. Professor Cleiton
 PL Projeto de Lei 4535/2025
  PL
@@ -252,6 +254,7 @@ PL Projeto de Lei 4535/2025
  Declara de utilidade pública a Associação de Folias de Reis de Patrocínio, com sede no Município de Patrocínio.
  Autoria:
  Dep. Maria Clara Marra
+ Situação: Parecer pela aprovação.
  Relatoria: Dep. Professor Cleiton
 PL Projeto de Lei 5614/2026
  PL
@@ -262,6 +265,7 @@ PL Projeto de Lei 5614/2026
  Declara de utilidade pública a Associação Vocales Brasil, com sede no Município de Itajubá.
  Autoria:
  Dep. Ana Paula Siqueira
+ Situação: Parecer pela aprovação.
  Relatoria: Dep. Professor Cleiton
 PL Projeto de Lei 5860/2026
  PL
@@ -272,6 +276,7 @@ PL Projeto de Lei 5860/2026
  Declara de utilidade pública a Corporação Musical Lira Amigos de Bambuí, com sede no Município de Bambuí.
  Autoria:
  Dep. Zé Guilherme
+ Situação: Parecer pela aprovação.
  Relatoria: Dep. Professor Cleiton
 PL Projeto de Lei 5958/2026
  PL
@@ -282,6 +287,7 @@ PL Projeto de Lei 5958/2026
  Declara de utilidade pública a Corporação Musical Santa Cecília, com sede no Município de Ipatinga.
  Autoria:
  Dep. Celinho Sintrocel
+ Situação: Parecer pela aprovação.
  Relatoria: Dep. Professor Cleiton
 PL Projeto de Lei 6073/2026
  PL
@@ -292,6 +298,7 @@ PL Projeto de Lei 6073/2026
  Declara de utilidade pública a Associação de Desenvolvimento Cultural Arte Miúda, com sede no Município de Diamantina.
  Autoria:
  Dep. Arnaldo Silva
+ Situação: Parecer pela aprovação.
  Relatoria: Dep. Professor Cleiton
 PL Projeto de Lei 6069/2026
  PL
@@ -302,6 +309,7 @@ PL Projeto de Lei 6069/2026
  Declara de utilidade pública a Associação de Capoeira Nova Visão, com sede no Município de Varginha.
  Autoria:
  Dep. Luizinho
+ Situação: Parecer pela aprovação.
  Relatoria: Dep. Professor Cleiton
 3ª Fase
 Recebimento, discussão e votação de proposições da comissão
