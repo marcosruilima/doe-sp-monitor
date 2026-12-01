@@ -1,7 +1,15 @@
 {
- "coletado_em": "2026-12-01T11:51:28.899926Z",
+ "coletado_em": "2026-12-01T12:49:01.562946Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "Operação Asfixia: ação contra o Comando Vermelho na Região Serrana tem 10 presos",
+   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/operacao-asixia-acao-contra-o-comando-vermelho-na-regiao-serrana-tem-10-presos.ghtml"
+  },
+  {
+   "titulo": "Andaraí tem tiroteio durante operação policial",
+   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/andarai-tem-tiroteio-durante-operacao-policial.ghtml"
+  },
   {
    "titulo": "'Quanto mais tentam, pior fica': secretário diz que PM não vai recuar após cabeça e coroas de flores serem deixadas em batalhão",
    "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/quanto-mais-tentam-pior-fica-secretario-diz-que-pm-nao-vai-recuar-apos-cabeca-e-coroas-de-flores-serem-deixadas-em-batalhao.ghtml"
@@ -33,14 +41,6 @@
   {
    "titulo": "Policial civil foragido é preso pela PF no Galeão ao desembarcar de voo vindo de Miami",
    "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/11/policial-civil-foragido-e-preso-pela-pf-no-galeao-ao-desembarcar-de-voo-vindo-de-miami.ghtml"
-  },
-  {
-   "titulo": "Obra reforça fornecimento de energia para 1,14 milhão de clientes de São Gonçalo, Niterói e Magé",
-   "url": "https://extra.globo.com/rio/noticia/2026/11/obra-reforca-fornecimento-de-energia-para-114-milhao-de-clientes-de-sao-goncalo-niteroi-e-mage.ghtml"
-  },
-  {
-   "titulo": "Paes apresenta ao TSE parecer de ex-ministro do STF que defende segundo turno na eleição ao governo do Rio",
-   "url": "https://extra.globo.com/politica/noticia/2026/11/paes-apresenta-ao-tse-parecer-de-ex-ministro-do-stf-que-defende-segundo-turno-na-eleicao-ao-governo-do-rio.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
