@@ -11,6 +11,37 @@
   "descricao": "REUNIÃO DE PAUTA",
   "documentosReuniao": [
    {
+    "ano": 2026,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "O",
+    "colegiados": null,
+    "descricao": "Ata de Reunião de Comissão nº 7/2026",
+    "dtDocumento": "2026-11-24",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000025771,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000067,
+    "idSessao": null,
+    "idTipoDocumento": 37,
+    "interessados": null,
+    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/11/24/310000025771.html",
+    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/11/24/310000025771_cv.pdf",
+    "nomeTipoSessaoReuniao": "Ordinária",
+    "numero": 7,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "Ata da 6ª Reunião Ordinária da CFOP. Em 24/11/2026 às 14:00",
+    "tipo": "Ata de Reunião de Comissão",
+    "txNomeArq": "310000025771.html",
+    "txNomePDF": "310000025771_cv.pdf",
+    "txPath": "/docs/2026/11/24/",
+    "urlDocumento": null
+   },
+   {
     "ano": null,
     "apoiadores": null,
     "arquivos": null,
@@ -321,6 +352,37 @@
   "descricao": "REUNIÃO DE PAUTA",
   "documentosReuniao": [
    {
+    "ano": null,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "O",
+    "colegiados": null,
+    "descricao": "Áudio de Reunião de Comissão",
+    "dtDocumento": "2026-12-01",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000026352,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000071,
+    "idSessao": null,
+    "idTipoDocumento": 20014,
+    "interessados": null,
+    "linkArquivo": "https://www3.al.sp.gov.br/legis/docs/audio/2026/12/1/310000026352.mp3",
+    "linkArquivoPDF": null,
+    "nomeTipoSessaoReuniao": "Ordinária",
+    "numero": null,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "Comissão de Finanças, Orçamento e Planejamento (13:25)",
+    "tipo": "Áudio de Reunião de Comissão",
+    "txNomeArq": "310000026352.mp3",
+    "txNomePDF": null,
+    "txPath": "/docs/audio/2026/12/1/",
+    "urlDocumento": null
+   },
+   {
     "ano": 2026,
     "apoiadores": null,
     "arquivos": null,
@@ -395,8 +457,8 @@
   "presidente": null,
   "solicitante": "Comissão de Finanças, Orçamento e Planejamento",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 3,
+   "txNome": "Realizada"
   },
   "tipoConvocacao": "Ordinária",
   "tituloReuniao": "Reunião de Pauta",
@@ -411,7 +473,7 @@
     "tipo": null
    }
   ],
-  "descricao": "REUNIÃO DE PAUTA",
+  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
   "documentosReuniao": [
    {
     "ano": 2026,
@@ -488,11 +550,11 @@
   "presidente": null,
   "solicitante": "Comissão de Defesa dos Direitos do Consumidor",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 6,
+   "txNome": "Sem Quórum"
   },
   "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta",
+  "tituloReuniao": "Reunião de Pauta sem Quorum",
   "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos de interesse da Comissão."
  },
  {
@@ -504,7 +566,7 @@
     "tipo": null
    }
   ],
-  "descricao": "REUNIÃO DE PAUTA",
+  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
   "documentosReuniao": [
    {
     "ano": 2026,
@@ -581,11 +643,11 @@
   "presidente": null,
   "solicitante": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 6,
+   "txNome": "Sem Quórum"
   },
   "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta",
+  "tituloReuniao": "Reunião de Pauta sem Quorum",
   "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos de interesse da Comissão."
  },
  {
