@@ -1,23 +1,6 @@
 [
  {
   "descricao": null,
-  "dtFim": "2026-11-23T14:15",
-  "dtInicio": "2026-11-23T14:06",
-  "dtPublicacao": null,
-  "ementa": "Assume a Presidência e abre a sessão às 14h06min. Repudia o ataque da Secretaria Estadual de Educação contra os direitos e a dignidade do Magistério estadual. Critica projetos de lei, em tramitação no Congresso Nacional, que prejudicam os compositores brasileiros. Convoca os Srs. Deputados para a sessão ordinária do dia 24/11, à hora regimental, com Ordem do Dia. Levanta a sessão às 14h15min.",
-  "flDeliberativa": "N",
-  "id": 24210,
-  "numero": 176,
-  "situacao": "Levantada",
-  "temIntegra": true,
-  "temMidias": true,
-  "temOrdemDoDia": false,
-  "temPauta": true,
-  "tipo": "Sessão Ordinária",
-  "titulo": "176ª Sessão Ordinária"
- },
- {
-  "descricao": null,
   "dtFim": "2026-11-24T16:36",
   "dtInicio": "2026-11-24T14:00",
   "dtPublicacao": null,
@@ -180,7 +163,7 @@
   "numero": 57,
   "situacao": "Convocada",
   "temIntegra": false,
-  "temMidias": false,
+  "temMidias": true,
   "temOrdemDoDia": false,
   "temPauta": false,
   "tipo": "Sessão Solene",
@@ -198,7 +181,7 @@
   "situacao": "Convocada",
   "temIntegra": false,
   "temMidias": false,
-  "temOrdemDoDia": false,
+  "temOrdemDoDia": true,
   "temPauta": true,
   "tipo": "Sessão Ordinária",
   "titulo": "182ª Sessão Ordinária"
