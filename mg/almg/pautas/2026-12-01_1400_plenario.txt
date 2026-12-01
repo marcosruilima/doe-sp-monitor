@@ -1,0 +1,212 @@
+URL: https://www.almg.gov.br/atividade-parlamentar/plenario/reuniao/?dia=01&mes=12&ano=2026&hr=14:00
+
+41ª Reunião Ordinária de Plenário - 01/12/2026 14:00 - Assembleia Legislativa de Minas Gerais
+ Compartilhar
+ Compartilhar via apps
+ Compartilhar por e-mail
+ Imprimir
+ Compartilhar
+ Whatsapp
+ Telegram
+ Facebook
+ X (Antigo Twitter)
+ Email
+ {"type":"br.gov.almg.sipub.modelo.plenario.DetalheEstruturadoReuniaoPlenarioSipub","reuniao":{"id":8616,"data":"2026-12-01T00:00:00.000-03:00","hora":"14:00","numero":41,"tipo":{"id":1,"descricao":"ORDINÁRIA","idCategoria":0},"descricao":"41ª Reunião Ordinária de Plenário","pautaCompleta":true,"resultadoCompleto":false,"situacao":{"codigo":"AGENDADA","descricao":"Agendada"},"reuniaoDesconvocada":false},"primeiraParte":{"titulo":"1ª Parte","descricao":"","primeiraFase":{"titulo":"1ª Fase","descricao":"Expediente","itens":["Leitura e aprovação da ata anterior","Leitura da correspondência"]},"segundaFase":{"titulo":"2ª Fase","descricao":"Grande Expediente","itens":["Apresentação de proposições e oradores inscritos"]}},"segundaParte":{"titulo":"2ª Parte","descricao":"Ordem do Dia","primeiraFase":{"titulo":"1ª Fase","descricao":"","comunicacoesAtosPresidencia":{"titulo":"Comunicações e atos da presidência"},"apreciacoes":{"titulo":"Apreciação de pareceres, requerimentos e indicações"}},"terceiraFase":{"titulo":"3ª Fase","descricao":"","pareceresRedacaoFinal":{"titulo":"Pareceres de redação final"}},"segundaFase":{"titulo":"2ª Fase","descricao":"","ordemDoDia":[{"ordem":1,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":1,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":244831,"tipo":{"id":2,"descricao":"Projeto de Lei Complementar","idCategoria":0,"sigla":"PLC"},"numero":96,"ano":2026,"ementaOuAssunto":"Dispõe sobre o regime de trabalho dos servidores plantonistas da saúde, mediante o estabelecimento de jornadas semanais, escalas de plantão e critérios de apuração mensal da carga horária, no âmbito da Fundação Hospitalar do Estado de Minas Gerais e do Instituto de Previdência dos Servidores do Estado.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":28870,"nome":"Deputado Lucas Lasmar"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça concluiu pela constitucionalidade do projeto."},{"sequencia":2,"textoTramitacao":"As Comissões do Trabalho, de Administração Pública e de Fiscalização Financeira opinaram pela aprovação do projeto."},{"sequencia":3,"textoTramitacao":"Emendado em Plenário, voltou o projeto à Comissão de Administração Pública, que opina pela aprovação da Emenda nº 1."}]},{"ordem":2,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":2,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":227357,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":3317,"ano":2025,"ementaOuAssunto":"Reconhece como de relevante interesse cultural do Estado a Rota Turística do Queijo Minas Artesanal.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":18857,"nome":"Deputado Bosco"}]},"descricao":"Votação - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Cultura opina pela aprovação do projeto na forma do vencido em 1º turno."}]},{"ordem":3,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":3,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":243440,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":5180,"ano":2026,"ementaOuAssunto":"Dispõe sobre a desafetação do trecho de rodovia que especifica e autoriza o Poder Executivo a doar ao Município de Tocantins a área correspondente.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":22607,"nome":"Deputado Roberto Andrade"}]},"descricao":"Votação - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto na forma do vencido em 1º turno."}]},{"ordem":4,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":4,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":205467,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":790,"ano":2023,"ementaOuAssunto":"Autoriza o Poder Executivo a doar ao Município de Vespasiano o imóvel que especifica.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":18022,"nome":"Deputada Nayara Rocha"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto com a Emenda nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto com a Emenda nº 1, da Comissão de Justiça."}]},{"ordem":5,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":5,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":209382,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":1291,"ano":2023,"ementaOuAssunto":"Dispõe sobre a valorização dos produtos artesanais do Estado em eventos com apoio financeiro do governo do Estado.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":22581,"nome":"Deputado Doutor Jean Freire"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta, e pela rejeição do Substitutivo nº 1, da Comissão de Justiça."}]},{"ordem":6,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":6,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":241593,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":4889,"ano":2025,"ementaOuAssunto":"Reconhece como de relevante interesse cultural do Estado a Festa do Capelinhense Ausente, realizada no Município de Capelinha.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":28879,"nome":"Deputado Zé Laviola"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto."},{"sequencia":2,"textoTramitacao":"A Comissão de Cultura opina pela aprovação do projeto."}]},{"ordem":7,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":7,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":242587,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":4984,"ano":2025,"ementaOuAssunto":"Reconhece como de relevante interesse cultural do Estado o Grupo Mundo Cênico, do Município de Perdões.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":26119,"nome":"Deputado Professor Cleiton"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto."},{"sequencia":2,"textoTramitacao":"A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta."}]},{"ordem":8,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":8,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":245567,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":5482,"ano":2026,"ementaOuAssunto":"Reconhece como de relevante interesse social, cultural e econômico do Estado a Festa da Mandioca, realizada anualmente no Município de Padre Carvalho.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":11307,"nome":"Deputado Ricardo Campos"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta."}]},{"ordem":9,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":9,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":248431,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":5799,"ano":2026,"ementaOuAssunto":"Autoriza o Poder Executivo a doar ao Município de Mariana o imóvel que especifica.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":22521,"nome":"Deputado Noraldino Júnior"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto com a Emenda nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto com a Emenda nº 1, da Comissão de Justiça."}]},{"ordem":10,"turno":{"codigo":0,"descricao":"Turno Único"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":10,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":251701,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":6177,"ano":2026,"ementaOuAssunto":"Autoriza a abertura de crédito suplementar ao Orçamento Fiscal do Estado em favor da unidade orçamentária Procuradoria-Geral de Justiça.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"nome":"Governador do Estado"}]},"descricao":"Discussão - Turno Único","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Fiscalização Financeira opina pela aprovação do projeto."}]},{"ordem":11,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":11,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":188293,"tipo":{"id":2,"descricao":"Projeto de Lei Complementar","idCategoria":0,"sigla":"PLC"},"numero":63,"ano":2021,"ementaOuAssunto":"Acrescenta ao inciso III do art. 48 da Lei Complementar nº 102, de 17 de janeiro de 2008, a alínea \"f\" e o parágrafo único.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":22514,"nome":"Deputado Arnaldo Silva"}]},"descricao":"Discussão - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Saúde opina pela aprovação do projeto na forma do vencido em 1º turno."}]},{"ordem":12,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":12,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":173021,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":1077,"ano":2019,"ementaOuAssunto":"Declara como patrimônio histórico e cultural do Estado a Rota Nhá Chica - Caminho das Virtudes.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":9655,"nome":"Deputado Dalmo Ribeiro"}]},"descricao":"Discussão - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno."}]},{"ordem":13,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":13,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":252033,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":6219,"ano":2026,"ementaOuAssunto":"Institui a Política Tarifária do Transporte Público Coletivo Metropolitano da Região Metropolitana de Belo Horizonte e dá outras providências.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"nome":"Governador do Estado"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto."},{"sequencia":2,"textoTramitacao":"A Comissão de Transporte opina pela aprovação do projeto com a Emenda nº 1, que apresenta."},{"sequencia":3,"textoTramitacao":"A Comissão de Fiscalização Financeira opina pela aprovação do projeto com a Emenda nº 1, da Comissão de Transporte."}]},{"ordem":14,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":14,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":252034,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":6220,"ano":2026,"ementaOuAssunto":"Autoriza o Poder Executivo a conceder garantias e contragarantias à repactuação, a ser efetuada pela Companhia de Habitação do Estado de Minas Gerais, de dívidas decorrentes de financiamentos obtidos com recursos do FGTS, nos termos do art. 13 da Lei Complementar Federal nº 156, de 28 de dezembro de 2016.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"nome":"Governador do Estado"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto."},{"sequencia":2,"textoTramitacao":"A Comissão de Fiscalização Financeira opina pela aprovação do projeto."}]}]}},"hashAtualizacao":2104347511,"_Id":"6b0de669a1777e42a05a0e28","_id":"6b0de669a1777e42a05a0e28"}
+ 01/12/2026 às 14:00
+ Plenário
+ 41ª Reunião Ordinária
+ 1ª Parte
+1ª Fase
+ Expediente
+Leitura e aprovação da ata anterior
+Leitura da correspondência
+2ª Fase
+ Grande Expediente
+Apresentação de proposições e oradores inscritos
+ 2ª Parte - Ordem do Dia
+1ª Fase
+ Comunicações e atos da presidência, apreciação de pareceres, requerimentos e indicações
+Comunicações e atos da presidência
+Apreciação de pareceres, requerimentos e indicações
+2ª Fase
+ Discussão e votação de propostas de emenda à Constituição, vetos e projetos
+PLC Projeto de Lei Complementar 96/2026
+ PLC
+ 96/2026
+ Projeto de Lei Complementar
+ Votação - 
+ 1º Turno
+ Ementa:
+ Dispõe sobre o regime de trabalho dos servidores plantonistas da saúde, mediante o estabelecimento de jornadas semanais, escalas de plantão e critérios de apuração mensal da carga horária, no âmbito da Fundação Hospitalar do Estado de Minas Gerais e do Instituto de Previdência dos Servidores do Estado.
+ Autoria:
+ Deputado Lucas Lasmar
+ Situação:
+A Comissão de Justiça concluiu pela constitucionalidade do projeto.
+As Comissões do Trabalho, de Administração Pública e de Fiscalização Financeira opinaram pela aprovação do projeto.
+Emendado em Plenário, voltou o projeto à Comissão de Administração Pública, que opina pela aprovação da Emenda nº 1.
+PL Projeto de Lei 3317/2025
+ PL
+ 3317/2025
+ Projeto de Lei
+ Votação - 
+ 2º Turno
+ Ementa:
+ Reconhece como de relevante interesse cultural do Estado a Rota Turística do Queijo Minas Artesanal.
+ Autoria:
+ Deputado Bosco
+ Situação:
+A Comissão de Cultura opina pela aprovação do projeto na forma do vencido em 1º turno.
+PL Projeto de Lei 5180/2026
+ PL
+ 5180/2026
+ Projeto de Lei
+ Votação - 
+ 2º Turno
+ Ementa:
+ Dispõe sobre a desafetação do trecho de rodovia que especifica e autoriza o Poder Executivo a doar ao Município de Tocantins a área correspondente.
+ Autoria:
+ Deputado Roberto Andrade
+ Situação:
+A Comissão de Administração Pública opina pela aprovação do projeto na forma do vencido em 1º turno.
+PL Projeto de Lei 790/2023
+ PL
+ 790/2023
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Autoriza o Poder Executivo a doar ao Município de Vespasiano o imóvel que especifica.
+ Autoria:
+ Deputada Nayara Rocha
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto com a Emenda nº 1, que apresenta.
+A Comissão de Administração Pública opina pela aprovação do projeto com a Emenda nº 1, da Comissão de Justiça.
+PL Projeto de Lei 1291/2023
+ PL
+ 1291/2023
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Dispõe sobre a valorização dos produtos artesanais do Estado em eventos com apoio financeiro do governo do Estado.
+ Autoria:
+ Deputado Doutor Jean Freire
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta.
+A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta, e pela rejeição do Substitutivo nº 1, da Comissão de Justiça.
+PL Projeto de Lei 4889/2025
+ PL
+ 4889/2025
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Reconhece como de relevante interesse cultural do Estado a Festa do Capelinhense Ausente, realizada no Município de Capelinha.
+ Autoria:
+ Deputado Zé Laviola
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto.
+A Comissão de Cultura opina pela aprovação do projeto.
+PL Projeto de Lei 4984/2025
+ PL
+ 4984/2025
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Reconhece como de relevante interesse cultural do Estado o Grupo Mundo Cênico, do Município de Perdões.
+ Autoria:
+ Deputado Professor Cleiton
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto.
+A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta.
+PL Projeto de Lei 5482/2026
+ PL
+ 5482/2026
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Reconhece como de relevante interesse social, cultural e econômico do Estado a Festa da Mandioca, realizada anualmente no Município de Padre Carvalho.
+ Autoria:
+ Deputado Ricardo Campos
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta.
+A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta.
+PL Projeto de Lei 5799/2026
+ PL
+ 5799/2026
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Autoriza o Poder Executivo a doar ao Município de Mariana o imóvel que especifica.
+ Autoria:
+ Deputado Noraldino Júnior
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto com a Emenda nº 1, que apresenta.
+A Comissão de Administração Pública opina pela aprovação do projeto com a Emenda nº 1, da Comissão de Justiça.
+PL Projeto de Lei 6177/2026
+ PL
+ 6177/2026
+ Projeto de Lei
+ Discussão - 
+ Turno Único
+ Ementa:
+ Autoriza a abertura de crédito suplementar ao Orçamento Fiscal do Estado em favor da unidade orçamentária Procuradoria-Geral de Justiça.
+ Autoria:
+ Governador do Estado
+ Situação:
+A Comissão de Fiscalização Financeira opina pela aprovação do projeto.
+PLC Projeto de Lei Complementar 63/2021
+ PLC
+ 63/2021
+ Projeto de Lei Complementar
+ Discussão - 
+ 2º Turno
+ Ementa:
+ Acrescenta ao inciso III do art. 48 da Lei Complementar nº 102, de 17 de janeiro de 2008, a alínea "f" e o parágrafo único.
+ Autoria:
+ Deputado Arnaldo Silva
+ Situação:
+A Comissão de Saúde opina pela aprovação do projeto na forma do vencido em 1º turno.
+PL Projeto de Lei 1077/2019
+ PL
+ 1077/2019
+ Projeto de Lei
+ Discussão - 
+ 2º Turno
+ Ementa:
+ Declara como patrimônio histórico e cultural do Estado a Rota Nhá Chica - Caminho das Virtudes.
+ Autoria:
+ Deputado Dalmo Ribeiro
+ Situação:
+A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno.
+PL Projeto de Lei 6219/2026
+ PL
+ 6219/2026
+ Projeto de Lei
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Institui a Política Tarifária do Transporte Público Coletivo Metropolitano da Região Metropolitana de Belo Horizonte e dá outras providências.
+ Autoria:
+ Governador do Estado
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto.
+A Comissão de Transporte opina pela aprovação do projeto com a Emenda nº 1, que apresenta.
+A Comissão de Fiscalização Financeira opina pela aprovação do projeto com a Emenda nº 1, da Comissão de Transporte.
+PL Projeto de Lei 6220/2026
+ PL
+ 6220/2026
+ Projeto de Lei
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Autoriza o Poder Executivo a conceder garantias e contragarantias à repactuação, a ser efetuada pela Companhia de Habitação do Estado de Minas Gerais, de dívidas decorrentes de financiamentos obtidos com recursos do FGTS, nos termos do art. 13 da Lei Complementar Federal nº 156, de 28 de dezembro de 2016.
+ Autoria:
+ Governador do Estado
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto.
+A Comissão de Fiscalização Financeira opina pela aprovação do projeto.
+3ª Fase - Pareceres de redação final
