@@ -1,7 +1,11 @@
 {
- "coletado_em": "2026-12-02T11:52:12.624372Z",
+ "coletado_em": "2026-12-02T12:48:49.606696Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "Dia Nacional do Samba: parentes de bambas lutam para preservar a memória do gênero musical que é a cara do Rio",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/dia-nacional-do-samba-parentes-de-bambas-lutam-para-preservar-a-memoria-do-genero-musical-que-e-a-cara-do-rio.ghtml"
+  },
   {
    "titulo": "Pequena África celebra o Dia Nacional do Samba com shows gratuitos de sexta a domingo",
    "url": "https://extra.globo.com/rio/noticia/2026/12/pequena-africa-celebra-o-dia-nacional-do-samba-com-shows-gratuitos-de-sexta-a-domingo.ghtml"
@@ -37,10 +41,6 @@
   {
    "titulo": "Professor espancado ao tentar defender mulher no Centro do Rio sai de coma e volta a respirar sem aparelhos",
    "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/professor-espancado-ao-tentar-defender-mulher-no-centro-do-rio-sai-de-coma-e-volta-a-respirar-sem-aparelhos.ghtml"
-  },
-  {
-   "titulo": "Governo do Rio vai inaugurar duas unidades do Café do Trabalhador em Duque de Caxias",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/governo-do-rio-vai-inaugurar-duas-unidades-do-cafe-do-trabalhador-em-duque-de-caxias.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
