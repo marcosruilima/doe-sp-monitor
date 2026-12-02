@@ -1,13 +1,13 @@
 {
- "corpo": null,
- "data": null,
- "dataDiarioOficial": null,
- "dtFimSessao": null,
- "dtInicioSessao": null,
- "idOrdemDoDia": null,
- "idSessaoPlenaria": null,
- "secoes": null,
- "txTitulo": null,
- "txTituloSessao": null,
- "urlDocumento": null
+ "corpo": "<p style='text-align:center; font-weight:bold; font-family:Times New Roman,Times,serif; line-height: 1.2;' font-size:14px;>Regime de Urgência</p>\n<div style='page-break-inside: avoid;'><span style='text-align:justify; font-weight:bold; font-family:Times New Roman,Times,serif; line-height: 1.2;'>Votação - <a href=\"/propositura/1000688666\" data-link>PL 413/2026</a></span><br><span style='text-align:justify; font-family:Times New Roman,Times,serif; line-height: 1.2;'><span style='text-align:justify; font-weight:bold; font-family:Times New Roman,Times,serif; line-height: 1.2;'>Autoria: </span>Governador</span><br>\n<span style='text-align:justify; font-family:Times New Roman,Times,serif; line-height: 1.2;'><span style='text-align:justify; font-weight:bold; font-family:Times New Roman,Times,serif; line-height: 1.2;'>Ementa: </span>Dispõe sobre a Área de Proteção e Recuperação dos Mananciais da Sub-bacia Hidrográfica do Jaguari, suas Áreas de Intervenção, respectivas diretrizes e normas ambientais e urbanísticas de interesse regional para a proteção e recuperação dos mananciais, e dá providências correlatas.</span><br>\n<span style='text-align:justify; font-family:Times New Roman,Times,serif; line-height: 1.2;'>10 emendas.</span><br>\n<span style='text-align:justify; font-family:Times New Roman,Times,serif; line-height: 1.2;'>Requerimento de método de votação em fase de votação adiada.</span><br>\n<span style='text-align:justify; font-family:Times New Roman,Times,serif; line-height: 1.2;'>Artigo 26 da Constituição do Estado.</span><br>\n</div><br><br>\n",
+ "data": "2026-12-01T20:00",
+ "dataDiarioOficial": "2026-12-02",
+ "dtFimSessao": "2026-12-01T18:55",
+ "dtInicioSessao": "2026-12-01T17:53",
+ "idOrdemDoDia": 51000000050,
+ "idSessaoPlenaria": 24226,
+ "secoes": [],
+ "txTitulo": "Ordem do Dia para a 39ª Sessão Extraordinária, em 1º de dezembro de 2026",
+ "txTituloSessao": "39ª Sessão Extraordinária",
+ "urlDocumento": "https://www.al.sp.gov.br/legis/docs/2026/12/1/310000026555.html"
 }
