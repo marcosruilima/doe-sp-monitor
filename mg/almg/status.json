@@ -1,15 +1,15 @@
 {
- "coletado_em_utc": "2026-12-02T12:40:18Z",
+ "coletado_em_utc": "2026-12-02T19:44:40Z",
  "hoje": "2026-12-02",
  "janela_dias": 30,
- "reunioes_comissoes": 59,
+ "reunioes_comissoes": 65,
  "reunioes_plenario": 4,
  "diario_legislativo": [],
  "noticias": 20,
  "diagnostico_agenda_comissoes": {
   "periodo": "2026-12-01 a 2027-01-01",
-  "paginas_lidas": 7,
-  "reunioes_encontradas": 59
+  "paginas_lidas": 8,
+  "reunioes_encontradas": 65
  },
  "diagnostico_agenda_plenario": {
   "periodo": "2026-12-01 a 2027-01-01",
