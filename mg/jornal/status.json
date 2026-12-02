@@ -1,13 +1,6 @@
 {
- "coletado_em_utc": "2026-12-02T11:49:50+00:00",
+ "coletado_em_utc": "2026-12-02T12:41:32+00:00",
  "ultima_edicao": "2026-12-02T00:00:00",
- "edicoes": [
-  {
-   "data": "2026-12-02",
-   "id": 331406,
-   "bytes_pdf": 2324683,
-   "pdftotext_rc": 0
-  }
- ],
+ "edicoes": [],
  "erros": []
 }
