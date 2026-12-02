@@ -1,5 +1,5 @@
 # DOERJ 2026-12-02 - Parte II (Poder Legislativo)
-# bytes_pdf=1383327 caracteres_texto=429479
+# bytes_pdf=1383323 caracteres_texto=429479
 
 ## SUMARIO
 Assembléia Legislativa do Estado do Rio de Janeiro
