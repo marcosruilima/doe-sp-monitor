@@ -1,7 +1,15 @@
 {
- "coletado_em": "2026-12-03T12:00:42.014596Z",
+ "coletado_em": "2026-12-03T12:53:41.001996Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "PF prende mulher no Galeão com medicamentos emagrecedores e anabolizantes",
+   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/pf-prende-mulher-no-galeao-com-medicamentos-emagrecedores-e-anabolizantes.ghtml"
+  },
+  {
+   "titulo": "Cidade do Rio retorna ao estágio 1 após temporal que provocou estragos; Light cita 5,2 mil descargas elétricas",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/cidade-do-rio-retorna-ao-estagio-1-apos-temporal-que-provocou-estragos-light-cita-52-mil-descargas-eletricas.ghtml"
+  },
   {
    "titulo": "Obra em rede de esgoto sob a Avenida Brasil deve melhorar qualidade da água da Baía de Guanabara",
    "url": "https://extra.globo.com/rio/noticia/2026/12/obra-em-rede-de-esgoto-sob-a-avenida-brasil-deve-melhorar-qualidade-da-agua-da-baia-de-guanabara.ghtml"
@@ -33,14 +41,6 @@
   {
    "titulo": "Rio realiza encontro sobre políticas para pessoas com deficiência na ABL",
    "url": "https://extra.globo.com/rio/noticia/2026/12/rio-realiza-encontro-sobre-politicas-para-pessoas-com-deficiencia-na-abl.ghtml"
-  },
-  {
-   "titulo": "Vereador de Nova Iguaçu é preso em operação do Ministério Público contra milícia da Baixada",
-   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/vereador-de-nova-iguacu-e-preso-em-operacao-do-ministerio-publico-contra-milicia-da-baixada.ghtml"
-  },
-  {
-   "titulo": "Rio entra no estágio 2 após temporal, e metrô libera via atingida por telhas e galhos",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/rio-entra-no-estagio-2-apos-chuva-forte-e-ventania-que-afetam-trens-e-metro.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
