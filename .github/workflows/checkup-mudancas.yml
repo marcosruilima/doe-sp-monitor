@@ -1,0 +1,53 @@
+name: Checkup das 16h - detectar mudanças
+
+# Roda depois das coletas das 15h (18:00 UTC). Compara com o estado do meio-dia,
+# grava checkup/ultimo.json e, se houver mudança relevante e os segredos estiverem
+# cadastrados, dispara a tarefa "Checkup das Assembleias 16h" no Claude.
+on:
+  schedule:
+    - cron: "40 18 * * 1-5"   # 15h40 Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: checkup-mudancas
+  cancel-in-progress: false
+
+jobs:
+  detectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TEM_SEGREDO: ${{ secrets.ROUTINE_FIRE_URL != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 100
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Detectar mudanças desde o meio-dia
+        id: det
+        run: |
+          python checkup/mudancas.py | tee saida.txt
+          echo "mudou=$(grep -o 'MUDOU=.*' saida.txt | cut -d= -f2)" >> "$GITHUB_OUTPUT"
+      - name: Salvar resumo no repositório
+        run: |
+          git config user.name "checkup-bot"
+          git config user.email "checkup-bot@users.noreply.github.com"
+          git add checkup/ultimo.json
+          git diff --cached --quiet || (git commit -m "Checkup $(date -u +%F): mudou=${{ steps.det.outputs.mudou }}" && git pull --rebase -q && git push)
+      - name: Disparar o checkup no Claude (só se mudou)
+        if: steps.det.outputs.mudou == 'true' && env.TEM_SEGREDO == 'true'
+        env:
+          ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+          ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
+        run: |
+          curl -sS -X POST "$ROUTINE_FIRE_URL" \
+            -H "Authorization: Bearer $ROUTINE_FIRE_TOKEN" \
+            -H "anthropic-version: 2023-06-01" \
+            -H "anthropic-beta: experimental-cc-routine-2026-04-01" \
+            -H "Content-Type: application/json" \
+            -d '{"text": "Houve mudança nas coletas das 15h; leia checkup/ultimo.json no repositório."}'
