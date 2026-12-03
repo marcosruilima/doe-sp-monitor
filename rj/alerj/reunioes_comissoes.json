@@ -1,12 +1,5 @@
 [
  {
-  "data": "2026-11-30",
-  "tipo": "5ª Reunião EXTRAORDINÁRIA",
-  "comissao": "Comissão de Emendas Constitucionais e Vetos",
-  "situacao": "",
-  "arquivo": "2026-11-30_comisso-de-emendas-constitucionais-e-vet_4dd368.txt"
- },
- {
   "data": "2026-12-01",
   "tipo": "11ª Reunião EXTRAORDINÁRIA",
   "comissao": "Comissão de Constituição e Justiça",
@@ -47,6 +40,13 @@
   "comissao": "Comissão de Minas e Energia",
   "situacao": "",
   "arquivo": "2026-12-04_comisso-de-minas-e-energia_415b7e.txt"
+ },
+ {
+  "data": "2026-12-04",
+  "tipo": "Audiência Pública",
+  "comissao": "Comissão de Saúde",
+  "situacao": "",
+  "arquivo": "2026-12-04_comisso-de-sade_b2119e.txt"
  },
  {
   "data": "2026-12-09",
