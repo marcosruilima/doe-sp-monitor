@@ -1,18 +1,24 @@
 {
- "coletado_em_utc": "2026-12-02T19:44:40Z",
- "hoje": "2026-12-02",
+ "coletado_em_utc": "2026-12-03T11:56:54Z",
+ "hoje": "2026-12-03",
  "janela_dias": 30,
- "reunioes_comissoes": 65,
+ "reunioes_comissoes": 48,
  "reunioes_plenario": 4,
- "diario_legislativo": [],
+ "diario_legislativo": [
+  {
+   "data": "2026-12-03",
+   "bytes_pdf": 1368098,
+   "rc": 0
+  }
+ ],
  "noticias": 20,
  "diagnostico_agenda_comissoes": {
-  "periodo": "2026-12-01 a 2027-01-01",
-  "paginas_lidas": 8,
-  "reunioes_encontradas": 65
+  "periodo": "2026-12-02 a 2027-01-02",
+  "paginas_lidas": 6,
+  "reunioes_encontradas": 48
  },
  "diagnostico_agenda_plenario": {
-  "periodo": "2026-12-01 a 2027-01-01",
+  "periodo": "2026-12-02 a 2027-01-02",
   "paginas_lidas": 2,
   "reunioes_encontradas": 4
  },
