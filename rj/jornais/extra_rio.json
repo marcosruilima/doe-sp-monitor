@@ -1,7 +1,31 @@
 {
- "coletado_em": "2026-12-03T12:53:41.001996Z",
+ "coletado_em": "2026-12-03T19:56:23.451959Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "Homem condenado por estupro de vulnerável é preso após menor pedir socorro à avó por mensagem",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/homem-condenado-por-estupro-de-vulneravel-e-preso-apos-menor-pedir-socorro-a-avo-por-mensagem.ghtml"
+  },
+  {
+   "titulo": "Nove homens são presos em flagrante em local usado para esconder desmanche de veículos em Caxias",
+   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/nove-homens-sao-presos-em-flagrante-em-local-usado-para-esconder-desmanche-de-veiculos-em-caxias.ghtml"
+  },
+  {
+   "titulo": "Vídeo mostra mulher sendo levada pelo vento e batendo em poste em Niterói: homem que a resgata vira herói nas redes",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/video-mostra-mulher-sendo-levada-pelo-vento-e-batendo-em-poste-em-niteroi-durante-temporal.ghtml"
+  },
+  {
+   "titulo": "Polícia Civil indicia oito integrantes do CV por tiroteio na Avenida Brasil que deixou seis mortos",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/policia-civil-indicia-oito-integrantes-do-cv-por-tiroteio-na-avenida-brasil-que-deixou-seis-mortos.ghtml"
+  },
+  {
+   "titulo": "Conselho Federal e OAB-RJ acionam o STF contra cobrança de taxas para certidões judiciais e administrativas no Rio de Janeiro",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/conselho-federal-e-oab-rj-acionam-o-stf-contra-cobranca-de-taxas-para-certidoes-judiciais-e-administrativas-no-rio-de-janeiro.ghtml"
+  },
+  {
+   "titulo": "Rota de transporte de fuzis do CV de Goiás para o Rio é alvo da polícia; investigação revela movimentação de R$ 2,7 bilhão",
+   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/rota-de-transporte-de-fuzis-do-cv-de-goias-para-o-rio-e-alvo-da-policia-investigacao-revela-movimentacao-de-r-27-bilhao.ghtml"
+  },
   {
    "titulo": "PF prende mulher no Galeão com medicamentos emagrecedores e anabolizantes",
    "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/pf-prende-mulher-no-galeao-com-medicamentos-emagrecedores-e-anabolizantes.ghtml"
@@ -17,30 +41,6 @@
   {
    "titulo": "Motoristas de aplicativo criam estratégias para escapar da violência no Rio",
    "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/motoristas-de-aplicativo-criam-estrategias-para-escapar-da-violencia-no-rio.ghtml"
-  },
-  {
-   "titulo": "‘Minha linda e amada Manu’, escreve mãe de universitária morta em acidente com ônibus no Leblon",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/minha-linda-e-amada-manu-escreve-mae-de-universitaria-morta-em-acidente-com-onibus-no-leblon.ghtml"
-  },
-  {
-   "titulo": "Danilo Dutra lidera estratégia e expansão do Camarote Favela para o carnaval 2027",
-   "url": "https://extra.globo.com/rio/carnaval/noticia/2026/12/danilo-dutra-lidera-estrategia-e-expansao-do-camarote-favela-para-o-carnaval-2027.ghtml"
-  },
-  {
-   "titulo": "Prefeitura deve devolver para a Liesa decisão sobre critérios de escolha da 13ª escola de samba do Grupo Especial",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/prefeitura-deve-devolver-para-a-liesa-decisao-sobre-criterios-de-escolha-da-13a-escola-de-samba-do-grupo-especial.ghtml"
-  },
-  {
-   "titulo": "Fotógrafo registra raio no Pão de Açúcar durante temporal no Rio",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/fotografo-registra-raio-no-pao-de-acucar-durante-temporal-no-rio.ghtml"
-  },
-  {
-   "titulo": "Homem é condenado a 37 anos e 6 meses de prisão por matar a namorada em Vigário Geral",
-   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/homem-e-condenado-a-37-anos-e-6-meses-de-prisao-por-matar-a-namorada-em-vigario-geral.ghtml"
-  },
-  {
-   "titulo": "Rio realiza encontro sobre políticas para pessoas com deficiência na ABL",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/rio-realiza-encontro-sobre-politicas-para-pessoas-com-deficiencia-na-abl.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
