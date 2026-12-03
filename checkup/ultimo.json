@@ -1,0 +1,118 @@
+{
+ "gerado_em_utc": "2026-12-03T20:42:17Z",
+ "janela_desde_utc": "2026-12-03T15:00:00Z",
+ "commit_base": "fe1a3def4bcb3da28943730faf13c48c4b358b8b",
+ "mudou": true,
+ "mudou_so_noticias": false,
+ "estados": {
+  "mg": [
+   {
+    "arquivo": "mg/almg/pautas/2026-12-03_0930_comissao_com1_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-03_1000_comissao_com849_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-03_1000_comissao_com8_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-03_1100_comissao_com10_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-03_1300_comissao_com675_tipo5.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-03_1330_comissao_com1076_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-03_1400_comissao_com1077_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-03_1400_plenario.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-03_1430_comissao_com849_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-03_1600_comissao_com799_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-04_1000_plenario.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1400_comissao_com1261_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1415_comissao_com1261_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1000_comissao_com1261_tipo1.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-11_1000_comissao_com849_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-11_1400_comissao_com849_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-11_1600_comissao_com849_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   }
+  ]
+ },
+ "status": {
+  "alesp": {
+   "coletado_em_utc": "2026-12-03T19:54:15Z",
+   "erros": []
+  },
+  "almg": {
+   "coletado_em_utc": "2026-12-03T19:39:13Z",
+   "erros": []
+  },
+  "jornal_mg": {
+   "coletado_em_utc": "2026-12-03T19:40:02+00:00",
+   "erros": []
+  },
+  "alerj": {
+   "coletado_em_utc": "2026-12-03T19:56:23.452487Z",
+   "erros": []
+  },
+  "doerj": {
+   "coletado_em_utc": "2026-12-03T19:50:19",
+   "erros": []
+  }
+ }
+}
