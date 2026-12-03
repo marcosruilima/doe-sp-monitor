@@ -467,6 +467,16 @@
  },
  {
   "data": "2026-12-10",
+  "idTipo": "1",
+  "idCom": "1261",
+  "dia": "10",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "10:00",
+  "arquivo": "mg/almg/pautas/2026-12-10_1000_comissao_com1261_tipo1.txt"
+ },
+ {
+  "data": "2026-12-10",
   "idTipo": "2",
   "idCom": "489",
   "dia": "10",

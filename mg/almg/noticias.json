@@ -1,6 +1,10 @@
 {
- "coletado_em": "2026-12-03T12:47:43Z",
+ "coletado_em": "2026-12-03T19:40:01Z",
  "itens": [
+  {
+   "titulo": "Plenário homenageia os 100 anos da presença da Marinha em Minas Gerais",
+   "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Plenario-homenageia-os-100-anos-da-presenca-da-Marinha-em-Minas-Gerais/"
+  },
   {
    "titulo": "Projeto sobre amparo a família de servidor morto em serviço é aprovado em 2º turno",
    "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Projeto-sobre-amparo-a-familia-de-servidor-morto-em-servico-e-aprovado-em-2-turno/"
@@ -76,10 +80,6 @@
   {
    "titulo": "Departamento de Estradas de Rodagem do Estado será homenageado em Plenário",
    "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Departamento-de-Estradas-de-Rodagem-do-Estado-sera-homenageado-em-Plenario/"
-  },
-  {
-   "titulo": "ALMG reconhece atuação de Maristela Rangel pela cultura em Minas",
-   "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/ALMG-reconhece-atuacao-de-Maristela-Rangel-pela-cultura-em-Minas/"
   }
  ]
 }
