@@ -1,7 +1,31 @@
 {
- "coletado_em": "2026-12-04T11:35:28.990605Z",
+ "coletado_em": "2026-12-04T19:08:06.774238Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "Ruas anuncia mais três secretários, orienta a enxugar máquina pública e nega pressão política por indicações",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/ruas-anuncia-mais-tres-secretarios-orienta-a-enxugar-maquina-publica-e-nega-pressao-politica-por-indicacoes.ghtml"
+  },
+  {
+   "titulo": "Nova Iguaçu vira palco de suas próprias histórias",
+   "url": "https://extra.globo.com/rio/cidades/nova-iguacu/noticia/2026/12/nova-iguacu-vira-palco-de-suas-proprias-historias.ghtml"
+  },
+  {
+   "titulo": "Vacinação contra a Mpox: Rio começa a aplicar segunda dose nesta sexta-feira",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/vacinacao-contra-a-mpox-rio-comeca-a-aplicar-segunda-dose-nesta-sexta-feira.ghtml"
+  },
+  {
+   "titulo": "Ex-secretário de Zema, médico da Rede D’Or, pesquisadora da Uerj e coronel dos Bombeiros formam secretariado de Ruas",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/ex-secretario-de-zema-medico-da-rede-dor-pesquisadora-da-uerj-e-coronel-dos-bombeiros-foram-secretariado-de-ruas.ghtml"
+  },
+  {
+   "titulo": "Quando o sol volta e por que a chuva não dá trégua no Rio?",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/quando-o-sol-volta-e-por-que-a-chuva-nao-da-tregua-no-rio.ghtml"
+  },
+  {
+   "titulo": "Rio confirma segunda morte por Mpox em 2026; veja o que sabe sobre os casos",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/rio-confirma-segunda-morte-por-mpox-em-2026-veja-o-que-sabe-sobre-os-casos.ghtml"
+  },
   {
    "titulo": "Acidente com bicicleta elétrica que matou jovem de 19 anos ocorreu meses após tentativas de regulamentação",
    "url": "https://extra.globo.com/rio/noticia/2026/12/acidente-com-bicicleta-eletrica-que-matou-jovem-de-19-anos-ocorreu-meses-apos-tentativas-de-regulamentacao.ghtml"
@@ -17,30 +41,6 @@
   {
    "titulo": "Pessoas com mais de 45 anos com HIV ou que usem PrEP já podem tomar vacina contra o HPV",
    "url": "https://extra.globo.com/rio/noticia/2026/12/pessoas-com-mais-de-45-anos-com-hiv-ou-que-usem-prep-ja-podem-tomar-vacina-contra-o-hpv.ghtml"
-  },
-  {
-   "titulo": "Procuradoria-Geral do Estado do Rio ganha podcast para aproximar o público",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/procuradoria-geral-do-estado-do-rio-ganha-podcast-para-aproximar-o-publico.ghtml"
-  },
-  {
-   "titulo": "Corrida do Exército reúne cerca de 200 militares na madrugada desta sexta-feira; Transolímpica terá interdições no trânsito",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/corrida-do-exercito-reune-cerca-de-200-militares-na-madrugada-desta-sexta-feira-transolimpica-tera-interdicoes-no-transito.ghtml"
-  },
-  {
-   "titulo": "Morre barbeiro baleado em operação no Complexo do Lins; menino de 6 anos que ele ajudou a socorrer segue em estado grave",
-   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/morre-barbeiro-baleado-em-operacao-no-complexo-do-lins-menino-de-6-anos-que-ele-tentou-socorrer-segue-em-estado-grave.ghtml"
-  },
-  {
-   "titulo": "Com apoio de cães farejadores, PM apreende 7,4 mil pedras de crack na Gardênia Azul",
-   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/com-apoio-de-caes-farejadores-pm-apreende-74-mil-pedras-de-crack-na-gardenia-azul.ghtml"
-  },
-  {
-   "titulo": "Professor espancado no Centro do Rio, André Aires deixa a UTI e começa a falar",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/professor-espancado-no-centro-do-rio-andre-aires-deixa-a-uti-e-comeca-a-falar.ghtml"
-  },
-  {
-   "titulo": "Do futebol à batalha de rima, evento gratuito em Bangu tem 96 vagas e prêmios de até R$ 600",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/do-futebol-a-batalha-de-rima-evento-gratuito-em-bangu-tem-96-vagas-e-premios-de-ate-r-600.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
