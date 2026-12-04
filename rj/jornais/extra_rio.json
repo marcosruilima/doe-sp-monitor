@@ -1,7 +1,19 @@
 {
- "coletado_em": "2026-12-04T10:38:29.480472Z",
+ "coletado_em": "2026-12-04T11:35:28.990605Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "Acidente com bicicleta elétrica que matou jovem de 19 anos ocorreu meses após tentativas de regulamentação",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/acidente-com-bicicleta-eletrica-que-matou-jovem-de-19-anos-ocorreu-meses-apos-tentativas-de-regulamentacao.ghtml"
+  },
+  {
+   "titulo": "Tetraplégico após acidente, agente da Lei Seca revela sua produção artística em exposição com 20 obras inéditas",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/tetraplegico-apos-acidente-agente-da-lei-seca-revela-sua-producao-artistica-em-exposicao-com-20-obras-ineditas.ghtml"
+  },
+  {
+   "titulo": "Operação Véu de Ouro: esposa de TH Joias é alvo em ação contra esquema de lavagem de dinheiro do CV",
+   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/operacao-veu-de-ouro-esposa-de-th-joias-e-alvo-em-acao-contra-esquema-de-lavagem-de-dinheiro-do-cv.ghtml"
+  },
   {
    "titulo": "Pessoas com mais de 45 anos com HIV ou que usem PrEP já podem tomar vacina contra o HPV",
    "url": "https://extra.globo.com/rio/noticia/2026/12/pessoas-com-mais-de-45-anos-com-hiv-ou-que-usem-prep-ja-podem-tomar-vacina-contra-o-hpv.ghtml"
@@ -29,18 +41,6 @@
   {
    "titulo": "Do futebol à batalha de rima, evento gratuito em Bangu tem 96 vagas e prêmios de até R$ 600",
    "url": "https://extra.globo.com/rio/noticia/2026/12/do-futebol-a-batalha-de-rima-evento-gratuito-em-bangu-tem-96-vagas-e-premios-de-ate-r-600.ghtml"
-  },
-  {
-   "titulo": "Homem condenado por estupro de vulnerável é preso após menor pedir socorro à avó por mensagem",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/homem-condenado-por-estupro-de-vulneravel-e-preso-apos-menor-pedir-socorro-a-avo-por-mensagem.ghtml"
-  },
-  {
-   "titulo": "Nove homens são presos em flagrante em local usado para esconder desmanche de veículos em Caxias",
-   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/nove-homens-sao-presos-em-flagrante-em-local-usado-para-esconder-desmanche-de-veiculos-em-caxias.ghtml"
-  },
-  {
-   "titulo": "Vídeo mostra mulher sendo levada pelo vento e batendo em poste em Niterói: homem que a resgata vira herói nas redes",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/video-mostra-mulher-sendo-levada-pelo-vento-e-batendo-em-poste-em-niteroi-durante-temporal.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
