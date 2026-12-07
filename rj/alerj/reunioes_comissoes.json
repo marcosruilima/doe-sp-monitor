@@ -1,45 +1,10 @@
 [
  {
-  "data": "2026-12-02",
-  "tipo": "Audiência Pública",
-  "comissao": "Comissão de Defesa do Meio Ambiente",
-  "situacao": "",
-  "arquivo": "2026-12-02_comisso-de-defesa-do-meio-ambiente_18ecd9.txt"
- },
- {
-  "data": "2026-12-02",
-  "tipo": "9ª Reunião EXTRAORDINÁRIA",
+  "data": "2026-12-07",
+  "tipo": "10ª Reunião EXTRAORDINÁRIA",
   "comissao": "Comissão de Saúde",
   "situacao": "",
-  "arquivo": "2026-12-02_comisso-de-sade_c94d50.txt"
- },
- {
-  "data": "2026-12-03",
-  "tipo": "Audiência Pública",
-  "comissao": "Comissão de Defesa dos Direitos da Mulher",
-  "situacao": "",
-  "arquivo": "2026-12-03_comisso-de-defesa-dos-direitos-da-mulher_81ddcf.txt"
- },
- {
-  "data": "2026-12-03",
-  "tipo": "2ª Reunião EXTRAORDINÁRIA",
-  "comissao": "Comissão de Servidores Públicos",
-  "situacao": "",
-  "arquivo": "2026-12-03_comisso-de-servidores-pblicos_7d6ea4.txt"
- },
- {
-  "data": "2026-12-04",
-  "tipo": "5ª Reunião EXTRAORDINÁRIA",
-  "comissao": "Comissão de Minas e Energia",
-  "situacao": "",
-  "arquivo": "2026-12-04_comisso-de-minas-e-energia_415b7e.txt"
- },
- {
-  "data": "2026-12-04",
-  "tipo": "Audiência Pública",
-  "comissao": "Comissão de Saúde",
-  "situacao": "",
-  "arquivo": "2026-12-04_comisso-de-sade_b2119e.txt"
+  "arquivo": "2026-12-07_comisso-de-sade_758694.txt"
  },
  {
   "data": "2026-12-08",
@@ -47,6 +12,13 @@
   "comissao": "Comissão de Assuntos da Criança do Adolescente e do Idoso",
   "situacao": "",
   "arquivo": "2026-12-08_comisso-de-assuntos-da-criana-do-adolesc_10bc99.txt"
+ },
+ {
+  "data": "2026-12-08",
+  "tipo": "2ª Reunião EXTRAORDINÁRIA",
+  "comissao": "Comissão de Assuntos Municipais e de Desenvolvimento Regional",
+  "situacao": "",
+  "arquivo": "2026-12-08_comisso-de-assuntos-municipais-e-de-dese_30ce5d.txt"
  },
  {
   "data": "2026-12-08",
@@ -68,6 +40,13 @@
   "comissao": "Comissão de Normas Internas e Proposições Externas",
   "situacao": "",
   "arquivo": "2026-12-08_comisso-de-normas-internas-e-proposies-e_456490.txt"
+ },
+ {
+  "data": "2026-12-08",
+  "tipo": "4ª Reunião ORDINÁRIA",
+  "comissao": "Comissão de Orçamento Finanças Fiscalização Financeira e Controle",
+  "situacao": "",
+  "arquivo": "2026-12-08_comisso-de-oramento-finanas-fiscalizao-f_0fc7f1.txt"
  },
  {
   "data": "2026-12-09",
