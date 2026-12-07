@@ -1,206 +1,64 @@
 {
- "gerado_em_utc": "2026-12-04T19:46:59Z",
- "janela_desde_utc": "2026-12-04T15:00:00Z",
- "commit_base": "b25361ce02e55f97a637d12f694c41455757bf50",
+ "gerado_em_utc": "2026-12-07T20:06:38Z",
+ "janela_desde_utc": "2026-12-07T15:00:00Z",
+ "commit_base": "c69604c72edc9f40d461ab4fa580743c36a6f445",
  "mudou": true,
  "mudou_so_noticias": false,
  "estados": {
   "sp": [
    {
-    "arquivo": "alesp/pautas/reuniao_1100000104_comunicado.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "alesp/pautas/reuniao_1100000104_pauta.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "alesp/pautas/reuniao_1100000106_comunicado.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "alesp/pautas/reuniao_1100000106_pauta.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   }
-  ],
-  "mg": [
-   {
-    "arquivo": "mg/almg/pautas/2026-12-04_1000_plenario.txt",
+    "arquivo": "alesp/pautas/reuniao_1100000057_pauta.txt",
     "tipo": "alterado",
     "baixa_prioridade": false
    },
    {
-    "arquivo": "mg/almg/pautas/2026-12-09_1000_comissao_com1076_tipo1.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1000_comissao_com10_tipo3.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1020_comissao_com508_tipo1.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1030_comissao_com10_tipo1.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1030_comissao_com799_tipo2.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1100_comissao_com508_tipo2.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1100_comissao_com849_tipo2.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1330_comissao_com489_tipo1.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1330_comissao_com859_tipo2.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1400_comissao_com1077_tipo2.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1415_comissao_com13_tipo1.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1415_comissao_com508_tipo2.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1500_comissao_com675_tipo2.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1500_comissao_com850_tipo1.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1500_comissao_com959_tipo1.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1530_comissao_com675_tipo2.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1530_comissao_com8_tipo1.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1600_comissao_com675_tipo2.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-09_1815_comissao_com13_tipo2.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-10_1000_comissao_com14_tipo2.txt",
+    "arquivo": "alesp/pautas/reuniao_1100000108_pauta.txt",
     "tipo": "alterado",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-10_1530_comissao_com811_tipo7.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-10_1600_comissao_com811_tipo7.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-11_1000_comissao_com849_tipo2.txt",
-    "tipo": "alterado",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-11_1400_comissao_com849_tipo2.txt",
-    "tipo": "alterado",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-11_1600_comissao_com849_tipo2.txt",
-    "tipo": "alterado",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "mg/almg/pautas/2026-12-15_1000_comissao_com849_tipo1.txt",
-    "tipo": "novo",
     "baixa_prioridade": false
    }
   ],
   "rj": [
    {
-    "arquivo": "rj/alerj/pautas/2026-12-08_comisso-de-assuntos-da-criana-do-adolesc_10bc99.txt",
+    "arquivo": "rj/alerj/pautas/2026-12-09_comisso-de-defesa-do-meio-ambiente_6b0ac2.txt",
     "tipo": "novo",
     "baixa_prioridade": false
    },
    {
-    "arquivo": "rj/alerj/pautas/2026-12-08_comisso-de-constituio-e-justia_ab2958.txt",
+    "arquivo": "rj/alerj/pautas/2026-12-10_comisso-da-pessoa-com-deficincia_fee308.txt",
     "tipo": "novo",
     "baixa_prioridade": false
    },
    {
-    "arquivo": "rj/alerj/pautas/2026-12-08_comisso-de-normas-internas-e-proposies-e_456490.txt",
+    "arquivo": "rj/alerj/pautas/2026-12-10_comisso-de-educao_cd033b.txt",
     "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "rj/doerj/2026-12-07_parte-i-poder-executivo.txt",
+    "tipo": "alterado",
     "baixa_prioridade": false
    }
   ]
  },
  "status": {
   "alesp": {
-   "coletado_em_utc": "2026-12-04T19:02:17Z",
+   "coletado_em_utc": "2026-12-07T19:06:29Z",
    "erros": []
   },
   "almg": {
-   "coletado_em_utc": "2026-12-04T18:52:33Z",
+   "coletado_em_utc": "2026-12-07T18:55:58Z",
    "erros": []
   },
   "jornal_mg": {
-   "coletado_em_utc": "2026-12-04T18:53:51+00:00",
+   "coletado_em_utc": "2026-12-07T18:57:19+00:00",
    "erros": []
   },
   "alerj": {
-   "coletado_em_utc": "2026-12-04T19:08:06.774718Z",
+   "coletado_em_utc": "2026-12-07T19:16:43.225725Z",
    "erros": []
   },
   "doerj": {
-   "coletado_em_utc": "2026-12-04T18:59:14",
+   "coletado_em_utc": "2026-12-07T19:02:59",
    "erros": []
   }
  }
