@@ -1,28 +1,10 @@
 [
  {
-  "data": "2026-12-03",
-  "dia": "03",
+  "data": "2026-12-09",
+  "dia": "09",
   "mes": "12",
   "ano": "2026",
   "hr": "14:00",
-  "arquivo": "mg/almg/pautas/2026-12-03_1400_plenario.txt",
-  "ja_baixada": true
- },
- {
-  "data": "2026-12-03",
-  "dia": "03",
-  "mes": "12",
-  "ano": "2026",
-  "hr": "19:00",
-  "arquivo": "mg/almg/pautas/2026-12-03_1900_plenario.txt",
-  "ja_baixada": true
- },
- {
-  "data": "2026-12-04",
-  "dia": "04",
-  "mes": "12",
-  "ano": "2026",
-  "hr": "10:00",
-  "arquivo": "mg/almg/pautas/2026-12-04_1000_plenario.txt"
+  "arquivo": "mg/almg/pautas/2026-12-09_1400_plenario.txt"
  }
 ]

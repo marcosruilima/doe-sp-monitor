@@ -1,0 +1,371 @@
+URL: https://www.almg.gov.br/atividade-parlamentar/plenario/reuniao/?dia=09&mes=12&ano=2026&hr=14:00
+
+43ª Reunião Ordinária de Plenário - 09/12/2026 14:00 - Assembleia Legislativa de Minas Gerais
+ Compartilhar
+ Compartilhar via apps
+ Compartilhar por e-mail
+ Imprimir
+ Compartilhar
+ Whatsapp
+ Telegram
+ Facebook
+ X (Antigo Twitter)
+ Email
+ {"type":"br.gov.almg.sipub.modelo.plenario.DetalheEstruturadoReuniaoPlenarioSipub","reuniao":{"id":8619,"data":"2026-12-09T00:00:00.000-03:00","hora":"14:00","numero":43,"tipo":{"id":1,"descricao":"ORDINÁRIA","idCategoria":0},"descricao":"43ª Reunião Ordinária de Plenário","pautaCompleta":true,"resultadoCompleto":false,"situacao":{"codigo":"AGENDADA","descricao":"Agendada"},"reuniaoDesconvocada":false},"primeiraParte":{"titulo":"1ª Parte","descricao":"","primeiraFase":{"titulo":"1ª Fase","descricao":"Expediente","itens":["Leitura e aprovação da ata anterior","Leitura da correspondência"]},"segundaFase":{"titulo":"2ª Fase","descricao":"Grande Expediente","itens":["Apresentação de proposições e oradores inscritos"]}},"segundaParte":{"titulo":"2ª Parte","descricao":"Ordem do Dia","primeiraFase":{"titulo":"1ª Fase","descricao":"","comunicacoesAtosPresidencia":{"titulo":"Comunicações e atos da presidência"},"apreciacoes":{"titulo":"Apreciação de pareceres, requerimentos e indicações"}},"terceiraFase":{"titulo":"3ª Fase","descricao":"","pareceresRedacaoFinal":{"titulo":"Pareceres de redação final"}},"segundaFase":{"titulo":"2ª Fase","descricao":"","ordemDoDia":[{"ordem":1,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":1,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":238870,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":4575,"ano":2025,"ementaOuAssunto":"Reconhece como de relevante interesse cultural, gastronômico, econômico e social do Estado o queijo artesanal Mantiqueira de Minas.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":10434,"nome":"Deputado Leandro Genaro"}]},"descricao":"Votação - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Cultura opina pela aprovação do projeto na forma do vencido em 1º turno."}]},{"ordem":2,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":2,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":185639,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":2521,"ano":2021,"ementaOuAssunto":"Autoriza o Poder Executivo a doar ao Município de Itapecerica o imóvel que especifica.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":22516,"nome":"Deputado Fábio Avelar"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão de Justiça."}]},{"ordem":3,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":3,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":206069,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":847,"ano":2023,"ementaOuAssunto":"Altera o art. 1º e o Anexo da Lei nº 21.841, de 27 de novembro de 2015, que autoriza o Poder Executivo a doar ao Município de Brás Pires a área que especifica.","detalhamentoEmentaAssunto":"Corrige informações sobre área e coordenadas geográficas do terreno.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":13425,"nome":"Deputado Betinho Pinto Coelho"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão de Justiça."}]},{"ordem":4,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":4,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":211271,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":1529,"ano":2023,"ementaOuAssunto":"Cria, no âmbito do Estado de Minas Gerais, a política \"Cuidar de quem cuida\", para a atenção aos cuidadores exclusivos de pessoas com deficiência, e define diretrizes para a sua implementação.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":22523,"nome":"Deputado Cristiano Silveira"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça concluiu pela constitucionalidade do projeto."},{"sequencia":2,"textoTramitacao":"A Comissão da Pessoa com Deficiência opinou pela aprovação do projeto na forma do Substitutivo nº 1, que apresentou."},{"sequencia":3,"textoTramitacao":"As Comissões do Trabalho e de Fiscalização Financeira opinaram pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão da Pessoa com Deficiência."},{"sequencia":4,"textoTramitacao":"Emendado em Plenário, voltou o projeto à Comissão do Trabalho, que opina pela sua aprovação na forma do Substitutivo nº 2, que apresenta, e pela rejeição da Emenda nº 6. Com a aprovação do Substitutivo nº 2, ficam prejudicadas as Emendas nºs 1 a 5."}]},{"ordem":5,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":5,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":228230,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":3440,"ano":2025,"ementaOuAssunto":"Institui diretrizes para a implantação de programas de proteção e amparo social a crianças e adolescentes com síndrome de Down, transtorno do espectro autista - TEA -, paralisia cerebral e doenças crônicas e raras degenerativas ou incapacitantes em situação de orfandade no Estado.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":28874,"nome":"Deputada Maria Clara Marra"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão da Pessoa com Deficiência opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta."},{"sequencia":3,"textoTramitacao":"A Comissão do Trabalho opina pela aprovação do projeto na forma do Substitutivo nº 3, que apresenta."},{"sequencia":4,"textoTramitacao":"A Comissão de Fiscalização Financeira opina pela aprovação do projeto na forma do Substitutivo nº 3, da Comissão do Trabalho."}]},{"ordem":6,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":6,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":241593,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":4889,"ano":2025,"ementaOuAssunto":"Reconhece como de relevante interesse cultural do Estado a Festa do Capelinhense Ausente, realizada no Município de Capelinha.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":28879,"nome":"Deputado Zé Laviola"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto."},{"sequencia":2,"textoTramitacao":"A Comissão de Cultura opina pela aprovação do projeto."}]},{"ordem":7,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":2,"descricao":"Votação"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":7,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":251982,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":6209,"ano":2026,"ementaOuAssunto":"Altera a Lei nº 6.763, de 26 de dezembro de 1975, que consolida a Legislação Tributária do Estado de Minas Gerais.","detalhamentoEmentaAssunto":"Inclui o pagamento integral do Piso Mineiro de Assistência Social entre as destinações prioritárias dos recursos do adicional de alíquota do ICMS destinado ao Fundo de Erradicação da Miséria.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":22561,"nome":"Deputado João Magalhães"}]},"descricao":"Votação - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça concluiu pela constitucionalidade do projeto."},{"sequencia":2,"textoTramitacao":"A Comissão de Fiscalização Financeira opinou pela aprovação do projeto."},{"sequencia":3,"textoTramitacao":"Emendado em Plenário, voltou o projeto à Comissão de Fiscalização Financeira, que opina pela sua aprovação na forma do Substitutivo nº 1, que apresenta, e pela rejeição das Emendas nºs 1 a 8 e 10 a 12. Com a aprovação do Substitutivo nº 1, fica prejudicada a Emenda nº 9."}]},{"ordem":8,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":8,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":253782,"tipo":{"id":4,"descricao":"Projeto de Resolução","idCategoria":0,"sigla":"PRE"},"numero":148,"ano":2026,"ementaOuAssunto":"Altera a Resolução nº 5.176, de 6 de novembro de 1997, que contém o Regimento Interno da Assembleia Legislativa do Estado de Minas Gerais.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idComissao":101,"nome":"Mesa da Assembleia"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Mesa da Assembleia opina pela aprovação do projeto."}]},{"ordem":9,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":9,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":232068,"tipo":{"id":2,"descricao":"Projeto de Lei Complementar","idCategoria":0,"sigla":"PLC"},"numero":71,"ano":2025,"ementaOuAssunto":"Dispõe sobre a limitação do crescimento anual das despesas primárias do Estado, nos termos do art. 7º da Lei Complementar Federal nº 212, de 13 de janeiro de 2025.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"nome":"Governador do Estado"}]},"descricao":"Discussão - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Fiscalização Financeira opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno."}]},{"ordem":10,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":10,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":252547,"tipo":{"id":2,"descricao":"Projeto de Lei Complementar","idCategoria":0,"sigla":"PLC"},"numero":120,"ano":2026,"ementaOuAssunto":"Dispõe sobre a reaplicação, pelos municípios, de saldos financeiros remanescentes de convênios e parcerias firmados com o Estado nas áreas de cultura, desenvolvimento social e infraestrutura e dá outras providências.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":22607,"nome":"Deputado Roberto Andrade"}]},"descricao":"Discussão - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Fiscalização Financeira opina pela aprovação do projeto na forma do vencido em 1º turno."}]},{"ordem":11,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":3,"descricao":"Prosseguimento da discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":11,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":169364,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":807,"ano":2019,"ementaOuAssunto":"Dá nova redação ao \"caput\" do art. 12 da Lei nº 13.796, de 20 de dezembro de 2000, que dispõe sobre o controle e o licenciamento dos empreendimentos e das atividades geradoras de resíduos perigosos no Estado.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":8095,"nome":"Deputada Ione Pinheiro"}]},"descricao":"Prosseguimento da discussão - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Meio Ambiente opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno."}]},{"ordem":12,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":12,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":164045,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":75,"ano":2019,"ementaOuAssunto":"Cria o cadastro de obesidade infantojuvenil nas escolas de ensino fundamental e de ensino médio no Estado.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":26062,"nome":"Deputado Charles Santos"}]},"descricao":"Discussão - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Educação opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno."}]},{"ordem":13,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":13,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":187415,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":2734,"ano":2021,"ementaOuAssunto":"Autoriza o Poder Executivo a doar ao Município de Carmo do Paranaíba o imóvel que especifica.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":18857,"nome":"Deputado Bosco"}]},"descricao":"Discussão - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto na forma do vencido em 1º turno."}]},{"ordem":14,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":14,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":187778,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":2785,"ano":2021,"ementaOuAssunto":"Autoriza o Poder Executivo a doar ao Município de Coronel Fabriciano o imóvel que especifica.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":18849,"nome":"Deputado Celinho Sintrocel"}]},"descricao":"Discussão - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto na forma do vencido em 1º turno com a Emenda nº 1, que apresenta."}]},{"ordem":15,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":15,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":229347,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":3587,"ano":2025,"ementaOuAssunto":"Dispõe sobre o incentivo ao Carnaval e seu reconhecimento como conjunto de manifestações artístico-culturais populares e democráticas do Estado.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":28860,"nome":"Deputada Bella Gonçalves"}]},"descricao":"Discussão - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno."}]},{"ordem":16,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":16,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":238042,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":4482,"ano":2025,"ementaOuAssunto":"Autoriza o Departamento de Estradas de Rodagem do Estado de Minas Gerais a doar ao Estado o imóvel que especifica.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":28875,"nome":"Deputada Marli Ribeiro"}]},"descricao":"Discussão - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto na forma do vencido em 1º turno."}]},{"ordem":17,"turno":{"codigo":2,"descricao":"2º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":17,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":244741,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":5367,"ano":2026,"ementaOuAssunto":"Institui o programa Escola Segura e Presente no âmbito do Estado.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":26164,"nome":"Deputada Delegada Sheila"}]},"descricao":"Discussão - 2º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Educação opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno."}]},{"ordem":18,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":18,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":223983,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":2898,"ano":2024,"ementaOuAssunto":"Institui a política estadual para diagnóstico e tratamento da puberdade precoce.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":7327,"nome":"Deputado Antonio Carlos Arantes"},{"id":0,"sequencia":2,"primeiroSignatario":true,"idDeputado":9652,"nome":"Deputado Arlen Santiago"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão de Saúde opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta."},{"sequencia":3,"textoTramitacao":"A Comissão de Educação opina pela aprovação do projeto na forma do Substitutivo nº 2, da Comissão de Saúde."},{"sequencia":4,"textoTramitacao":"A Comissão de Fiscalização Financeira opina pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão de Justiça."}]},{"ordem":19,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":19,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":231898,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":3843,"ano":2025,"ementaOuAssunto":"Autoriza o Poder Executivo a doar ao Município de Minas Novas o imóvel que especifica.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":18863,"nome":"Deputado Neilando Pimenta"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão de Justiça."}]},{"ordem":20,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":20,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":234253,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":4069,"ano":2025,"ementaOuAssunto":"Dispõe sobre a desafetação do trecho de rodovia que especifica e autoriza o Poder Executivo a doar ao Município de Rochedo de Minas a área correspondente.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":26151,"nome":"Deputado Doorgal Andrada"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto."},{"sequencia":2,"textoTramitacao":"A Comissão de Transporte opina pela aprovação do projeto."},{"sequencia":3,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto com a Emenda nº 1, que apresenta."}]},{"ordem":21,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":21,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":238776,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":4562,"ano":2025,"ementaOuAssunto":"Reconhece como patrimônio cultural imaterial do Estado o Santuário de Nossa Senhora das Graças, no Município de Urucânia.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":28859,"nome":"Deputado Adriano Alvarenga"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta."}]},{"ordem":22,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":22,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":240287,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":4745,"ano":2025,"ementaOuAssunto":"Altera a Lei nº 6.763, de 26 de dezembro de 1975, que consolida a Legislação Tributária do Estado de Minas Gerais e dá outras providências.","detalhamentoEmentaAssunto":"Determina que, para efeito de interpretação e concessão de crédito presumido de ICMS, a opção seja formalizada individualmente por estabelecimento, não se estendendo automaticamente aos demais estabelecimentos do mesmo titular, e veda exigência de estorno ou renúncia de crédito de ICMS em estabelecimento que não tenha formalizado a opção pelo crédito presumido, ainda que pertencente ao mesmo contribuinte ou grupo econômico, respeitada a autonomia de cada estabelecimento para fins de apuração e creditamento do imposto.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":26114,"nome":"Deputado Raul Belém"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto."},{"sequencia":2,"textoTramitacao":"A Comissão de Fiscalização Financeira opina pela aprovação do projeto."}]},{"ordem":23,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":23,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":245393,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":5433,"ano":2026,"ementaOuAssunto":"Dispõe sobre a emissão de contracheque para os servidores públicos civis e militares do Estado.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":9673,"nome":"Deputado Sargento Rodrigues"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta."}]},{"ordem":24,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":24,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":250698,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":6015,"ano":2026,"ementaOuAssunto":"Altera a Lei nº 19.572, de 10 de agosto de 2011, que trata da estrutura de cargos de direção, chefia e assessoramento do Tribunal de Contas do Estado e dá outras providências.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"nome":"Tribunal de Contas"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"A Comissão de Administração Pública opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta."},{"sequencia":3,"textoTramitacao":"A Comissão de Fiscalização Financeira opina pela aprovação do projeto na forma do Substitutivo nº 2, da Comissão de Administração Pública."}]},{"ordem":25,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":25,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":250724,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":6027,"ano":2026,"ementaOuAssunto":"Autoriza o Tribunal de Justiça Militar do Estado de Minas Gerais a transferir recursos para custeio de despesas do Colégio Permanente de Corregedores-Gerais dos Tribunais de Justiça do Brasil - CCOGE - e do Conselho de Presidentes dos Tribunais de Justiça do Brasil - Consepre.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"nome":"Tribunal de Justiça"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto."},{"sequencia":2,"textoTramitacao":"As Comissões de Administração Pública e de Fiscalização Financeira opinam pela aprovação do projeto."}]},{"ordem":26,"turno":{"codigo":1,"descricao":"1º Turno"},"tipoApreciacao":{"codigo":1,"descricao":"Discussão"},"apreciacaoSobreParecer":false,"parecerPelaInconstitucionalidade":false,"ordemResultado":26,"faixaConstitucional":false,"primeiraFaseReuniao":false,"proposicao":{"id":252267,"tipo":{"id":1,"descricao":"Projeto de Lei","idCategoria":0,"sigla":"PL."},"numero":6232,"ano":2026,"ementaOuAssunto":"Altera a Lei nº 22.627, de 31 de julho de 2017, para modificar a validade do Plano Estadual de Cultura.","autoria":[{"id":0,"sequencia":1,"primeiroSignatario":true,"idDeputado":26119,"nome":"Deputado Professor Cleiton"},{"id":0,"sequencia":2,"primeiroSignatario":true,"idDeputado":28869,"nome":"Deputada Lohanna"}]},"descricao":"Discussão - 1º Turno","tramitacoes":[{"sequencia":1,"textoTramitacao":"A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta."},{"sequencia":2,"textoTramitacao":"As Comissões de Cultura e de Fiscalização Financeira opinam pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão de Justiça."}]}]}},"hashAtualizacao":800064701,"_Id":"6b1341f97fa7bfaee148da80","_id":"6b1341f97fa7bfaee148da80"}
+ 09/12/2026 às 14:00
+ Plenário
+ 43ª Reunião Ordinária
+ 1ª Parte
+1ª Fase
+ Expediente
+Leitura e aprovação da ata anterior
+Leitura da correspondência
+2ª Fase
+ Grande Expediente
+Apresentação de proposições e oradores inscritos
+ 2ª Parte - Ordem do Dia
+1ª Fase
+ Comunicações e atos da presidência, apreciação de pareceres, requerimentos e indicações
+Comunicações e atos da presidência
+Apreciação de pareceres, requerimentos e indicações
+2ª Fase
+ Discussão e votação de propostas de emenda à Constituição, vetos e projetos
+PL Projeto de Lei 4575/2025
+ PL
+ 4575/2025
+ Projeto de Lei
+ Votação - 
+ 2º Turno
+ Ementa:
+ Reconhece como de relevante interesse cultural, gastronômico, econômico e social do Estado o queijo artesanal Mantiqueira de Minas.
+ Autoria:
+ Deputado Leandro Genaro
+ Situação:
+A Comissão de Cultura opina pela aprovação do projeto na forma do vencido em 1º turno.
+PL Projeto de Lei 2521/2021
+ PL
+ 2521/2021
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Autoriza o Poder Executivo a doar ao Município de Itapecerica o imóvel que especifica.
+ Autoria:
+ Deputado Fábio Avelar
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta.
+A Comissão de Administração Pública opina pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão de Justiça.
+PL Projeto de Lei 847/2023
+ PL
+ 847/2023
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Altera o art. 1º e o Anexo da Lei nº 21.841, de 27 de novembro de 2015, que autoriza o Poder Executivo a doar ao Município de Brás Pires a área que especifica. (Corrige informações sobre área e coordenadas geográficas do terreno.)
+ Autoria:
+ Deputado Betinho Pinto Coelho
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta.
+A Comissão de Administração Pública opina pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão de Justiça.
+PL Projeto de Lei 1529/2023
+ PL
+ 1529/2023
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Cria, no âmbito do Estado de Minas Gerais, a política "Cuidar de quem cuida", para a atenção aos cuidadores exclusivos de pessoas com deficiência, e define diretrizes para a sua implementação.
+ Autoria:
+ Deputado Cristiano Silveira
+ Situação:
+A Comissão de Justiça concluiu pela constitucionalidade do projeto.
+A Comissão da Pessoa com Deficiência opinou pela aprovação do projeto na forma do Substitutivo nº 1, que apresentou.
+As Comissões do Trabalho e de Fiscalização Financeira opinaram pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão da Pessoa com Deficiência.
+Emendado em Plenário, voltou o projeto à Comissão do Trabalho, que opina pela sua aprovação na forma do Substitutivo nº 2, que apresenta, e pela rejeição da Emenda nº 6. Com a aprovação do Substitutivo nº 2, ficam prejudicadas as Emendas nºs 1 a 5.
+PL Projeto de Lei 3440/2025
+ PL
+ 3440/2025
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Institui diretrizes para a implantação de programas de proteção e amparo social a crianças e adolescentes com síndrome de Down, transtorno do espectro autista - TEA -, paralisia cerebral e doenças crônicas e raras degenerativas ou incapacitantes em situação de orfandade no Estado.
+ Autoria:
+ Deputada Maria Clara Marra
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta.
+A Comissão da Pessoa com Deficiência opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta.
+A Comissão do Trabalho opina pela aprovação do projeto na forma do Substitutivo nº 3, que apresenta.
+A Comissão de Fiscalização Financeira opina pela aprovação do projeto na forma do Substitutivo nº 3, da Comissão do Trabalho.
+PL Projeto de Lei 4889/2025
+ PL
+ 4889/2025
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Reconhece como de relevante interesse cultural do Estado a Festa do Capelinhense Ausente, realizada no Município de Capelinha.
+ Autoria:
+ Deputado Zé Laviola
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto.
+A Comissão de Cultura opina pela aprovação do projeto.
+PL Projeto de Lei 6209/2026
+ PL
+ 6209/2026
+ Projeto de Lei
+ Votação - 
+ 1º Turno
+ Ementa:
+ Altera a Lei nº 6.763, de 26 de dezembro de 1975, que consolida a Legislação Tributária do Estado de Minas Gerais. (Inclui o pagamento integral do Piso Mineiro de Assistência Social entre as destinações prioritárias dos recursos do adicional de alíquota do ICMS destinado ao Fundo de Erradicação da Miséria.)
+ Autoria:
+ Deputado João Magalhães
+ Situação:
+A Comissão de Justiça concluiu pela constitucionalidade do projeto.
+A Comissão de Fiscalização Financeira opinou pela aprovação do projeto.
+Emendado em Plenário, voltou o projeto à Comissão de Fiscalização Financeira, que opina pela sua aprovação na forma do Substitutivo nº 1, que apresenta, e pela rejeição das Emendas nºs 1 a 8 e 10 a 12. Com a aprovação do Substitutivo nº 1, fica prejudicada a Emenda nº 9.
+PRE Projeto de Resolução 148/2026
+ PRE
+ 148/2026
+ Projeto de Resolução
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Altera a Resolução nº 5.176, de 6 de novembro de 1997, que contém o Regimento Interno da Assembleia Legislativa do Estado de Minas Gerais.
+ Autoria:
+ Mesa da Assembleia
+ Situação:
+A Mesa da Assembleia opina pela aprovação do projeto.
+PLC Projeto de Lei Complementar 71/2025
+ PLC
+ 71/2025
+ Projeto de Lei Complementar
+ Discussão - 
+ 2º Turno
+ Ementa:
+ Dispõe sobre a limitação do crescimento anual das despesas primárias do Estado, nos termos do art. 7º da Lei Complementar Federal nº 212, de 13 de janeiro de 2025.
+ Autoria:
+ Governador do Estado
+ Situação:
+A Comissão de Fiscalização Financeira opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno.
+PLC Projeto de Lei Complementar 120/2026
+ PLC
+ 120/2026
+ Projeto de Lei Complementar
+ Discussão - 
+ 2º Turno
+ Ementa:
+ Dispõe sobre a reaplicação, pelos municípios, de saldos financeiros remanescentes de convênios e parcerias firmados com o Estado nas áreas de cultura, desenvolvimento social e infraestrutura e dá outras providências.
+ Autoria:
+ Deputado Roberto Andrade
+ Situação:
+A Comissão de Fiscalização Financeira opina pela aprovação do projeto na forma do vencido em 1º turno.
+PL Projeto de Lei 807/2019
+ PL
+ 807/2019
+ Projeto de Lei
+ Prosseguimento da discussão - 
+ 2º Turno
+ Ementa:
+ Dá nova redação ao "caput" do art. 12 da Lei nº 13.796, de 20 de dezembro de 2000, que dispõe sobre o controle e o licenciamento dos empreendimentos e das atividades geradoras de resíduos perigosos no Estado.
+ Autoria:
+ Deputada Ione Pinheiro
+ Situação:
+A Comissão de Meio Ambiente opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno.
+PL Projeto de Lei 75/2019
+ PL
+ 75/2019
+ Projeto de Lei
+ Discussão - 
+ 2º Turno
+ Ementa:
+ Cria o cadastro de obesidade infantojuvenil nas escolas de ensino fundamental e de ensino médio no Estado.
+ Autoria:
+ Deputado Charles Santos
+ Situação:
+A Comissão de Educação opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno.
+PL Projeto de Lei 2734/2021
+ PL
+ 2734/2021
+ Projeto de Lei
+ Discussão - 
+ 2º Turno
+ Ementa:
+ Autoriza o Poder Executivo a doar ao Município de Carmo do Paranaíba o imóvel que especifica.
+ Autoria:
+ Deputado Bosco
+ Situação:
+A Comissão de Administração Pública opina pela aprovação do projeto na forma do vencido em 1º turno.
+PL Projeto de Lei 2785/2021
+ PL
+ 2785/2021
+ Projeto de Lei
+ Discussão - 
+ 2º Turno
+ Ementa:
+ Autoriza o Poder Executivo a doar ao Município de Coronel Fabriciano o imóvel que especifica.
+ Autoria:
+ Deputado Celinho Sintrocel
+ Situação:
+A Comissão de Administração Pública opina pela aprovação do projeto na forma do vencido em 1º turno com a Emenda nº 1, que apresenta.
+PL Projeto de Lei 3587/2025
+ PL
+ 3587/2025
+ Projeto de Lei
+ Discussão - 
+ 2º Turno
+ Ementa:
+ Dispõe sobre o incentivo ao Carnaval e seu reconhecimento como conjunto de manifestações artístico-culturais populares e democráticas do Estado.
+ Autoria:
+ Deputada Bella Gonçalves
+ Situação:
+A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno.
+PL Projeto de Lei 4482/2025
+ PL
+ 4482/2025
+ Projeto de Lei
+ Discussão - 
+ 2º Turno
+ Ementa:
+ Autoriza o Departamento de Estradas de Rodagem do Estado de Minas Gerais a doar ao Estado o imóvel que especifica.
+ Autoria:
+ Deputada Marli Ribeiro
+ Situação:
+A Comissão de Administração Pública opina pela aprovação do projeto na forma do vencido em 1º turno.
+PL Projeto de Lei 5367/2026
+ PL
+ 5367/2026
+ Projeto de Lei
+ Discussão - 
+ 2º Turno
+ Ementa:
+ Institui o programa Escola Segura e Presente no âmbito do Estado.
+ Autoria:
+ Deputada Delegada Sheila
+ Situação:
+A Comissão de Educação opina pela aprovação do projeto na forma do Substitutivo nº 1, que apresenta, ao vencido em 1º turno.
+PL Projeto de Lei 2898/2024
+ PL
+ 2898/2024
+ Projeto de Lei
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Institui a política estadual para diagnóstico e tratamento da puberdade precoce.
+ Autoria:
+Deputado Antonio Carlos Arantes
+Deputado Arlen Santiago
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta.
+A Comissão de Saúde opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta.
+A Comissão de Educação opina pela aprovação do projeto na forma do Substitutivo nº 2, da Comissão de Saúde.
+A Comissão de Fiscalização Financeira opina pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão de Justiça.
+PL Projeto de Lei 3843/2025
+ PL
+ 3843/2025
+ Projeto de Lei
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Autoriza o Poder Executivo a doar ao Município de Minas Novas o imóvel que especifica.
+ Autoria:
+ Deputado Neilando Pimenta
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta.
+A Comissão de Administração Pública opina pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão de Justiça.
+PL Projeto de Lei 4069/2025
+ PL
+ 4069/2025
+ Projeto de Lei
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Dispõe sobre a desafetação do trecho de rodovia que especifica e autoriza o Poder Executivo a doar ao Município de Rochedo de Minas a área correspondente.
+ Autoria:
+ Deputado Doorgal Andrada
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto.
+A Comissão de Transporte opina pela aprovação do projeto.
+A Comissão de Administração Pública opina pela aprovação do projeto com a Emenda nº 1, que apresenta.
+PL Projeto de Lei 4562/2025
+ PL
+ 4562/2025
+ Projeto de Lei
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Reconhece como patrimônio cultural imaterial do Estado o Santuário de Nossa Senhora das Graças, no Município de Urucânia.
+ Autoria:
+ Deputado Adriano Alvarenga
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta.
+A Comissão de Cultura opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta.
+PL Projeto de Lei 4745/2025
+ PL
+ 4745/2025
+ Projeto de Lei
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Altera a Lei nº 6.763, de 26 de dezembro de 1975, que consolida a Legislação Tributária do Estado de Minas Gerais e dá outras providências. (Determina que, para efeito de interpretação e concessão de crédito presumido de ICMS, a opção seja formalizada individualmente por estabelecimento, não se estendendo automaticamente aos demais estabelecimentos do mesmo titular, e veda exigência de estorno ou renúncia de crédito de ICMS em estabelecimento que não tenha formalizado a opção pelo crédito presumido, ainda que pertencente ao mesmo contribuinte ou grupo econômico, respeitada a autonomia de cada estabelecimento para fins de apuração e creditamento do imposto.)
+ Autoria:
+ Deputado Raul Belém
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto.
+A Comissão de Fiscalização Financeira opina pela aprovação do projeto.
+PL Projeto de Lei 5433/2026
+ PL
+ 5433/2026
+ Projeto de Lei
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Dispõe sobre a emissão de contracheque para os servidores públicos civis e militares do Estado.
+ Autoria:
+ Deputado Sargento Rodrigues
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta.
+A Comissão de Administração Pública opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta.
+PL Projeto de Lei 6015/2026
+ PL
+ 6015/2026
+ Projeto de Lei
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Altera a Lei nº 19.572, de 10 de agosto de 2011, que trata da estrutura de cargos de direção, chefia e assessoramento do Tribunal de Contas do Estado e dá outras providências.
+ Autoria:
+ Tribunal de Contas
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta.
+A Comissão de Administração Pública opina pela aprovação do projeto na forma do Substitutivo nº 2, que apresenta.
+A Comissão de Fiscalização Financeira opina pela aprovação do projeto na forma do Substitutivo nº 2, da Comissão de Administração Pública.
+PL Projeto de Lei 6027/2026
+ PL
+ 6027/2026
+ Projeto de Lei
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Autoriza o Tribunal de Justiça Militar do Estado de Minas Gerais a transferir recursos para custeio de despesas do Colégio Permanente de Corregedores-Gerais dos Tribunais de Justiça do Brasil - CCOGE - e do Conselho de Presidentes dos Tribunais de Justiça do Brasil - Consepre.
+ Autoria:
+ Tribunal de Justiça
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto.
+As Comissões de Administração Pública e de Fiscalização Financeira opinam pela aprovação do projeto.
+PL Projeto de Lei 6232/2026
+ PL
+ 6232/2026
+ Projeto de Lei
+ Discussão - 
+ 1º Turno
+ Ementa:
+ Altera a Lei nº 22.627, de 31 de julho de 2017, para modificar a validade do Plano Estadual de Cultura.
+ Autoria:
+Deputado Professor Cleiton
+Deputada Lohanna
+ Situação:
+A Comissão de Justiça conclui pela constitucionalidade do projeto na forma do Substitutivo nº 1, que apresenta.
+As Comissões de Cultura e de Fiscalização Financeira opinam pela aprovação do projeto na forma do Substitutivo nº 1, da Comissão de Justiça.
+3ª Fase - Pareceres de redação final
