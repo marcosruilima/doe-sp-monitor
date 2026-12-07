@@ -1,11 +1,9 @@
 {
- "coletado_em_utc": "2026-12-07T11:36:41.367028Z",
+ "coletado_em_utc": "2026-12-07T19:16:43.225725Z",
  "hoje": "2026-12-07",
- "editais_na_lista": 0,
- "editais_coletados": 0,
+ "editais_na_lista": 770,
+ "editais_coletados": 12,
  "sessoes_plenario_na_lista": 915,
  "sessoes_coletadas": 3,
- "erros": [
-  "lista editais: URLError(gaierror(-5, 'No address associated with hostname'))"
- ]
+ "erros": []
 }
