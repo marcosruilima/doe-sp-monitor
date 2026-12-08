@@ -1,40 +1,20 @@
 {
- "gerado_em_utc": "2026-12-07T20:06:38Z",
- "janela_desde_utc": "2026-12-07T15:00:00Z",
- "commit_base": "c69604c72edc9f40d461ab4fa580743c36a6f445",
+ "gerado_em_utc": "2026-12-08T19:43:03Z",
+ "janela_desde_utc": "2026-12-08T15:00:00Z",
+ "commit_base": "2b189869afb0202727d912c85c223a7b2ed24ce4",
  "mudou": true,
  "mudou_so_noticias": false,
  "estados": {
-  "sp": [
+  "mg": [
    {
-    "arquivo": "alesp/pautas/reuniao_1100000057_pauta.txt",
-    "tipo": "alterado",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "alesp/pautas/reuniao_1100000108_pauta.txt",
-    "tipo": "alterado",
+    "arquivo": "mg/almg/pautas/2026-12-12_1600_comissao_com14_tipo2.txt",
+    "tipo": "novo",
     "baixa_prioridade": false
    }
   ],
   "rj": [
    {
-    "arquivo": "rj/alerj/pautas/2026-12-09_comisso-de-defesa-do-meio-ambiente_6b0ac2.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "rj/alerj/pautas/2026-12-10_comisso-da-pessoa-com-deficincia_fee308.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "rj/alerj/pautas/2026-12-10_comisso-de-educao_cd033b.txt",
-    "tipo": "novo",
-    "baixa_prioridade": false
-   },
-   {
-    "arquivo": "rj/doerj/2026-12-07_parte-i-poder-executivo.txt",
+    "arquivo": "rj/doerj/2026-12-08_parte-i-poder-executivo.txt",
     "tipo": "alterado",
     "baixa_prioridade": false
    }
@@ -42,23 +22,26 @@
  },
  "status": {
   "alesp": {
-   "coletado_em_utc": "2026-12-07T19:06:29Z",
+   "coletado_em_utc": "2026-12-08T18:58:47Z",
    "erros": []
   },
   "almg": {
-   "coletado_em_utc": "2026-12-07T18:55:58Z",
+   "coletado_em_utc": "2026-12-08T18:47:42Z",
    "erros": []
   },
   "jornal_mg": {
-   "coletado_em_utc": "2026-12-07T18:57:19+00:00",
+   "coletado_em_utc": "2026-12-08T18:49:03+00:00",
    "erros": []
   },
   "alerj": {
-   "coletado_em_utc": "2026-12-07T19:16:43.225725Z",
-   "erros": []
+   "coletado_em_utc": "2026-12-08T18:58:11.079211Z",
+   "erros": [
+    "lista editais: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'))",
+    "plenario: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'))"
+   ]
   },
   "doerj": {
-   "coletado_em_utc": "2026-12-07T19:02:59",
+   "coletado_em_utc": "2026-12-08T18:55:54",
    "erros": []
   }
  }
