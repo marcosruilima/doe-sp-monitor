@@ -1,5 +1,5 @@
 # DOERJ 2026-12-08 - Parte I (Poder Executivo)
-# bytes_pdf=8460664 caracteres_texto=1134074
+# bytes_pdf=8460668 caracteres_texto=1134074
 
 ## SUMARIO
 Poder Executivo
