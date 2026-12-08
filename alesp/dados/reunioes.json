@@ -2637,5 +2637,98 @@
   "tipoConvocacao": "Extraordinária",
   "tituloReuniao": "Reunião de Pauta",
   "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos de interesse da Comissão."
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO DE PAUTA",
+  "documentosReuniao": [
+   {
+    "ano": 2026,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "E",
+    "colegiados": null,
+    "descricao": "Comunicado de colegiado nº 8/2026",
+    "dtDocumento": "2026-12-07",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027106,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000100,
+    "idSessao": null,
+    "idTipoDocumento": 20012,
+    "interessados": null,
+    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/7/310000027106.html",
+    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/7/310000027106_cv.pdf",
+    "nomeTipoSessaoReuniao": "Extraordinária",
+    "numero": 8,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "7ª Reunião Extraordinária de 09/12/2026 às 15:05, da CCJR.",
+    "tipo": "Comunicado de colegiado",
+    "txNomeArq": "310000027106.html",
+    "txNomePDF": "310000027106_cv.pdf",
+    "txPath": "/docs/2026/12/7/",
+    "urlDocumento": null
+   },
+   {
+    "ano": 2026,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "E",
+    "colegiados": null,
+    "descricao": "Pauta de colegiado nº 10/2026",
+    "dtDocumento": "2026-12-04",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027068,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000100,
+    "idSessao": null,
+    "idTipoDocumento": 20011,
+    "interessados": null,
+    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027068.html",
+    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027068_cv.pdf",
+    "nomeTipoSessaoReuniao": "Extraordinária",
+    "numero": 10,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "9ª Reunião Ordinária de 09/12/2026 às 15:00, da CCJR.",
+    "tipo": "Pauta de colegiado",
+    "txNomeArq": "310000027068.html",
+    "txNomePDF": "310000027068_cv.pdf",
+    "txPath": "/docs/2026/12/4/",
+    "urlDocumento": null
+   }
+  ],
+  "dtReuniao": "2026-12-09T15:05",
+  "idReuniao": 1100000100,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2015,
+   "txNome": "Plenário D. Pedro I"
+  },
+  "nuReuniao": 7,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação",
+  "status": {
+   "idStatus": 2,
+   "txNome": "Convocada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "deliberar sobre a pauta em anexo."
  }
 ]
