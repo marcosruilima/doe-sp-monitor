@@ -1,7 +1,19 @@
 {
- "coletado_em": "2026-12-08T11:45:02.547613Z",
+ "coletado_em": "2026-12-08T18:58:11.078745Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "EXTRA se despede dos leitores neste domingo, em edição especial",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/extra-se-despede-dos-leitores-neste-domingo-em-edicao-especial.ghtml"
+  },
+  {
+   "titulo": "Dia do arquiteto e urbanista: conselho da categoria celebra data com homenagens a grandes nomes no MAM; veja programação",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/dia-do-arquiteto-e-urbanista-conselho-da-categoria-celebra-data-com-homenagens-a-grandes-nomes-no-mam.ghtml"
+  },
+  {
+   "titulo": "Contraventor Vinícius Drumond é morto no estacionamento do shopping Vogue Square, na Barra da Tijuca",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/vinicius-drumond-e-morto-no-estacionamento-do-shopping-vogue-square-na-barra-da-tijuca.ghtml"
+  },
   {
    "titulo": "Disputa na Justiça atrasa renovação da frota de ônibus da Zona Oeste do Rio",
    "url": "https://extra.globo.com/rio/noticia/2026/12/disputa-na-justica-atrasa-renovacao-da-frota-de-onibus-da-zona-oeste-do-rio.ghtml"
@@ -29,18 +41,6 @@
   {
    "titulo": "Pavão-Pavãozinho e Penha recebem encontros gratuitos de futebol feminino",
    "url": "https://extra.globo.com/extra-favelas/noticia/2026/12/pavao-pavaozinho-e-penha-recebem-encontros-gratuitos-de-futebol-feminino.ghtml"
-  },
-  {
-   "titulo": "Nova Iguaçu ganha nove viaturas para reforçar segurança da cidade",
-   "url": "https://extra.globo.com/rio/cidades/nova-iguacu/noticia/2026/12/nova-iguacu-ganha-nove-viaturas-para-reforcar-seguranca-da-cidade.ghtml"
-  },
-  {
-   "titulo": "Rainhas de bateria estreantes dão show nos ensaios de rua das escolas do Grupo Especial; veja os vídeos",
-   "url": "https://extra.globo.com/famosos/noticia/2026/12/rainhas-de-bateria-estreantes-dao-show-nos-ensaios-de-rua-das-escolas-do-grupo-especial-videos.ghtml"
-  },
-  {
-   "titulo": "Corregedoria prende quatro PMs dentro do batalhão da Maré; armário sem identificação escondia drogas e munições",
-   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/corregedoria-prende-quatro-pms-dentro-do-batalhao-da-mare-armario-sem-identificacao-escondia-drogas-e-municoes.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
