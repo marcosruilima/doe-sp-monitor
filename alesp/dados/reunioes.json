@@ -2182,7 +2182,7 @@
     "tipo": null
    }
   ],
-  "descricao": "REUNIÃO DE PAUTA",
+  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
   "documentosReuniao": [
    {
     "ano": 2026,
@@ -2259,11 +2259,11 @@
   "presidente": null,
   "solicitante": "Comissão de Educação e Cultura",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 6,
+   "txNome": "Sem Quórum"
   },
   "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta",
+  "tituloReuniao": "Reunião de Pauta sem Quorum",
   "txAssunto": "1) ouvir o Secretário Estadual de Educação, Senhor Renato Feder, quanto ao disposto no Artigo 52-A da Constituição do Estado de São Paulo - prestação de contas do andamento da gestão e avaliação das ações, programas e metas da Secretaria;\n2) deliberar sobre o Prêmio \"Inezita Barroso\";\n3) apreciar a pauta anexa."
  },
  {
@@ -2275,7 +2275,7 @@
     "tipo": null
    }
   ],
-  "descricao": "REUNIÃO DE PAUTA",
+  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
   "documentosReuniao": [
    {
     "ano": 2026,
@@ -2352,11 +2352,11 @@
   "presidente": null,
   "solicitante": "Comissão de Educação e Cultura",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 6,
+   "txNome": "Sem Quórum"
   },
   "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
+  "tituloReuniao": "Reunião de Pauta sem Quorum",
   "txAssunto": "1) ouvir o Secretário Estadual de Educação, Senhor Renato Feder, quanto ao disposto no Artigo 52-A da Constituição do Estado de São Paulo - prestação de contas do andamento da gestão e avaliação das ações, programas e metas da Secretaria; 2) deliberar sobre o Prêmio \"Inezita Barroso\"; 3) apreciar a mesma pauta da reunião convocada para às 14:30 nesta mesma data."
  },
  {
@@ -2368,7 +2368,7 @@
     "tipo": null
    }
   ],
-  "descricao": "REUNIÃO DE PAUTA",
+  "descricao": "REUNIÃO DE PAUTA CANCELADA",
   "documentosReuniao": [
    {
     "ano": 2026,
@@ -2445,11 +2445,11 @@
   "presidente": null,
   "solicitante": "Comissão de Defesa dos Direitos do Consumidor",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 5,
+   "txNome": "Cancelada"
   },
   "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta",
+  "tituloReuniao": "Reunião de Pauta Cancelada",
   "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos de interesse da Comissão."
  },
  {

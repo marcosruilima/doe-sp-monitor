@@ -1,6 +1,6 @@
 {
- "arquivos_de_sessao": 3,
- "coletado_em_utc": "2026-12-08T11:26:14Z",
+ "arquivos_de_sessao": 5,
+ "coletado_em_utc": "2026-12-08T18:58:47Z",
  "erros": [],
  "janela": [
   "2026-12-01",
@@ -8,5 +8,5 @@
  ],
  "pautas_baixadas": 16,
  "reunioes": 40,
- "sessoes": 13
+ "sessoes": 15
 }
