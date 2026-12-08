@@ -1,0 +1,291 @@
+# União das palavras-chave de todos os clientes (sintaxe: termo | termo && termo = mesmo contexto). Gerado a partir dos yaml do Project.
+12x36
+2401.10.20
+2401.10.30
+2401.10.40
+2401.10.90
+2401.20
+2401.30.00
+2402.10.00
+2402.20.00
+2402.90.00
+2403.1
+2403.9
+2403.99
+2404.11.00
+2404.12.00
+2404.19.00
+2404.91.00
+2404.92.00
+2404.99.00
+25351.907356/2021-50
+6 x 1
+6.033&&ANTT
+6x1
+8543.40.00
+ABRATI
+ADPF 574
+afubra
+alcatrão
+ALEKSANDER BLAIR MORAES E SOUZA
+Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo&&Seção 2
+altria
+alíquota&&CBS
+alíquota&&IBS
+amata
+ambiente digital
+Ana Márcia Messeder Sebrão Fernandes
+Ana Paula Leal Teixeira
+ANDRE LUIZ OLIVEIRA DA SILVA
+Anjun
+Antônio Barra Torres
+Assembleia Eurolatinoamericana
+Assembleia Mundial da Saúde
+Assembleia Parlamentar Euro-Latino-Americana
+Associação Nacional das Empresas de Transporte Rodoviário de Passageiros
+Associação Nacional das Empresas de Transportes Urbanos
+Associação Nacional dos Transportadores de Turismo e Fretamento
+ato declaratório executivo&&cofis
+até US$ 50,00
+BlaBlaCar
+British American Tobacco
+buser
+Buson
+CAINIAO
+calçados&&Inmetro
+Carona compartilhada
+Carona solidária
+Casa da Moeda&&Medida Provisória
+Casa da Moeda&&Projeto de Lei
+CEG-MS
+CGIBS
+charuto
+China
+cigarro
+Cingapura
+Circuito Aberto de Fretamento
+Circuito Fechado de Fretamento
+Clickbus
+Climate Week
+Cláudia Regina Leão do Nascimento Thomaz&&Seção 2
+Colabore com o Futuro
+comissão nacional para implementação da convenção-quadro para o controle do tabaco
+Comitê Estratégico de Governança&&Ministério da Saúde
+Comitê Gestor da Nota Fiscal de Serviço Eletrônica de Padrão Nacional
+comércio eletrônico
+concorrência desleal
+Confederação Nacional dos Transportes
+conformidade&&inmetro
+conicq
+CONSELHO ESTRATÉGICO DA CÂMARA DE COMÉRCIO EXTERIOR
+CONSULTA PÚBLICA Nº 17&&ANATEL
+Consulta Pública&&ANPD
+contrabando
+convenção-quadro para o controle do tabaco
+Convênio ICMS 81/2023
+Convênio ICMS 81/23
+COP 10
+COP 11
+COP10
+COP11
+Cosud
+Coteminas
+cqct
+Cristiane Galhardo Ferreira Vianna
+DANILO AUGUSTO BARBOZA
+Davi Bressler
+davos
+Decreto 12.922/2026
+Decreto Nº 12.922, De 7 De Abril De 2026
+Decreto nº 13.173
+Decreto nº 7.212&&Art. 212
+Decreto nº 7.212&&Art. 220
+Decreto nº 7.212&&box
+Decreto nº 7.212&&Maço
+DECRETO-LEI No 1.804, DE 3 DE SETEMBRO DE 1980
+Decreto-Lei nº 1.804, de 3 de setembro de 1980
+Departamento de Análise Epidemiológica e Vigilância de Coneças não Transmissíveis&&nomear
+Departamento de Saúde Mental&&nomear
+descaminho
+despachos do presidente da república&&apreciação
+direitos&&crianças&&digital
+dispositivo eletrônico de fumar
+dispositivos Eletrônicos para Fumar
+Divisão de despesas&&passageiros
+Douglas Nascimento Santana
+duração normal do trabalho
+e-ciggs
+EC 141
+ECA DIGITAL
+economia circular
+economia criativa
+Elementary Innovation Pte
+eletronicos&&Inmetro
+Embaixador do Brasil na República da Armênia
+Emenda Constitucional nº 141
+Emenda à Constituição nº 141
+ENIQ
+escala 6x1
+Estratégia Nacional de Infraestrutura da Qualidade
+etco
+etiquetagem&&inmetro
+Euro-Latin American Parliamentary
+Euro-Latino-Americana
+EuroLat
+exonerar&&Gerência-Geral de Registro e Fiscalização de Produtos Fumígenos, derivados ou não do Tabaco
+exonerar&&GGTAB
+FCTC
+Felipe Lacerda Mendes
+Felipe&&Gulin
+FEPASC
+FETPESP
+FETRANSPOR
+fim da escala
+flixbus
+Flogistics Brasil Logística e Transporte Ltda
+Framework Convention on Tobacco Control
+free flow
+fretamento colaborativo
+fumageiro
+fumo
+fumígeno
+Férias&&ministra
+Férias&&ministro
+Germano Ehlert Pollnow
+Gerência-Geral de Registro e Fiscalização de Produtos Fumígenos, derivados ou não do Tabaco
+ggtab
+glória maria de oliveira latuf
+grandes plataformas digitais internacionais
+Gulin&&nomeação
+GUSTAVO AFONSO SABÓIA VIEIRA
+Gustavo Marquim Firmo de Araújo
+Imposto sobre Bens e Serviços Contribuição sobre Bens e Serviços
+In Glow
+IN RFB Nº 2.278/2025
+instituto brasileiro de ética concorrencial
+INSTRUÇÃO NORMATIVA RFB Nº 2.278, DE 28 DE AGOSTO DE 2025
+inteligência artificial
+Intermediação de transporte
+IPI&&Cigarro
+iqos
+J&T
+japan tobacco
+Jeferson Seidler
+jornada de trabalho&&dois dias de descanso
+jornada de trabalho&&Ministro de Estado do Trabalho e Emprego
+jornada de trabalho&&PEC
+jornada de trabalho&&projeto de lei
+Josué Gomes da Silva
+JOÃO RICARDO RODRIGUES VIÉGAS
+jti
+LARISSA DE AZEVEDO REGO PERES
+Lei 12.587/2012
+Lei nº 11.488&&Art. 27
+Lei nº 11.488&&Art. 28
+Lei nº 12.546&&Art. 15
+Lei nº 12.546&&Art. 17
+Lei nº 15.211, de 17 de setembro de 2025
+Lei nº 15.211/2025
+LEI Nº 15.502&&2026
+LEI Nº 15.502, DE 10 DE SETEMBRO DE 2026
+LEI Nº 15.502/2026
+Lei nº 5.895
+Lei nº 9.294
+Leonardo Abdias Nunes de Oliveira
+Leticia Pineschi Kitagawa
+Letícia de Oliveira Cardoso
+lista de substituição&&ANVISA
+logística reversa
+luiz bernardo marques viamonte
+Manoel José Diniz Mendonça
+MARCELO MARIO MATOS MOREIRA
+MARCELO PIRES MORAES
+Maria José Domingues da Silva Giongo
+Mariana Carvalho Pinheiro
+marketplace
+Marketplace de passagens
+Mercadorias&&Homologação
+MP 1357/2026
+Márcia Costa Martins
+NCM&&2402
+NCM&&2404
+nicotina
+Nomear&&10ª Região Fiscal
+nomear&&GGTAB
+nomear&&Receita Federal
+NTU
+ONG&&Colabore com o Futuro
+Online Travel Agencies&&ônibus
+paho
+Patrícia Aleksitch Castello Branco
+PATRÍCIA GONÇALVES DUARTE ALBERTASSI
+philip morris
+PIRATARIA
+Plataforma tecnológica de transporte
+plataformas digitais&&regulamentação
+Plataformas digitais&&ônibus
+Política Nacional de Mobilidade Urbana
+PORTARIA MF Nº 156, DE 24 DE JUNHO DE 1999
+Portaria MF Nº 612, de 29 de junho de 2023
+PORTARIA RFB Nº 401, DE 5 DE MARÇO DE 2024
+PORTARIA RFB Nº 549, DE 13 DE JUNHO DE 2025
+Preços predatórios
+Processo nº 53500.042641/2023-61
+produtos de pequeno valor&&US$ 50
+programa&&pequeno exportador
+Quero Passagem
+Rateio de custos
+redução da jornada
+regulação&&plataformas digitais
+Remessa Conforme
+remessas expressas
+remessas internacionais
+remessas postais
+Renata Cristina Arthou Pereira
+repouso semanal remunerado
+responsabilidade solidária&&plataforma
+Ricardo De Mello Araujo
+Rodrigo Oskar Leopoldino Koehler
+roupas&&inmetro
+Secretaria de Acompanhamento Econômico
+selo de controle
+Semana do Clima&&Nova York
+Shein
+Silvana Rubano Turci
+sinditabaco
+SINDPAS
+Singapura
+SISCOMEX
+souza cruz
+Spring Meetings
+Stefania Schimaneski Piras
+Swedish Match
+tabaco
+tabagismo
+Tabela de Incidência do Imposto sobre Produtos Industrializados
+Tania Cavalcante
+terceira diretoria&&anvisa
+Thiago Lindolpho Chaves
+Tipi
+tobacco
+trabalho escravo
+transporte coletivo privado
+transporte ilegal
+transporte individual não remunerado
+turnos ininterruptos de revezamento
+Tânia Cavalcante
+Tânia Maria Cavalcante
+Têxtil&&CAMEX
+têxtil&&Câmara de Comércio Exterior
+têxtil&&icms
+têxtil&&SECEX
+têxtil&&Secretaria de Comércio Exterior
+vera luiza da costa e silva
+vestuario&&inmetro
+vestuário&&confecção&&icms
+Viação Garcia
+Victor Bridi de Souza
+Vinícius de Azevedo Fonseca
+VUSE ePod
+WHA 2026
+World Health Assembly
