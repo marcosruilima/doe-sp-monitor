@@ -1,20 +1,280 @@
 {
- "gerado_em_utc": "2026-12-08T19:43:03Z",
- "janela_desde_utc": "2026-12-08T15:00:00Z",
- "commit_base": "2b189869afb0202727d912c85c223a7b2ed24ce4",
+ "gerado_em_utc": "2026-12-09T19:46:54Z",
+ "janela_desde_utc": "2026-12-09T15:00:00Z",
+ "commit_base": "9d8ea1d1dc4e342a1b432c3a68406a9f77177573",
  "mudou": true,
  "mudou_so_noticias": false,
  "estados": {
   "mg": [
    {
-    "arquivo": "mg/almg/pautas/2026-12-12_1600_comissao_com14_tipo2.txt",
+    "arquivo": "mg/almg/pautas/2026-12-09_1000_comissao_com1076_tipo1.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1000_comissao_com10_tipo3.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1000_comissao_com12_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1000_comissao_com800_tipo1.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1020_comissao_com508_tipo1.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1030_comissao_com10_tipo1.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1030_comissao_com1260_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1030_comissao_com799_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1100_comissao_com508_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1100_comissao_com849_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1130_comissao_com1260_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1145_comissao_com1260_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1330_comissao_com489_tipo1.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1330_comissao_com5_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1330_comissao_com859_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1400_comissao_com1077_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1400_comissao_com1261_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1400_comissao_com585_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1415_comissao_com1261_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1415_comissao_com13_tipo1.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1415_comissao_com508_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1430_comissao_com14_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1500_comissao_com850_tipo1.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1530_comissao_com675_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1600_comissao_com675_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1630_comissao_com10_tipo3.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1700_comissao_com10_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1700_comissao_com1_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1815_comissao_com13_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-09_1900_comissao_com849_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1015_comissao_com13_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1030_comissao_com10_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1115_comissao_com508_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1300_comissao_com489_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1345_comissao_com859_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1400_comissao_com1076_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1400_comissao_com849_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1415_comissao_com13_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1415_comissao_com508_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1430_comissao_com1291_tipo5.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1430_comissao_com14_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1430_comissao_com959_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1500_comissao_com959_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-10_1815_comissao_com13_tipo2.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-11_1000_comissao_com849_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-11_1400_comissao_com849_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-11_1600_comissao_com849_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-14_0830_plenario.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-16_1600_comissao_com14_tipo2.txt",
+    "tipo": "alterado",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "mg/almg/pautas/2026-12-18_1000_plenario.txt",
     "tipo": "novo",
     "baixa_prioridade": false
    }
   ],
   "rj": [
    {
-    "arquivo": "rj/doerj/2026-12-08_parte-i-poder-executivo.txt",
+    "arquivo": "rj/alerj/pautas/2026-12-11_comisso-de-emendas-constitucionais-e-vet_3ee159.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "rj/alerj/pautas/2026-12-11_comisso-de-transportes_1949c4.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "rj/alerj/pautas/2026-12-16_comisso-de-turismo_325138.txt",
+    "tipo": "novo",
+    "baixa_prioridade": false
+   },
+   {
+    "arquivo": "rj/doerj/2026-12-09_parte-ii-poder-legislativo.txt",
     "tipo": "alterado",
     "baixa_prioridade": false
    }
@@ -22,26 +282,23 @@
  },
  "status": {
   "alesp": {
-   "coletado_em_utc": "2026-12-08T18:58:47Z",
+   "coletado_em_utc": "2026-12-09T18:59:35Z",
    "erros": []
   },
   "almg": {
-   "coletado_em_utc": "2026-12-08T18:47:42Z",
+   "coletado_em_utc": "2026-12-09T18:50:08Z",
    "erros": []
   },
   "jornal_mg": {
-   "coletado_em_utc": "2026-12-08T18:49:03+00:00",
+   "coletado_em_utc": "2026-12-09T18:51:59+00:00",
    "erros": []
   },
   "alerj": {
-   "coletado_em_utc": "2026-12-08T18:58:11.079211Z",
-   "erros": [
-    "lista editais: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'))",
-    "plenario: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'))"
-   ]
+   "coletado_em_utc": "2026-12-09T19:12:46.913281Z",
+   "erros": []
   },
   "doerj": {
-   "coletado_em_utc": "2026-12-08T18:55:54",
+   "coletado_em_utc": "2026-12-09T18:56:02",
    "erros": []
   }
  }
