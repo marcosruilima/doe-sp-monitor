@@ -85,10 +85,24 @@
  },
  {
   "data": "2026-12-11",
+  "tipo": "6ª Reunião EXTRAORDINÁRIA",
+  "comissao": "Comissão de Emendas Constitucionais e Vetos",
+  "situacao": "",
+  "arquivo": "2026-12-11_comisso-de-emendas-constitucionais-e-vet_3ee159.txt"
+ },
+ {
+  "data": "2026-12-11",
   "tipo": "5ª Reunião EXTRAORDINÁRIA",
   "comissao": "Comissão de Segurança Pública e Assuntos de Polícia",
   "situacao": "",
   "arquivo": "2026-12-11_comisso-de-segurana-pblica-e-assuntos-de_e16db7.txt"
+ },
+ {
+  "data": "2026-12-11",
+  "tipo": "8ª Reunião EXTRAORDINÁRIA",
+  "comissao": "Comissão de Transportes",
+  "situacao": "",
+  "arquivo": "2026-12-11_comisso-de-transportes_1949c4.txt"
  },
  {
   "data": "2026-12-14",
@@ -96,5 +110,12 @@
   "comissao": "Comissão de Trabalho Legislação Social e Seguridade Social",
   "situacao": "",
   "arquivo": "2026-12-14_comisso-de-trabalho-legislao-social-e-se_101362.txt"
+ },
+ {
+  "data": "2026-12-16",
+  "tipo": "1ª Reunião ORDINÁRIA",
+  "comissao": "Comissão de Turismo",
+  "situacao": "",
+  "arquivo": "2026-12-16_comisso-de-turismo_325138.txt"
  }
 ]
