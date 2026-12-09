@@ -1,7 +1,11 @@
 {
- "coletado_em": "2026-12-09T11:20:32.890081Z",
+ "coletado_em": "2026-12-09T12:11:06.751878Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "Prefeito de Rio Bonito, Marcos Abrahão, é assassinado no bairro Bela Vista",
+   "url": "https://extra.globo.com/rio/noticia/2026/12/prefeito-de-rio-bonito-marcos-abrahao-e-assassinado-no-bairro-bela-vista.ghtml"
+  },
   {
    "titulo": "Maninho, Rogério e Vinícius Drumond: atentados contra nomes da contravenção se repetem na saída de academias no Rio",
    "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/maninho-rogerio-e-vinicius-drumond-atentados-contra-nomes-da-contravencao-se-repetem-na-saida-de-academias-no-rio.ghtml"
@@ -37,10 +41,6 @@
   {
    "titulo": "PM morto em confronto na Taquara tinha dois filhos e compartilhava rotina da profissão nas redes sociais",
    "url": "https://extra.globo.com/rio/noticia/2026/12/pm-morto-em-confronto-na-taquara-tinha-dois-filhos-e-compartilhava-rotina-da-profissao-nas-redes-sociais.ghtml"
-  },
-  {
-   "titulo": "Projeto oferece até R$ 15 mil a mulheres empreendedoras de favelas do Rio e de Caxias; inscrições terminam nesta terça",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/projeto-oferece-ate-r-15-mil-a-mulheres-empreendedoras-de-favelas-do-rio-e-de-caxias-inscricoes-terminam-nesta-terca.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
