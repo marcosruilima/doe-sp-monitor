@@ -1,12 +1,9 @@
 {
- "coletado_em_utc": "2026-12-08T18:58:11.079211Z",
- "hoje": "2026-12-08",
- "editais_na_lista": 0,
- "editais_coletados": 0,
- "sessoes_plenario_na_lista": 0,
- "sessoes_coletadas": 0,
- "erros": [
-  "lista editais: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'))",
-  "plenario: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'))"
- ]
+ "coletado_em_utc": "2026-12-09T11:20:32.890560Z",
+ "hoje": "2026-12-09",
+ "editais_na_lista": 771,
+ "editais_coletados": 14,
+ "sessoes_plenario_na_lista": 915,
+ "sessoes_coletadas": 3,
+ "erros": []
 }

@@ -1,7 +1,11 @@
 {
- "coletado_em": "2026-12-08T18:58:11.078745Z",
+ "coletado_em": "2026-12-09T11:20:32.890081Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "Maninho, Rogério e Vinícius Drumond: atentados contra nomes da contravenção se repetem na saída de academias no Rio",
+   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/maninho-rogerio-e-vinicius-drumond-atentados-contra-nomes-da-contravencao-se-repetem-na-saida-de-academias-no-rio.ghtml"
+  },
   {
    "titulo": "EXTRA se despede dos leitores neste domingo, em edição especial",
    "url": "https://extra.globo.com/rio/noticia/2026/12/extra-se-despede-dos-leitores-neste-domingo-em-edicao-especial.ghtml"
@@ -37,10 +41,6 @@
   {
    "titulo": "Projeto oferece até R$ 15 mil a mulheres empreendedoras de favelas do Rio e de Caxias; inscrições terminam nesta terça",
    "url": "https://extra.globo.com/rio/noticia/2026/12/projeto-oferece-ate-r-15-mil-a-mulheres-empreendedoras-de-favelas-do-rio-e-de-caxias-inscricoes-terminam-nesta-terca.ghtml"
-  },
-  {
-   "titulo": "Pavão-Pavãozinho e Penha recebem encontros gratuitos de futebol feminino",
-   "url": "https://extra.globo.com/extra-favelas/noticia/2026/12/pavao-pavaozinho-e-penha-recebem-encontros-gratuitos-de-futebol-feminino.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
