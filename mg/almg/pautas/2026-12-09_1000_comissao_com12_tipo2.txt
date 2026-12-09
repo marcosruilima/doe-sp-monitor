@@ -15,7 +15,7 @@ Reunião de Comissão -
  Comissão de Transporte, Comunicação e Obras Públicas
 5ª Reunião Extraordinária
  09/12/2026 às 10:00
- Auditório
+ Plenarinho III
  Loading...
  Finalidade da reunião: Apreciar a matéria constante na pauta, receber, discutir e votar proposições da comissão.
  Membros da Comissão de Transporte, Comunicação e Obras Públicas
@@ -133,6 +133,7 @@ PL Projeto de Lei 4989/2025
  Dá denominação à Rodovia LMG-719, no Município de Nanuque.
  Autoria:
  Dep. Carlos Pimenta
+ Situação: parecer pela aprovação
  Relatoria: Dep. Celinho Sintrocel
 RQN Requerimento 20451/2026
  RQN
@@ -358,3 +359,849 @@ Consultor
 Humberto Alvim Guimarães
 Tel.: (31) 21087114
 Esta pauta poderá sofrer alterações até 24 horas antes da sua realização (parágrafo único do artigo 120 do Regimento Interno)
+ Resultado da reunião: Reunião ocorrida.
+ Presentes na reunião 
+ Dep. Celinho Sintrocel
+ / PCdoB
+ Comissão de Transporte, Comunicação e Obras Públicas
+ Dep. Tito Torres
+ / PSD
+ - Substituindo Dep. Rafael Martins
+ Comissão de Transporte, Comunicação e Obras Públicas
+ Dep. Carlos Pimenta
+ / PSB
+ - Substituindo Dep. Thiago Cota
+ Comissão de Transporte, Comunicação e Obras Públicas
+ Dep. Gil Pereira / PSD
+ 1ª Parte da reunião
+ Expediente
+Leitura e aprovação da ata
+ Leitura da correspondência 40
+RQN Requerimento 1359/2023
+ RQN
+ 1359/2023
+ Requerimento
+Requer seja encaminhado ao Instituto de Metrologia e Qualidade do Estado de Minas Gerais - Ipem-MG -, em Contagem, e ao Instituto Nacional de Metrologia, Qualidade e Tecnologia - Inmetro -, no Rio de Janeiro (RJ), pedido de providências para a regular manutenção dos equipamentos de fiscalização (radares), notadamente os utilizados no Município de Uberlândia, com vistas a oferecer maior segurança jurídica aos motoristas do mencionado município.
+ Resposta:
+ Instituto de Metrologia e Qualidade do Estado de Minas Gerais
+ Segundo o Ipem, todas as solicitações de verificação de medidores de velocidade no Município de Uberlândia encontram-se atendidas, não havendo, portanto, pedidos pendentes atualmente.
+ Anexo 1 - Ofício - Instituto de Metrologia e Qualidade do Estado de Minas Gerais - Contagem - Resposta a Requerimento
+RQN Requerimento 2294/2023
+ RQN
+ 2294/2023
+ Requerimento
+Requer seja encaminhado ao Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - DER-MG - e à Secretaria de Estado de Infraestrutura e Mobilidade - Seinfra - pedido de providências para que seja refeita, em caráter emergencial, operação tapa-buracos na MG-217, no trecho compreendido entre os Municípios de Malacacheta e Água Boa, tendo em vista que a rodovia já se encontra em condições precárias mesmo após recente operação, o que vem colocando em risco a vida e a segurança de seus usuários.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER-MG informou que programou a execução dos serviços de manutenção e conservação rotineiras no segmento em questão, contemplando operações tapa buracos, capina, roçada e limpeza de dispositivos de drenagem.
+ Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+RQN Requerimento 2319/2023
+ RQN
+ 2319/2023
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura e Mobilidade - Seinfra - e ao Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - DER-MG - pedido de providências para a recuperação da LMG-758, que liga Belo Oriente à BR-381.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ Em resposta ao que se requereu, nota técnica do DER-MG enviada pela Seinfra informou estar em fase de contratação de empresa para recuperação dos pontos críticos na malha sob jurisdição da 40ª URG - Coronel Fabriciano, no qual está inserido o trecho que liga o município de Belo Oriente à BR-381.
+ Anexo 1 - Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+RQN Requerimento 2324/2023
+ RQN
+ 2324/2023
+ Requerimento
+Requer seja encaminhado ao Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - DER-MG - e à Secretaria de Estado de Infraestrutura e Mobilidade - Seinfra - pedido de providências para a instalação de um radar de velocidade e sinalizações adequadas na Rodovia MG-497, entre os quilômetros 161 e 162, próximo à cidade de Campina Verde, e outro no quilômetro 210, na saída do Distrito de Honorópolis, sentido Iturama.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER informou que estão em andamento os levantamentos para identificar os conflitos de trânsito e definir as intervenções necessárias nas imediações do km 210. 
+Relatou que, paralelamente, foi dada ordem de início para o estudo técnico sobre a viabilidade de instalação de radar tipo fixo nas proximidades do km 161. Justificou que, em caso de aprovação técnica, o equipamento deverá passar pelas etapas de implantação, sinalização e energização, sendo necessária ainda a aferição pelo IPEM-MG antes do início efetivo da operação.
+ Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+RQN Requerimento 2328/2023
+ RQN
+ 2328/2023
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura e Mobilidade - Seinfra - e ao Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - DER-MG - pedido de providências para que seja realizada, em caráter emergencial, operação tapa-buraco e de capina na MG-335, no trecho entre os Municípios de São Tiago e Bom Sucesso, tendo em vista que a rodovia se encontra em condições precárias de trafegabilidade.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER-MG enviou a Nota Técnica nº 207/DER/ASSESSORIA/2023, na qual afirma que a 16ª Unidade Regional do DER-MG, sediada em Oliveira, vem realizando ações de conservação da rodovia não pavimentada no trecho São Tiago - Bom Sucesso.
+O departamento, no entanto, não informou quais ações vem sendo tomadas nem o período em que foram realizadas tais ações.
+ Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+RQN Requerimento 2330/2023
+ RQN
+ 2330/2023
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura e Mobilidade - Seinfra - e ao Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - DER-MG - pedido de providências para a urgente manutenção do trecho da Rodovia MG-129 que liga os Municípios de Ouro Preto e Ouro Branco, que tem apresentado buracos e outros desgastes na pavimentação, bem como matagal invadindo as pistas.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ Em sua resposta, o DER informou que a sua 17ª Unidade Regional, sediada em Ponte Nova, já havia programado a execução de serviços de manutenção e conservação rotineiras, consistindo em operação tapa buracos, capina, roçada e limpeza de dispositivos de drenagem, no trecho mencionado no pedido de providências.
+ Anexo 1 - Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+RQN Requerimento 4299/2023
+ RQN
+ 4299/2023
+ Requerimento
+Requer seja encaminhado ao Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - DER-MG - pedido de providências para que sejam verificadas as condições e as adequações estruturais necessárias na MG-424, que liga Sete Lagoas a Belo Horizonte, onde, segundo informações dos motoristas que trafegam na via, não é possível visualizar as sinalizações devido à mata crescente, além da falta de sinalização horizontal, o que vem causando diversos acidentes na região.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER informa que o pedido de providências chegou extemporaneamente e que atualmente a situação descrita não é mais verificada.
+ Anexo 1 - Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+RQN Requerimento 8159/2024
+ RQN
+ 8159/2024
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Seinfra - e à Concessionária Rodovias do Triângulo SPE S.A. - EPR Triângulo -, em Uberlândia, pedido de providências para a resolução do problema das filas nas praças de pedágio das rodovias concedidas no Triângulo Mineiro; o levantamento do fluxo de veículos e do número de guichês em funcionamento, por hora, nessas rodovias, de forma a embasar a otimização do uso das praças de pedágio ou a construção de mais guichês de cobrança nessas praças para atender a demanda de veículos; e o funcionamento de todos os guichês de pedágio, pelo menos, das 6 às 22 horas, até que seja apresentado o referido levantamento.
+ Resposta:
+ Secretaria de Estado de Infraestrutura e Mobilidade
+ A Secretaria informou que a concessionária tem atendido os critérios do edital e nos casos em que as filas ultrapassam os tamanhos previstos, as cancelas são liberadas.
+ Ofício - Secretaria de Estado de Infraestrutura e Mobilidade - Resposta a Requerimento
+RQN Requerimento 12028/2025
+ RQN
+ 12028/2025
+ Requerimento
+Requer seja encaminhado à Vale S.A. em Belo Horizonte, à Agência Nacional de Transportes Terrestres - ANTT - e ao Ministério dos Transportes pedido de providências para a implantação de vagão-bike, vagão especial para transporte de bicicletas montadas, no trem de passageiros da Estrada de Ferro Vitória a Minas – EFVM –, conforme discutido com a ANTT quando da renovação da concessão.
+ Resposta:
+ Ministério dos Transportes
+ Ministério dos Transportes informou, após consultar a ANTT e a concessionária dos serviços (Vale), entre outros, que não identifica demanda significativa para o transporte de bicicletas montadas por seus usuários e que os custos são elevados (R$ 12,5 milhões para aquisição de um vagão de passageiros),
+Ainda, informou que, como subsídio à adoção dessa providência, deverá ser elaborado estudo detalhado, balizado por pesquisas de origem e destino ao longo de toda a ferrovia, bem como pela coleta de informações técnicas
+que permitam a apuração inicial da demanda potencial de passageiros com necessidade de transporte de bicicletas.
+ OFÍCIO Nº 1182/2026/ASPAR/GM - Ministério dos Transportes - Resposta a Requerimento
+RQN Requerimento 12487/2025
+ RQN
+ 12487/2025
+ Requerimento
+Requer seja encaminhado à Agência Nacional de Transportes Terrestres – ANTT – e ao Ministério dos Transportes – MT – pedido de providências para que, no processo de renovação antecipada da concessão da Ferrovia Centro-Atlântica, ou em sua possível relicitação, seja incluída, entre as obrigações da concessionária, a transferência do pátio de manobras no Município de Arcos para outro local, fora da zona urbana da municipalidade.
+ Resposta:
+ Ministério dos Transportes
+ Ministério dos Transportes informou que, no âmbito do processo de renovação da concessão da FCA, foi considerada a mitigação do conflito urbano existente entre o Município de Arcos/MG e a malha ferroviária no ponto indicado no requerimento, por meio da implantação de uma passagem inferior nas proximidades do referido pátio.
+ OFÍCIO Nº 1187/2026/ASPAR/GM - Ministério dos Transportes - Resposta a Requerimento
+RQN Requerimento 16457/2026
+ RQN
+ 16457/2026
+ Requerimento
+Requer seja encaminhado ao Departamento de Estradas de Rodagem do Estado de Minas Gerais e à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para a execução de serviços de manutenção do pavimento da MG-329, limpeza e roçada das margens dessa rodovia e realização de estudo para implantação de redutores de velocidade em seus pontos críticos, especialmente no trecho entre os Municípios de Bom Jesus do Galho e Raul Soares.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER informou que não foram identificadas situações emergenciais no segmento. Relatou que os serviços de conservação rotineira estão em execução regular e que as operações de tapa-buracos e roçada para o trecho entre Bom Jesus do Galho e Raul Soares estão programadas para a primeira quinzena de abril de 2026. Justificou a não realização dos estudos para os redutores de velocidade argumentando que a análise técnica depende da indicação dos pontos de interesse específicos por meio da quilometragem exata ou de coordenadas geográficas.
+ Anexo 1 - Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A Seinfra encaminhou resposta do DER, que informou que não foram identificadas situações emergenciais no segmento. Relatou que os serviços de conservação rotineira estão em execução regular e que as operações de tapa-buracos e roçada para o trecho entre Bom Jesus do Galho e Raul Soares estão programadas para a primeira quinzena de abril de 2026. Justificou a não realização dos estudos para os redutores de velocidade argumentando que a análise técnica depende da indicação dos pontos de interesse específicos por meio da quilometragem exata ou de coordenadas geográficas.
+ Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17278/2026
+ RQN
+ 17278/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e ao Departamento de Estradas de Rodagem do Estado de São Paulo pedido de providências para a realização de intervenções na ponte localizada na Rodovia MG-120, no perímetro urbano do Município de Teixeiras.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de São Paulo
+ O DER/SP informa que a ponte se encontra totalmente localizada no estado de Minas Gerais e não se encontra sob sua jurisdição.
+ Ofício 7847 - Departamento de Estradas de Rodagem do Estado de São Paulo - Resposta a Requerimento
+RQN Requerimento 17279/2026
+ RQN
+ 17279/2026
+ Requerimento
+Requer seja encaminhado ao Departamento de Estradas de Rodagem do Estado de São Paulo pedido de providências para a realização de intervenções na ponte localizada na Rodovia MG-120, no perímetro urbano do Município de Teixeiras, que apresenta sinais de rebaixamento e cedimento.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de São Paulo
+ O DER-SP enviou ofício indicando que a estrutura objeto da solicitação encontra-se integralmente situada no território de Minas Gerais e não integra a malha rodoviária sob sua jurisdição. Portanto, não detém competência para realizar as intervenções solicitadas.
+ Ofício 7847 - Departamento de Estradas de Rodagem do Estado de São Paulo - Resposta a Requerimento
+RQN Requerimento 17281/2026
+ RQN
+ 17281/2026
+ Requerimento
+Requer seja encaminhado ao Departamento de Estradas de Rodagem do Estado e à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para a realização de operação tapa-buracos, de correção de depressões e de uma revitalização asfáltica geral nas pistas da Rodovia MG-329, no trecho que interliga Rio Casca, Ponte Nova e Viçosa, com a execução de outras medidas que especifica.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER informou que, para o trecho Ponte Nova - Viçosa, está em elaboração um projeto de restauração. Já o trecho Ponte Nova - Rio Casca está sob gestão da concessionária Rota da Liberdade S.A.. Assim, o DER esclareceu que as solicitações relativas ao trecho concedido devem ser analisadas pela ARTEMIG.
+ Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A Seinfra detalhou as obras de ampliação e melhoria previstas no contrato de concessão para o trecho entre Ponte Nova e Rio Casca, que devem ser finalizadas até o quarto ano da concessão.
+ Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17282/2026
+ RQN
+ 17282/2026
+ Requerimento
+Requer seja encaminhado ao Departamento Nacional de Infraestrutura de Transporte pedido de providências para realização de operação emergencial de tapa-buracos e revitalização da sinalização horizontal na BR-458, no trecho urbano de Ipatinga, bem como para inclusão desse trecho em projeto de recuperação asfáltica.
+ Resposta:
+ Departamento Nacional de Infraestrutura de Transporte
+ O Dnit encaminhou ofício informando que o segmento da BR-458/MG mencionado encontra-se contemplado pelo Contrato n° 06 00744/2024, destinado a execução de serviços de manutenção e conservação rodoviária. 
+No que se refere a inclusao do trecho urbano do Municipio de Ipatinga/MG em projeto de recuperação do pavimento, esclareceu que há previsão de execução de intervenções de caráter funcional, destinadas à restauração das condições de trafegabilidade da via, cuja implementação se condiciona a disponibilidade de recursos orçamentários.
+No que se refere a revitalização da sinalização horizontal, informa-se que o
+segmento está contemplado pelo Programa BR-Legal 2. Atualmente, encontram-se em andamento os procedimentos técnicos e administrativos.
+ Ofício 170771/2026/DG-COPAR/DG/DNIT SEDE - Departamento Nacional de Infraestrutura de Transporte - Resposta a Requerimento
+RQN Requerimento 17284/2026
+ RQN
+ 17284/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e ao Departamento de Estradas de Rodagem do Estado pedido de providências para obras urgentes de manutenção e melhorias na estrada do Município de Piau.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER informou a execução recente de serviços de conservação viária, em abril de 2026, e também a mobilização de equipes para corrigir um processo erosivo localizado no km 5,8 da referida rodovia.
+ Anexo 1 - Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A Seinfra encaminhou ofício do DER, que informou a execução recente de serviços de conservação viária, em abril de 2026, e também a mobilização de equipes para corrigir um processo erosivo localizado no km 5,8 da referida rodovia.
+ Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17285/2026
+ RQN
+ 17285/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e ao Departamento de Estradas de Rodagem do Estado de Minas Gerais pedido de providências para a realização de reparos urgentes na estrada de acesso ao Município de Piau, nas proximidades do Sítio Guaxini.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER informou que os serviços de conservação na Rodovia AMG-3060, na entrada do Município de Piau, foram realizados no final de abril de 2026. Relatou que foi elaborado um projeto definitivo de recuperação para solucionar a instabilidade identificada em um talude no local. Acrescentou que a recuperação de um ponto de erosão no km 5,8 da referida rodovia encontra-se em fase de mobilização de equipamentos e equipe.
+ Anexo 1 - Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A Seinfra encaminhou ofício do DER, que informou que os serviços de conservação na Rodovia AMG-3060, na entrada do Município de Piau, foram realizados no final de abril de 2026. Relatou que foi elaborado um projeto definitivo de recuperação para solucionar a instabilidade identificada em um talude no local. Acrescentou que a recuperação de um ponto de erosão no km 5,8 da referida rodovia encontra-se em fase de mobilização de equipamentos e equipe.
+ Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17286/2026
+ RQN
+ 17286/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e ao Departamento de Estradas de Rodagem do Estado pedido de providências para a realização de reparos urgentes no asfalto da estrada do Município de Piau, nas proximidades do Sítio Boa Esperança, no Km 2.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER informou que os serviços de conservação e manutenção viária solicitados já estão em execução no local.
+ Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A Seinfra encaminhou ofício do DER, que informou que os serviços de conservação e manutenção viária solicitados já estão em execução no local.
+ Anexo 1 - Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17288/2026
+ RQN
+ 17288/2026
+ Requerimento
+Requer seja encaminhado à Agência Nacional de Transportes Terrestres, em Brasília (DF), à Via Cristais, em Contagem, e à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para que realizem estudo de viabilidade técnica para implantação de transporte metropolitano sobre trilhos no trecho da BR-040 que atende os Municípios de Ribeirão das Neves e Contagem.
+ Resposta:
+ Agência Nacional de Transportes Terrestres
+ A ANTT afirmou que o requerimento não deixa claro o escopo da demanda e que por isso não pode ser manifestar a respeito.
+ OFÍCIO SEI Nº 22798/2026/CODEM/AESRIC/DIR-ANTT - Agência Nacional de Transportes Terrestres - Resposta a Requerimento
+RQN Requerimento 17296/2026
+ RQN
+ 17296/2026
+ Requerimento
+Requer seja encaminhado ao Departamento Nacional de Infraestrutura de Transporte pedido de providências para a instalação de quatro dispositivos redutores de velocidade (quebra-molas) na Rodovia BR-040, na entrada e na saída do Distrito de Correia de Almeida, no Município de Barbacena, sendo dois na altura do Km 720 e dois na altura do Km 721, em ambas as pistas de rolamento.
+ Resposta:
+ Departamento Nacional de Infraestrutura de Transporte
+ O DNIT informou que o trecho em questão não se encontra sob sua tutela e por isso não pode atender a demanda.
+ Ofício 170771/2026/DG-COPAR/DG/DNIT SEDE - Departamento Nacional de Infraestrutura de Transporte - Resposta a Requerimento
+RQN Requerimento 17767/2026
+ RQN
+ 17767/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para a realização de estudo de viabilidade técnica e operacional visando à reativação da linha de transporte coletivo intermunicipal direta entre os Municípios de Santana de Pirapama e Belo Horizonte.
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A Seinfra informou que entrou em contato com a empresa delegatária responsável pela operação da linha intermunicipal em questão, solicitando informações acerca da viabilidade de eventual retomada da operação, além de dados relacionados ao potencial de demanda, às condições operacionais necessárias à prestação do serviço e a eventuais restrições de natureza técnica, econômica ou regulatória que pudessem impactar a reativação da linha. Em resposta, a empresa Saritur manifestou formalmente não possuir interesse, neste momento, na reativação e operação da linha, sem apresentar os dados solicitados. Diante da manifestação de desinteresse e ausência de elementos técnicos, a Seinfra concluiu pela impossibilidade de avançar na análise de reativação.
+ Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17768/2026
+ RQN
+ 17768/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para realização de estudo de viabilidade técnica e operacional para implantação de paradas regulares de ônibus no Município de Bom Jesus do Amparo, com a adoção das medidas que especifica.
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A SEINFRA informou que realizou o estudo de viabilidade para a implantação de paradas regulares nos pontos em questão porém concluiu por sua não viabilidade no momento.
+ Ofício SEINFRA/ARI nº. 1252/2026 - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17769/2026
+ RQN
+ 17769/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e à 29ª Unidade Regional do Departamento de Estradas de Rodagem do Estado de Minas Gerais, em Manhumirim, pedido de providências para execução de obras de calçamento nos trechos de estradas que especifica do Município de Simonésia.
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A Seinfra encaminhou o Ofício DER/ASSESSORIA nº. 1191/2026 informando que as vias indicadas no referido requerimento são estradas municipais, localizadas em comunidades rurais do Município de Simonésia, não integrando a malha rodoviária estadual sob circunscrição do DER-MG.
+ Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17772/2026
+ RQN
+ 17772/2026
+ Requerimento
+Requer seja encaminhado à Concessionária da Rodovia BR-262 MG S.A., em Uberaba, pedido de providências para a verificação das condições de segurança da curva localizada no Km 427 da Rodovia BR-262 e para a adoção das medidas corretivas necessárias.
+ Resposta:
+ Way 262 - Concessionária da Rodovia BR-262 MG S.A.
+ A concessionária informou que realizará uma vistoria no local para avaliar as condições da curva e, caso seja constatada alguma não conformidade, serão tomadas as devidas providências.
+ Ofício Way262 – 415/2026 – DIR - Way 262 - Concessionária da Rodovia BR-262 MG S.A. - Resposta a Requerimento
+RQN Requerimento 17774/2026
+ RQN
+ 17774/2026
+ Requerimento
+Requer seja encaminhado à Agência Nacional de Transportes Terrestres, em Brasília, e à Way-262 - Concessionária da Rodovia BR-262 MG S.A., em Uberaba, pedido de providências para realização de reparos no pavimento e melhoria da sinalização, pela concessionária, nas áreas de sua responsabilidade situadas no trevo de acesso a Juatuba e no entroncamento das Rodovias BR-262 e MG-050.
+ Resposta:
+ Agência Nacional de Transportes Terrestres
+ A ANTT confirmou a veracidade das informações prestadas pela concessionária e reafirmou que as obras de manutenção e melhoria do trecho estão em curso, com previsão de conclusão para 30 de setembro. Ainda, deixou, em anexo, um rol de documentos relativos ao processo das obras, além de contatos para a prestação de esclarecimentos adicionais.
+ Anexo 1 - Correio Eletrônico - Agência Nacional de Transportes Terrestres - Resposta a Requerimento
+ Resposta:
+ Way 262 - Concessionária da Rodovia BR-262 MG S.A.
+ A Concessionária informou que o trecho em questão não se encontra integralmente sob sua gestão mas que serviços de reparos na parte sob sua gestão estão agendados para o mês de agosto.
+ Ofício Way262 – 379/2026 – DIR - Way 262 - Concessionária da Rodovia BR-262 MG S.A. - Resposta a Requerimento
+RQN Requerimento 17775/2026
+ RQN
+ 17775/2026
+ Requerimento
+Requer seja encaminhado à Agência Reguladora de Transportes de Minas Gerais e à Via Nascentes, em Divinópolis, pedido de providências para realização de reparos no pavimento e melhoria da sinalização nas áreas de sua responsabilidade situadas no trevo de acesso a Juatuba e no entroncamento das Rodovias BR-262 e MG-050.
+ Resposta:
+ Via Nascentes - Nascente das Gerais
+ A Concessionária informou que os trechos sob sua administração já estão em conformidade com os parâmetros de segurança e qualidade esperados e que parte do trecho solicitado da MG-050 e a BR-262 não estão sob sua gestão.
+ Ofício NASC.0704/2026 – CONS - Concessionária Nascentes das Gerais - Resposta a Requerimento
+ Resposta:
+ Agência Reguladora de Transportes de Minas Gerais
+ A ARTEMIG informou que as áreas em questão não estão dentro do escopo do contrato da concessionária Via Nascentes, estando parte sob responsabilidade do DER e outras da concessionária da rodovia BR 262.
+ Anexo 1 - Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17776/2026
+ RQN
+ 17776/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e ao Departamento de Estradas de Rodagem do Estado de Minas Gerais pedido de providências para vistoria técnica e implantação e melhoria da sinalização de trânsito na rotatória de acesso à MG-424, na entrada de Pedro Leopoldo.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ Em resposta, o DER-MG informou que a sua 1ª Unidade Regional encontra-se em fase final de levantamento e consolidação dos quantitativos necessários para posterior encaminhamento à empresa responsável pela execução dos serviços. Informou também que a adequação da sinalização no trecho está prevista para julho de 2026, observada a conclusão dos procedimentos operacionais e administrativos necessários à mobilização das equipes e à execução das intervenções programadas. Dessa forma, afirmou que a demanda apresentada já se encontra contemplada na programação de manutenção da autarquia, com solução técnica definida e providências em andamento para a implementação das melhorias necessárias ao aprimoramento da organização do tráfego e da segurança viária no local.
+ Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ Em resposta, o DER-MG informou que a sua 1ª Unidade Regional encontra-se em fase final de levantamento e consolidação dos quantitativos necessários para posterior encaminhamento à empresa responsável pela execução dos serviços. Informou que a adequação da sinalização no trecho está prevista para julho de 2026, observada a conclusão dos procedimentos operacionais e administrativos necessários à mobilização das equipes e à execução das intervenções programadas.
+Dessa forma, considerou que a demanda apresentada já se encontra contemplada na programação e manutenção da autarquia, com solução técnica definida e providências em andamento para a implementação das melhorias necessárias ao aprimoramento da organização do tráfego e da segurança viária no local.
+ Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17777/2026
+ RQN
+ 17777/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e ao Departamento de Estradas de Rodagem do Estado de Minas Gerais pedido de providências para o cumprimento do prazo de pavimentação da MG-326 no segundo semestre de 2026 bem como para a divulgação da previsão de valores e do cronograma das etapas de licitação e execução das obras.
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A Seinfra encaminhou o Ofício DER/ASSESSORIA nº. 1238/2026 informando que, embora o trecho não esteja explícito no requerimento, entende que se trata do segmento compreendido entre o Distrito de Fonseca, no Município de Alvinópolis, e o Município de Catas Altas, integrante do escopo do
+Contrato DP-022/2023, celebrado com a empresa Ecoplan Engenharia Ltda. em 6 de novembro de 2023.
+DER esclareceu que o projeto está em fase final de elaboração, com conclusão prevista para o segundo semestre de 2026. Como os estudos técnicos já foram concluídos, restam apenas as etapas de consolidação e compatibilização dos seus elementos. Informou também que não é possível divulgar a previsão de valores nem o cronograma das etapas de licitação e execução da obra, uma vez que tais definições dependem da conclusão do projeto de engenharia, da consolidação do orçamento, da disponibilidade de recursos e da priorização administrativa.
+ Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17779/2026
+ RQN
+ 17779/2026
+ Requerimento
+Requer seja encaminhado à Subsecretaria de Obras e Infraestrutura da Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e ao Departamento de Estradas de Rodagem do Estado de Minas Gerais pedido de providências para a realização de estudo de tráfego da MG-326, com enfoque na circulação de veículos pesados.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER realizou o estudo de tráfego no trecho em questão e informou que utilizará o estudo em seu planejamento futuro.
+ Anexo 2 - Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+ Resposta:
+ Subsecretaria de Obras e Infraestrutura da Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A SEINFRA encaminhou o estudo de tráfego feito pelo DER no trecho em questão e informou que utilizará o estudo em seu planejamento futuro.
+ Ofício - Subsecretaria de Obras e Infraestrutura da Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17780/2026
+ RQN
+ 17780/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e ao Departamento de Estradas de Rodagem do Estado de Minas Gerais pedido de providências para que seja incluída, no projeto executivo referente a pavimentação da Rodovia MG-326, a construção de via de contorno externo com o objetivo de redirecionamento dos veículos de carga pesada, que têm causado grande transtorno ao Distrito de Fonseca, no Município de Alvinópolis.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER informou que o pedido para a providência de uma via de contorno externo já foi incluída no projeto executivo.
+ Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A SEINFRA encaminhou o ofício do DER que informou que o pedido para a construção de uma via de contorno externo já foi incluída no projeto executivo.
+ Anexo 1 - Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17784/2026
+ RQN
+ 17784/2026
+ Requerimento
+Requer seja encaminhado ao Departamento de Estradas de Rodagem do Estado de Minas Gerais pedido de providências para que seja feita a manutenção do trecho não pavimentado da MG- 326 e sejam informados à população os recursos previstos e dispendidos nas ações de manutenção da via.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER informou que diversas medidas foram providenciadas pós periódo de chuva no trecho da rodovia. Novas ações e aporte de recursos na via serão consideradas após avaliação técnica, a disponibilidade de recursos e a programação operacional.
+ Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+RQN Requerimento 17900/2026
+ RQN
+ 17900/2026
+ Requerimento
+Requer seja encaminhado ao governador do Estado e à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para viabilização e execução das obras de duplicação da Rodovia BR-135, especificamente no trecho compreendido entre os Municípios de Corinto e Bocaiúva.
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ Segundo ofício da Agência Reguladora de Transportes do Estado de Minas Gerais - Artemig - encaminhado pela Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Seinfra -, a duplicação do trecho citado da BR-135 não está incluída no escopo da concessão administrada pela empresa Ecovias Norte Minas. 
+A Artemig informou, contudo, que, considerando pedidos anteriores semelhantes, a concessionária está elaborando estudos para a possível inclusão desse trecho em renegociações do contrato. Dessa maneira, julgou que o pedido pode eventualmente ser atendido em revisões contratuais, que são realizadas a cada cinco anos.
+ Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 17901/2026
+ RQN
+ 17901/2026
+ Requerimento
+Requer seja encaminhado ao Departamento Nacional de Infraestrutura de Transportes pedido de providências para que realize operação tapa-buracos na Rodovia BR-262, no trecho situado entre Matipó e Realeza.
+ Resposta:
+ Departamento Nacional de Infraestrutura de Transporte
+ O Dnit declarou que executou o serviço de tapa-buracos no trecho requerido.
+ Ofício 198325/2026/DG-COPAR/DG/DNIT SEDE - Departamento Nacional de Infraestrutura de Transporte - Resposta a Requerimento
+RQN Requerimento 17903/2026
+ RQN
+ 17903/2026
+ Requerimento
+Requer seja encaminhado ao Departamento Nacional de Infraestrutura de Transportes pedido de providências para a construção de passarela ou de passagem subterrânea no trecho da BR-116 que especifica.
+ Resposta:
+ Departamento Nacional de Infraestrutura de Transporte
+ Segundo o DNIT, o trecho da BR-116 mencionado no pedido de providências está em processo de concessão para a iniciativa privada, e por isso a análise da demanda deverá ser realizada após a assunção da via por parte da concessionária, o que deverá ocorrer ainda em julho de 2026.
+ Ofício 198325/2026/DG-COPAR/DG/DNIT SEDE - Departamento Nacional de Infraestrutura de Transporte - Resposta a Requerimento
+RQN Requerimento 17904/2026
+ RQN
+ 17904/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e ao Departamento de Estradas de Rodagem do Estado de Minas Gerais pedido de providências para a retomada do horário de 4h45min da linha 5297 (Pedro Leopoldo - Terminal Vilarinho), com saída de Pedro Leopoldo.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER informou que não possui competência administrativa para deliberar sobre a alteração de ofertas operacionais no sistema metropolitano e que a definição de quadros de horários de linhas de transporte é tema afeto à SEINFRA.
+ Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A Seinfra optou por manter o quadro de horários atual, não autorizando o restabelecimento imediato da partida das 4h45min.
+O órgão justificou a negativa apontando a inexistência de superlotação e a necessidade de manter o equilíbrio econômico-financeiro e a modicidade tarifária do sistema, ressalvando que novas adequações poderão ser promovidas caso se identifique alteração relevante no perfil da demanda de passageiros.
+Informou, também, que a alteração do horário não decorreu da pandemia, mas de uma readequação implementada em 3 de janeiro de 2022, na qual as partidas das 4h45min e das 5h10min foram unificadas em uma viagem única às 5h00min.
+ Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 18019/2026
+ RQN
+ 18019/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Governo pedido de providências para que seja conferida prioridade às intervenções em trechos localizados próximo à calha do Rio Doce.
+ Resposta:
+ Secretaria de Estado de Governo
+ O DER ressaltou a relevância dos recursos providos pelo Acordo Judicial de Reparação pelo Rompimento da Barragem do Fundão para a melhoria das vias e compartilhou uma tabela das intervenções que estão em andamento em razão desses provimentos.
+ Anexo 1 - Ofício - Secretaria de Estado de Governo - Resposta a Requerimento
+RQN Requerimento 18308/2026
+ RQN
+ 18308/2026
+ Requerimento
+Requer seja encaminhado ao Ministério dos Transportes e ao Departamento Nacional de Infraestrutura de Transporte pedido de providências para a execução de vistoria técnica e de obras de reparo e reforço estrutural na ponte sobre o Rio das Velhas localizada na Rodovia BR-365, no Distrito de Barra do Guaicuí.
+ Resposta:
+ Departamento Nacional de Infraestrutura de Transporte
+ O Dnit enviou ofício no qual informa que a ponte sobre o Rio das Velhas, situada no km 141,30 da BR-365, permanece sob monitoramento estrutural contínuo, com vistas ao acompanhamento do seu comportamento e à definição das intervenções necessárias à sua recuperação. 
+Nesse contexto, encontram-se em andamento as providências técnicas, administrativas e contratuais destinadas à recuperação da estrutura e ao restabelecimento das condições adequadas de operação e segurança da travessia, conferindo-se prioridade à adoção das medidas necessárias para a
+solução da demanda. Registra-se, ainda, que foram aprovados o Anteprojeto
+Paramétrico, o Orçamento Paramétrico e o Componente Ambiental Emergencial referentes à demolição e reconstrução da ponte sobre o Rio das Velhas, na Barra do Guaicuí, representando marco relevante para a
+implementação da solução definitiva. 
+Por fim, encontram-se em fase conclusiva de elaboração os elementos técnicos complementares indispensáveis à continuidade dos procedimentos voltados à contratação e à execução das obras.
+ Anexo 1 - Ofício 221863 - Departamento Nacional de Infraestrutura de Transporte - Resposta a Requerimento
+ Resposta:
+ Ministério dos Transportes
+ O Ministério dos Transportes enviou ofício do Dnit no qual informa que a ponte sobre o Rio das Velhas, situada no km 141,30 da BR-365, permanece sob monitoramento estrutural contínuo, com vistas ao acompanhamento do seu comportamento e à definição das intervenções necessárias à sua recuperação. 
+Nesse contexto, encontram-se em andamento as providências técnicas, administrativas e contratuais destinadas à recuperação da estrutura e ao restabelecimento das condições adequadas de operação e segurança da travessia, conferindo-se prioridade à adoção das medidas necessárias para a
+solução da demanda. Registra-se, ainda, que foram aprovados o Anteprojeto
+Paramétrico, o Orçamento Paramétrico e o Componente Ambiental Emergencial referentes à demolição e reconstrução da ponte sobre o Rio das Velhas, na Barra do Guaicuí, representando marco relevante para a
+implementação da solução definitiva. 
+Por fim, encontram-se em fase conclusiva de elaboração os elementos técnicos complementares indispensáveis à continuidade dos procedimentos voltados à contratação e à execução das obras.
+ Anexo 2 - OFÍCIO Nº 1138/2026/ASPAR/GM - Ministério dos Transportes - Resposta a Requerimento
+RQN Requerimento 18309/2026
+ RQN
+ 18309/2026
+ Requerimento
+Requer seja encaminhado ao Departamento Nacional de Infraestrutura de Transportes pedido de providências para a recuperação da BR-367, no trecho que vai de Itinga a Itaobim.
+ Resposta:
+ Departamento Nacional de Infraestrutura de Transporte
+ O DNIT informou que o trecho em questão não conta no momento com contrato de manutenção mas que providências para a contratação foram tomadas.
+ OFÍCIO Nº 230137/2026/DG-COPAR/DG/DNIT SEDE - Ministério dos Transportes - Resposta a Requerimento
+RQN Requerimento 18310/2026
+ RQN
+ 18310/2026
+ Requerimento
+Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e ao Departamento de Estradas de Rodagem do Estado de Minas Gerais pedido de providências para realização de melhorias e serviços de manutenção na Rodovia LMG-758, que liga Belo Oriente a Virginópolis.
+ Resposta:
+ Departamento de Estradas de Rodagem do Estado de Minas Gerais
+ O DER-MG afirmou que o trecho encontra-se sob contrato de conservação rotineira e que realizará visita in loco nas próximas semanas para averiguar a situação da via e identificar a aplicação de eventuais intervenções adicionais.
+ Ofício - Departamento de Edificações e Estradas de Rodagem do Estado de Minas Gerais - Resposta a Requerimento
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ A Seinfra encaminhou ofício do DER-MG no qual o órgão informa que o trecho está sob contrato de conservação rotineira. O departamento acrescentou que fará uma vistoria in loco nas próximas semanas para avaliar as condições da via e verificar a necessidade de intervenções adicionais.
+ Anexo 1 - Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+RQN Requerimento 18311/2026
+ RQN
+ 18311/2026
+ Requerimento
+Requer seja encaminhado ao governador do Estado, ao Departamento de Estradas de Rodagem do Estado de Minas Gerais e à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para realização de serviços de recapeamento asfáltico e manutenção geral da Rodovia Cícero Dumont, que dá acesso ao Município de Francisco Dumont.
+ Resposta:
+ Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias
+ Seinfra apenas encaminha ofício do DER-MG cuja análise já foi realizada.
+ Anexo 1 - Ofício - Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias - Resposta a Requerimento
+ Designação de relator 
+Nenhuma matéria recebida para designação de relator.
+ 2ª Parte da reunião
+ Ordem do Dia
+Pareceres de redação final aprovados
+PL Projeto de Lei 3783/2025
+ PL
+ 3783/2025
+ Projeto de Lei
+PL Projeto de Lei 3968/2025
+ PL
+ 3968/2025
+ Projeto de Lei
+1ª Fase
+Discussão e votação de parecer sobre proposição sujeita a apreciação do plenário
+PL Projeto de Lei 241/2019
+ PL
+ 241/2019
+ Projeto de Lei
+ 2º Turno
+ Ementa:
+ Dispõe sobre o transporte de animais domésticos e da fauna silvestre no serviço rodoviário intermunicipal de transporte coletivo de passageiros no Estado.
+ Autoria:
+ Dep. Noraldino Júnior
+ Relatoria: Dep. Celinho Sintrocel
+ Resultado:
+ Parecer pela aprovação na forma do vencido em 1º turno -
+ Aprovado
+PL Projeto de Lei 497/2019
+ PL
+ 497/2019
+ Projeto de Lei
+ 1º Turno
+ Ementa:
+ Dispõe sobre a preferência para o uso de assentos nos veículos de transporte público coletivo no âmbito do Estado e dá outras providências.
+ Autoria:
+ Dep. Alencar da Silveira Jr.
+ Relatoria: Dep. Celinho Sintrocel
+ Resultado:
+ Parecer pela aprovação na forma do Substitutivo nº 2 -
+ Aprovado
+PL Projeto de Lei 1232/2019
+ PL
+ 1232/2019
+ Projeto de Lei
+ 1º Turno
+ Ementa:
+ Dispõe sobre a criação da campanha "Meu corpo não é coletivo - assédio, importunação e violência sexuais nos ônibus são crimes", com o objetivo de combater e prevenir a ocorrência de assédio, importunação e violência sexuais dentro dos ônibus no Estado.
+ Autoria:
+ Dep. Delegada Sheila
+ Relatoria: Dep. Celinho Sintrocel
+ Resultado:
+ Parecer pela aprovação na forma do Substitutivo nº 1 da Comissão de Constituição e Justiça -
+ Aprovado
+PL Projeto de Lei 3038/2024
+ PL
+ 3038/2024
+ Projeto de Lei
+ 1º Turno
+ Ementa:
+ Dispõe sobre a desafetação do trecho de rodovia que especifica e autoriza o Poder Executivo a doar ao Município de Borda da Mata a área correspondente.
+ Autoria:
+ Dep. Dr. Maurício
+ Relatoria: Dep. Celinho Sintrocel
+ Resultado:
+ Parecer pela aprovação -
+ Aprovado
+PL Projeto de Lei 4392/2025
+ PL
+ 4392/2025
+ Projeto de Lei
+ 1º Turno
+ Ementa:
+ Dispõe sobre a desafetação de trechos da Rodovia LMG-615 e a sua transferência para o domínio do Município de Barão do Monte Alto.
+ Autoria:
+ Dep. Rafael Martins
+ Relatoria: Dep. Celinho Sintrocel
+ Resultado:
+ Parecer pela aprovação na forma do Substitutivo nº 1 da Comissão de Constituição e Justiça -
+ Aprovado
+PL Projeto de Lei 4988/2025
+ PL
+ 4988/2025
+ Projeto de Lei
+ 1º Turno
+ Ementa:
+ Dispõe sobre a desafetação do trecho de rodovia que especifica e autoriza o Poder Executivo a doar ao Município de Nanuque a área correspondente.
+ Autoria:
+ Dep. Carlos Pimenta
+ Relatoria: Dep. Rafael Martins
+ Resultado:
+ Redistribuída a proposição
+ Dep. Celinho Sintrocel
+ Parecer pela aprovação na forma do Substitutivo nº 1 da Comissão de Constituição e Justiça -
+ Aprovado
+PL Projeto de Lei 5731/2026
+ PL
+ 5731/2026
+ Projeto de Lei
+ 1º Turno
+ Ementa:
+ Dispõe sobre a desafetação dos trechos de rodovia que especifica e autoriza o Poder Executivo a doá-los ao Município de Nazareno.
+ Autoria:
+ Dep. Lucas Lasmar
+ Relatoria: Dep. Thiago Cota
+ Resultado:
+ Redistribuída a proposição
+ Dep. Celinho Sintrocel
+ Parecer pela aprovação na forma do Substitutivo nº 1 da Comissão de Constituição e Justiça -
+ Aprovado
+2ª Fase
+Discussão e votação de proposições que dispensam a apreciação do plenário
+PL Projeto de Lei 4989/2025
+ PL
+ 4989/2025
+ Projeto de Lei
+ Turno Único
+ Ementa:
+ Dá denominação à Rodovia LMG-719, no Município de Nanuque.
+ Autoria:
+ Dep. Carlos Pimenta
+ Situação: parecer pela aprovação
+ Relatoria: Dep. Celinho Sintrocel
+ Resultado:
+ Aprovada a proposição, em votação nominal, nos termos da Emenda à Constituição nº 91 de 2013.
+ Votação: 
+ Dep. Carlos Pimenta votou "Sim"
+ , Dep. Celinho Sintrocel votou "Sim"
+ , Dep. Tito Torres votou "Sim"
+RQN Requerimento 20451/2026
+ RQN
+ 20451/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado ao Departamento de Estradas de Rodagem do Estado de Minas Gerais pedido de providências para o recapeamento asfáltico de aproximadamente 27km da Rodovia MG-108, no trecho entre Mutum e Aimorés.
+ Autoria:
+ Dep. Marli Ribeiro
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20509/2026
+ RQN
+ 20509/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado ao Departamento Estadual de Trânsito de Minas Gerais pedido de providências para aprimoramento dos sistemas e dos processos de transferência veicular, que rotineiramente se têm mostrado inoperantes e inconsistentes, prejudicando os usuários e os prestadores desse serviço.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20521/2026
+ RQN
+ 20521/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Secretaria de Estado de Planejamento e Gestão pedido de providências para a realização de concurso público para provimento dos cargos que especifica na Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e no Departamento de Estradas de Rodagem do Estado de Minas Gerais.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20595/2026
+ RQN
+ 20595/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Prefeitura Municipal de Ribeirão das Neves pedido de providências para realização de obras de melhoria nos logradouros públicos que especifica.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20596/2026
+ RQN
+ 20596/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Prefeitura Municipal de Sabará pedido de providências para pavimentação asfáltica dos logradouros públicos que especifica, por onde circula a linha de ônibus 9030.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20597/2026
+ RQN
+ 20597/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Prefeitura Municipal de Vespasiano pedido de providências para reforma da pavimentação asfáltica nos logradouros públicos que especifica, por onde circula a linha de ônibus 627.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20573/2026
+ RQN
+ 20573/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para a regulamentação do transporte de bicicletas nos ônibus do transporte público rodoviário intermunicipal e no transporte público metropolitano.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20574/2026
+ RQN
+ 20574/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para que seja realizado um fórum metropolitano sobre comunicação no transporte público, visando à elaboração de plano de comunicação eficiente para os usuários do transporte público metropolitano.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20558/2026
+ RQN
+ 20558/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para o asfaltamento do trecho da MG-406 localizado entre Almenara e Pedra Azul.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20559/2026
+ RQN
+ 20559/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado ao Departamento Nacional de Infraestrutura de Transportes pedido de providências para a realização de obra de adequação e regularização das condições de segurança e acessibilidade do acesso ao Campus Almenara do Instituto Federal do Norte de Minas Gerais, localizado na BR-367.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20560/2026
+ RQN
+ 20560/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado ao Departamento de Estradas de Rodagem de Minas Gerais pedido de providências para a realização de estudos e obras de duplicação e reestruturação da Rodovia MGC-367 no trecho da Serra do Gombô, próximo ao Município de Diamantina; a pavimentação de estradas rurais de acesso aos distritos do Município de Coração de Jesus; e a ampliação dos investimentos na infraestrutura rodoviária da região Norte do Estado, com prioridade para os corredores e trechos que especifica.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20577/2026
+ RQN
+ 20577/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias e à Agência de Desenvolvimento da Região Metropolitana de Belo Horizonte pedido de providências para a implantação de bilhete único metropolitano no transporte coletivo da Região Metropolitana de Belo Horizonte.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20588/2026
+ RQN
+ 20588/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Secretaria de Estado de Agricultura, Pecuária e Abastecimento pedido de providências para que envide esforços para realizar o cascalhamento das estradas vicinais da zona rural do Município de Josenópolis e implantar melhorias nessas estradas.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20589/2026
+ RQN
+ 20589/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Secretaria de Estado de Agricultura, Pecuária e Abastecimento pedido de providências para que envide esforços e destine recursos para a recuperação das estradas de acesso às instalações da Associação Comunitária dos Pequenos Produtores Rurais de São Bartolomeu, no Município de Brasília de Minas.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20590/2026
+ RQN
+ 20590/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Secretaria de Estado de Agricultura, Pecuária e Abastecimento pedido de providências para que envide esforços para recuperar as estradas vicinais do Município de Brasília de Minas.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20591/2026
+ RQN
+ 20591/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para que envide esforços e destine recursos para a pavimentação asfáltica da Rodovia LMG-656, no trecho que liga os Municípios de Lagoa dos Patos e Ibiaí.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20594/2026
+ RQN
+ 20594/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Prefeitura Municipal de Nova Lima pedido de providências para que seja realizada a reforma da pavimentação asfáltica das Ruas Ministro Orozimbo Nonato e Milton Campos, no Bairro Vila Castela, e das vias por onde circula a linha de ônibus 9030.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20611/2026
+ RQN
+ 20611/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias pedido de providências para melhoria da infraestrutura e dos serviços dos sistemas de transporte coletivo intermunicipal e metropolitano de passageiros, com adoção das medidas que menciona.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20612/2026
+ RQN
+ 20612/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Superintendência de Mobilidade do Município de Belo Horizonte pedido de providências para a formalização de convênio visando à integração tarifária da linha 9030 (Castanheiras-Centro) com o metrô de Belo Horizonte.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20613/2026
+ RQN
+ 20613/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado à Agência Reguladora de Transportes de Minas Gerais pedido de providências para que avalie a possibilidade, em conjunto com outros órgãos estaduais afetos à questão, de substituir o pagamento da outorga restante da concessão da BR-135/LMG-754/MG-231, sob responsabilidade da Concessionária Ecovias Norte Minas, por novos investimentos em duplicação na BR-135/MG.
+ Autoria:
+ Participação Popular
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20691/2026
+ RQN
+ 20691/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado ao secretário nacional de Trânsito pedido de informações sobre o sistema de emplacamento atual e a atuação dos despachantes, com os esclarecimentos que especifica.
+ Autoria:
+ Trabalho, da Previdência e da Assistência Social
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20692/2026
+ RQN
+ 20692/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado ao Ministério Público pedido de providências para promover diálogo institucional com o Departamento Estadual de Trânsito de Minas Gerais visando à revisão da Portaria nº 248, de 15/4/2026, a fim de reduzir custos e facilitar o acesso dos cidadãos aos serviços de emplacamento veicular.
+ Autoria:
+ Trabalho, da Previdência e da Assistência Social
+ Resultado:
+ Aprovada a proposição
+RQN Requerimento 20720/2026
+ RQN
+ 20720/2026
+ Requerimento
+ Turno Único
+ Ementa:
+ Requer seja encaminhado ao Departamento de Trânsito de Minas Gerais pedido de providências para, conforme compromisso assumido na 15ª Reunião Ordinária da comissão, revisar a Portaria nº 248, de 15/4/2026, que estabelece o regulamento administrativo para o credenciamento de empresa estampadora de placa de identificação veicular e para o cadastramento de empresa fabricante de placa de identificação veicular no âmbito do Estado, realizando-se as alterações que especifica.
+ Autoria:
+ Trabalho, da Previdência e da Assistência Social
+ Resultado:
+ Aprovada a proposição
+3ª Fase
+Recebimento, discussão e votação de proposições da comissão
+ Nenhuma proposição recebida ou discutida nesta reunião.
+ 3ª Parte da reunião
+ Realização de audiências, debates e apreciação de requerimentos
+1ª Fase
+ Realização de audiências e debates
+ Nenhuma audiência ou debate nesta reunião.
+2ª Fase
+ Recebimento e votação de requerimentos
+ Nenhum requerimento recebido ou votado nesta reunião.

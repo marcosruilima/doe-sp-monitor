@@ -6,5 +6,21 @@
   "ano": "2026",
   "hr": "14:00",
   "arquivo": "mg/almg/pautas/2026-12-09_1400_plenario.txt"
+ },
+ {
+  "data": "2026-12-14",
+  "dia": "14",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "08:30",
+  "arquivo": "mg/almg/pautas/2026-12-14_0830_plenario.txt"
+ },
+ {
+  "data": "2026-12-18",
+  "dia": "18",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "10:00",
+  "arquivo": "mg/almg/pautas/2026-12-18_1000_plenario.txt"
  }
 ]
