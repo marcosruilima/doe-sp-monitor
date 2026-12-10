@@ -2,1653 +2,6 @@
  {
   "colegiadosRelacionados": [
    {
-    "id": 12451,
-    "nome": "Comissão de Segurança Pública e Assuntos Penitenciários",
-    "sigla": "CSPAP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA CANCELADA",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 4/2026",
-    "dtDocumento": "2026-11-30",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026266,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000068,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/11/30/310000026266.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/11/30/310000026266_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 4,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "3ª Reunião Ordinária de 02/12/2026 às 14:00, da CSPAP.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000026266.html",
-    "txNomePDF": "310000026266_cv.pdf",
-    "txPath": "/docs/2026/11/30/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 4/2026",
-    "dtDocumento": "2026-11-25",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000025989,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000068,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/11/25/310000025989.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/11/25/310000025989_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 4,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "3ª Reunião Ordinária de 25/11/2026 às 17:00, da CSPAP.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000025989.html",
-    "txNomePDF": "310000025989_cv.pdf",
-    "txPath": "/docs/2026/11/25/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000068,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2017,
-   "txNome": "Plenário José Bonifácio"
-  },
-  "nuReuniao": 3,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Segurança Pública e Assuntos Penitenciários",
-  "status": {
-   "idStatus": 5,
-   "txNome": "Cancelada"
-  },
-  "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta Cancelada",
-  "txAssunto": "apreciar pauta anexa e tratar de assuntos de interesse da comissão. "
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000072,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 3,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "PL 632/2020, 139/2025 e 1066/2025"
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12455,
-    "nome": "Comissão de Defesa dos Direitos da Pessoa Humana, da Cidadania, da Participação e das Questões Sociais",
-    "sigla": "CDD",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [
-   {
-    "ano": null,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Áudio de Reunião de Comissão",
-    "dtDocumento": "2026-12-02",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026796,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000073,
-    "idSessao": null,
-    "idTipoDocumento": 20014,
-    "interessados": null,
-    "linkArquivo": "https://www3.al.sp.gov.br/legis/docs/audio/2026/12/2/310000026796.mp3",
-    "linkArquivoPDF": null,
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": null,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Reunião Conjunta (14:00)",
-    "tipo": "Áudio de Reunião de Comissão",
-    "txNomeArq": "310000026796.mp3",
-    "txNomePDF": null,
-    "txPath": "/docs/audio/2026/12/2/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000073,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Defesa dos Direitos da Pessoa Humana, da Cidadania, da Participação e das Questões Sociais, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "apreciação dos Projetos de Lei 370/2024 e  1265/2025"
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12444,
-    "nome": "Comissão de Constituição, Justiça e Redação",
-    "sigla": "CCJR",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   },
-   {
-    "id": 12450,
-    "nome": "Comissão de Infraestrutura",
-    "sigla": "CI",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Ata de Reunião de Comissão nº 1/2026",
-    "dtDocumento": "2026-12-02",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026808,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000074,
-    "idSessao": null,
-    "idTipoDocumento": 37,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026808.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026808_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 1,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Ata da Reunião Extraordinária da CCJR, CFOP e CI. Em 02/12/2026 às 14:00",
-    "tipo": "Ata de Reunião de Comissão",
-    "txNomeArq": "310000026808.html",
-    "txNomePDF": "310000026808_cv.pdf",
-    "txPath": "/docs/2026/12/2/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000074,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Finanças, Orçamento e Planejamento, Comissão de Infraestrutura",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação do Projeto de Lei nº 883, de 2026, de autoria do Deputado Itamar Borges, que estabelece medidas de proteção e segurança jurídica às cooperativas de eletrificação rural e aos produtores rurais, relativas à utilização de faixas de domínio rodoviárias e ao manejo da vegetação nas faixas de segurança das redes de distribuição de energia elétrica, no Estado."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12444,
-    "nome": "Comissão de Constituição, Justiça e Redação",
-    "sigla": "CCJR",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Ata de Reunião de Comissão nº 1/2026",
-    "dtDocumento": "2026-12-02",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026830,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000075,
-    "idSessao": null,
-    "idTipoDocumento": 37,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/3/310000026830.pdf",
-    "linkArquivoPDF": null,
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 1,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Ata da Reunião Extraordinária da CCJR e CFOP. Em 02/12/2026 às 14:00",
-    "tipo": "Ata de Reunião de Comissão",
-    "txNomeArq": "310000026830.pdf",
-    "txNomePDF": null,
-    "txPath": "/docs/2026/12/3/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000075,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": null
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 1000001015,
-    "nome": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
-    "sigla": "CDDPD",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Ata de Reunião de Comissão nº 1/2026",
-    "dtDocumento": "2026-12-02",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026807,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000076,
-    "idSessao": null,
-    "idTipoDocumento": 37,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026807.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026807_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 1,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Ata da Reunião Extraordinária da CDDPD e CFOP. Em 02/12/2026 às 14:00",
-    "tipo": "Ata de Reunião de Comissão",
-    "txNomeArq": "310000026807.html",
-    "txNomePDF": "310000026807_cv.pdf",
-    "txPath": "/docs/2026/12/2/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000076,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Defesa dos Direitos das Pessoas com Deficiência, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": null
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12444,
-    "nome": "Comissão de Constituição, Justiça e Redação",
-    "sigla": "CCJR",
-    "tipo": null
-   },
-   {
-    "id": 1000000297,
-    "nome": "Comissão de Defesa e dos Direitos das Mulheres",
-    "sigla": "CDDM",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000078,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Defesa e dos Direitos das Mulheres, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação do Projeto de Lei nº 864/2026."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 1000000297,
-    "nome": "Comissão de Defesa e dos Direitos das Mulheres",
-    "sigla": "CDDM",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000079,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Defesa e dos Direitos das Mulheres, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação do Projeto de Lei nº 1197/2025."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 1000000297,
-    "nome": "Comissão de Defesa e dos Direitos das Mulheres",
-    "sigla": "CDDM",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000080,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 1,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Defesa e dos Direitos das Mulheres",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação do Projeto de Lei nº 176/2024."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12446,
-    "nome": "Comissão de Saúde",
-    "sigla": "CS",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Ata de Reunião de Comissão nº 1/2026",
-    "dtDocumento": "2026-12-03",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026945,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000081,
-    "idSessao": null,
-    "idTipoDocumento": 37,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/3/310000026945.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/3/310000026945_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 1,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Ata da Reunião Extraordinária da CS e CFOP. Em 02/12/2026 às 14:00",
-    "tipo": "Ata de Reunião de Comissão",
-    "txNomeArq": "310000026945.html",
-    "txNomePDF": "310000026945_cv.pdf",
-    "txPath": "/docs/2026/12/3/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000081,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Saúde, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": null
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12446,
-    "nome": "Comissão de Saúde",
-    "sigla": "CS",
-    "tipo": null
-   },
-   {
-    "id": 12444,
-    "nome": "Comissão de Constituição, Justiça e Redação",
-    "sigla": "CCJR",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Ata de Reunião de Comissão nº 1/2026",
-    "dtDocumento": "2026-12-03",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026969,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000082,
-    "idSessao": null,
-    "idTipoDocumento": 37,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/3/310000026969.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/3/310000026969_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 1,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Ata da Reunião Extraordinária da CS, CCJR e CFOP. Em 02/12/2026 às 14:00",
-    "tipo": "Ata de Reunião de Comissão",
-    "txNomeArq": "310000026969.html",
-    "txNomePDF": "310000026969_cv.pdf",
-    "txPath": "/docs/2026/12/3/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000082,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Saúde, Comissão de Constituição, Justiça e Redação, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": null
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12444,
-    "nome": "Comissão de Constituição, Justiça e Redação",
-    "sigla": "CCJR",
-    "tipo": null
-   },
-   {
-    "id": 12452,
-    "nome": "Comissão de Administração Pública e Relações do Trabalho",
-    "sigla": "CAPRT",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Ata de Reunião de Comissão nº 1/2026",
-    "dtDocumento": "2026-12-03",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026852,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000084,
-    "idSessao": null,
-    "idTipoDocumento": 37,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/3/310000026852.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/3/310000026852_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 1,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Ata da Reunião Extraordinária da CCJR, CAPRT e CFOP. Em 02/12/2026 às 14:00",
-    "tipo": "Ata de Reunião de Comissão",
-    "txNomeArq": "310000026852.html",
-    "txNomePDF": "310000026852_cv.pdf",
-    "txPath": "/docs/2026/12/3/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000084,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Administração Pública e Relações do Trabalho, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação dos PLs 470/2026 e 548/2026."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12448,
-    "nome": "Comissão de Assuntos Desportivos",
-    "sigla": "CAD",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000085,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Assuntos Desportivos, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação do Projeto de Lei nº 624/2025."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12452,
-    "nome": "Comissão de Administração Pública e Relações do Trabalho",
-    "sigla": "CAPRT",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000087,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Administração Pública e Relações do Trabalho, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação dos PLs 337/2025 e 743/2023"
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12444,
-    "nome": "Comissão de Constituição, Justiça e Redação",
-    "sigla": "CCJR",
-    "tipo": null
-   },
-   {
-    "id": 12453,
-    "nome": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
-    "sigla": "CMADS",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000088,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Meio Ambiente e Desenvolvimento Sustentável, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação do PL 354/2026"
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12447,
-    "nome": "Comissão de Educação e Cultura",
-    "sigla": "CEC",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000089,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Educação e Cultura, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação das seguintes proposituras: PL 584/2025; PL 644/2025; PL 732/2025; PL 914/2025; PL 921/2025; PL 1239/2025; PL 1249/2025; PL 83/2026; PL 189/2026; PL 387/2026."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12453,
-    "nome": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
-    "sigla": "CMADS",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000090,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Meio Ambiente e Desenvolvimento Sustentável, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação dos PLs 102/2026, 1181/2025 e 99/2026"
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12447,
-    "nome": "Comissão de Educação e Cultura",
-    "sigla": "CEC",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000091,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 1,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Educação e Cultura",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação do PL 703/2024 e do PL 721/2025."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 8520,
-    "nome": "Comissão de Transportes e Comunicações",
-    "sigla": "CTC",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000092,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 1,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Transportes e Comunicações",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos do interesse desta Comissão."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 1000001016,
-    "nome": "Comissão de Turismo",
-    "sigla": "CT",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000093,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Turismo, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação do PLC 51/2025"
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12444,
-    "nome": "Comissão de Constituição, Justiça e Redação",
-    "sigla": "CCJR",
-    "tipo": null
-   },
-   {
-    "id": 12454,
-    "nome": "Comissão de Atividades Econômicas",
-    "sigla": "CAE",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000094,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Atividades Econômicas, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação do PL 349/2026."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12454,
-    "nome": "Comissão de Atividades Econômicas",
-    "sigla": "CAE",
-    "tipo": null
-   },
-   {
-    "id": 12449,
-    "nome": "Comissão de Assuntos Metropolitanos e Municipais",
-    "sigla": "CAMM",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000095,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Atividades Econômicas, Comissão de Assuntos Metropolitanos e Municipais, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação do PL 120/2024"
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 8520,
-    "nome": "Comissão de Transportes e Comunicações",
-    "sigla": "CTC",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000096,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Transportes e Comunicações, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos do interesse desta Comissão."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 1000000128,
-    "nome": "Comissão de Defesa dos Direitos do Consumidor",
-    "sigla": "CDDC",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 1/2026",
-    "dtDocumento": "2026-12-03",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026976,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000097,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/3/310000026976.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/3/310000026976_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 1,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Reunião Extraordinária de 02/12/2026 às 14:00, da CFOP e CDDC.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000026976.html",
-    "txNomePDF": "310000026976_cv.pdf",
-    "txPath": "/docs/2026/12/3/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Ata de Reunião de Comissão nº 1/2026",
-    "dtDocumento": "2026-12-02",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026824,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000097,
-    "idSessao": null,
-    "idTipoDocumento": 37,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026824.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026824_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 1,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Ata da Reunião Extraordinária da CDDC e CFOP. Em 02/12/2026 às 14:00",
-    "tipo": "Ata de Reunião de Comissão",
-    "txNomeArq": "310000026824.html",
-    "txNomePDF": "310000026824_cv.pdf",
-    "txPath": "/docs/2026/12/2/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 1/2026",
-    "dtDocumento": "2026-12-01",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026587,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000097,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/1/310000026587.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/1/310000026587_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 1,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Reunião Extraordinária de 02/12/2026 às 14:00, da CDDC e CFOP.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000026587.html",
-    "txNomePDF": "310000026587_cv.pdf",
-    "txPath": "/docs/2026/12/1/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000097,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Defesa dos Direitos do Consumidor, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos do interesse desta Comissão."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12449,
-    "nome": "Comissão de Assuntos Metropolitanos e Municipais",
-    "sigla": "CAMM",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 3/2026",
-    "dtDocumento": "2026-12-02",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026799,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000098,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026799.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026799_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 3,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "2ª Reunião Extraordinária de 02/12/2026 às 14:00, da CAMM.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000026799.html",
-    "txNomePDF": "310000026799_cv.pdf",
-    "txPath": "/docs/2026/12/2/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 3/2026",
-    "dtDocumento": "2026-12-01",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026589,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000098,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/1/310000026589.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/1/310000026589_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 3,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "2ª Reunião Extraordinária de 02/12/2026 às 14:00, da CAMM.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000026589.html",
-    "txNomePDF": "310000026589_cv.pdf",
-    "txPath": "/docs/2026/12/1/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000098,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 2,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Assuntos Metropolitanos e Municipais",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos do interesse desta Comissão."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12451,
-    "nome": "Comissão de Segurança Pública e Assuntos Penitenciários",
-    "sigla": "CSPAP",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Ata de Reunião de Comissão nº 1/2026",
-    "dtDocumento": "2026-12-02",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026788,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000101,
-    "idSessao": null,
-    "idTipoDocumento": 37,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026788.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026788_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 1,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Ata da Reunião Extraordinária da CSPAP e CFOP. Em 02/12/2026 às 14:00",
-    "tipo": "Ata de Reunião de Comissão",
-    "txNomeArq": "310000026788.html",
-    "txNomePDF": "310000026788_cv.pdf",
-    "txPath": "/docs/2026/12/2/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000101,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Segurança Pública e Assuntos Penitenciários, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "apreciação do PL 865/2024 e do PL 1225/2025. "
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12444,
-    "nome": "Comissão de Constituição, Justiça e Redação",
-    "sigla": "CCJR",
-    "tipo": null
-   },
-   {
-    "id": 12451,
-    "nome": "Comissão de Segurança Pública e Assuntos Penitenciários",
-    "sigla": "CSPAP",
-    "tipo": null
-   },
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Ata de Reunião de Comissão nº 1/2026",
-    "dtDocumento": "2026-12-02",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026803,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000102,
-    "idSessao": null,
-    "idTipoDocumento": 37,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026803.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026803_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 1,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Ata da Reunião Extraordinária da CCJR, CSPAP e CFOP. Em 02/12/2026 às 14:00",
-    "tipo": "Ata de Reunião de Comissão",
-    "txNomeArq": "310000026803.html",
-    "txNomePDF": "310000026803_cv.pdf",
-    "txPath": "/docs/2026/12/2/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:00",
-  "idReuniao": 1100000102,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 0,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Segurança Pública e Assuntos Penitenciários, Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "Apreciação do PL 603/2024"
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12444,
-    "nome": "Comissão de Constituição, Justiça e Redação",
-    "sigla": "CCJR",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 7/2026",
-    "dtDocumento": "2026-12-02",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026715,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000099,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026715.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/2/310000026715_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 7,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "6ª Reunião Extraordinária de 02/12/2026 às 14:15, da CCJR.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000026715.html",
-    "txNomePDF": "310000026715_cv.pdf",
-    "txPath": "/docs/2026/12/2/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T14:15",
-  "idReuniao": 1100000099,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2019,
-   "txNome": "Salão Nobre"
-  },
-  "nuReuniao": 6,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Constituição, Justiça e Redação",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "deliberar sobre o PL 921/2026"
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12444,
-    "nome": "Comissão de Constituição, Justiça e Redação",
-    "sigla": "CCJR",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 10/2026",
-    "dtDocumento": "2026-11-30",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000025155,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000020,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/11/16/310000025155.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/11/16/310000025155_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 10,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "9ª Reunião Ordinária de 18/11/2026 às 15:00, da CCJR.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000025155.html",
-    "txNomePDF": "310000025155_cv.pdf",
-    "txPath": "/docs/2026/11/16/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 10/2026",
-    "dtDocumento": "2026-11-30",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026319,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000020,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/11/30/310000026319.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/11/30/310000026319_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 10,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "9ª Reunião Ordinária de 02/12/2026 às 15:00, da CCJR.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000026319.html",
-    "txNomePDF": "310000026319_cv.pdf",
-    "txPath": "/docs/2026/11/30/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-02T15:00",
-  "idReuniao": 1100000020,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2015,
-   "txNome": "Plenário D. Pedro I"
-  },
-  "nuReuniao": 9,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Constituição, Justiça e Redação",
-  "status": {
-   "idStatus": 6,
-   "txNome": "Sem Quórum"
-  },
-  "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta sem Quorum",
-  "txAssunto": "deliberar sobre a pauta em anexo."
- },
- {
-  "colegiadosRelacionados": [
-   {
     "id": 12445,
     "nome": "Comissão de Finanças, Orçamento e Planejamento",
     "sigla": "CFOP",
@@ -2335,10 +688,193 @@
     "nome": "Comissão de Constituição, Justiça e Redação",
     "sigla": "CCJR",
     "tipo": null
+   },
+   {
+    "id": 1000000297,
+    "nome": "Comissão de Defesa e dos Direitos das Mulheres",
+    "sigla": "CDDM",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [
+   {
+    "ano": null,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "E",
+    "colegiados": null,
+    "descricao": "Áudio de Reunião de Comissão",
+    "dtDocumento": "2026-12-09",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027322,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000118,
+    "idSessao": null,
+    "idTipoDocumento": 20014,
+    "interessados": null,
+    "linkArquivo": "https://www3.al.sp.gov.br/legis/docs/audio/2026/12/9/310000027322.mp3",
+    "linkArquivoPDF": null,
+    "nomeTipoSessaoReuniao": "Extraordinária",
+    "numero": null,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "Reunião Conjunta (15:21)",
+    "tipo": "Áudio de Reunião de Comissão",
+    "txNomeArq": "310000027322.mp3",
+    "txNomePDF": null,
+    "txPath": "/docs/audio/2026/12/9/",
+    "urlDocumento": null
+   }
+  ],
+  "dtReuniao": "2026-12-09T15:45",
+  "idReuniao": 1100000118,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Defesa e dos Direitos das Mulheres, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "Apreciação dos Projetos de Lei nº 462/2026 e nº 884/2026."
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   },
+   {
+    "id": 1000000297,
+    "nome": "Comissão de Defesa e dos Direitos das Mulheres",
+    "sigla": "CDDM",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T15:45",
+  "idReuniao": 1100000119,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Finanças, Orçamento e Planejamento, Comissão de Defesa e dos Direitos das Mulheres",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "Apreciação do Projeto de Lei nº 145/2026."
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
+   },
+   {
+    "id": 12451,
+    "nome": "Comissão de Segurança Pública e Assuntos Penitenciários",
+    "sigla": "CSPAP",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T15:45",
+  "idReuniao": 1100000126,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 1,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Segurança Pública e Assuntos Penitenciários, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": null
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
    }
   ],
   "descricao": "REUNIÃO DE PAUTA",
   "documentosReuniao": [
+   {
+    "ano": null,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "E",
+    "colegiados": null,
+    "descricao": "Áudio de Reunião de Comissão",
+    "dtDocumento": "2026-12-09",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027343,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000100,
+    "idSessao": null,
+    "idTipoDocumento": 20014,
+    "interessados": null,
+    "linkArquivo": "https://www3.al.sp.gov.br/legis/docs/audio/2026/12/9/310000027343.mp3",
+    "linkArquivoPDF": null,
+    "nomeTipoSessaoReuniao": "Extraordinária",
+    "numero": null,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "Comissão de Constituição, Justiça e Redação (14:26)",
+    "tipo": "Áudio de Reunião de Comissão",
+    "txNomeArq": "310000027343.mp3",
+    "txNomePDF": null,
+    "txPath": "/docs/audio/2026/12/9/",
+    "urlDocumento": null
+   },
    {
     "ano": 2026,
     "apoiadores": null,
@@ -2402,7 +938,7 @@
     "urlDocumento": null
    }
   ],
-  "dtReuniao": "2026-12-09T15:05",
+  "dtReuniao": "2026-12-09T15:53",
   "idReuniao": 1100000100,
   "local": {
    "flAtivo": "S",
@@ -2414,11 +950,553 @@
   "presidente": null,
   "solicitante": "Comissão de Constituição, Justiça e Redação",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 3,
+   "txNome": "Realizada"
   },
   "tipoConvocacao": "Extraordinária",
   "tituloReuniao": "Reunião de Pauta",
   "txAssunto": "deliberar sobre a pauta em anexo."
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12452,
+    "nome": "Comissão de Administração Pública e Relações do Trabalho",
+    "sigla": "CAPRT",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T16:00",
+  "idReuniao": 1100000111,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Administração Pública e Relações do Trabalho, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "Apreciar o PL 971/2023, PLC 62/2023 e PL 597/2025"
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
+   },
+   {
+    "id": 12452,
+    "nome": "Comissão de Administração Pública e Relações do Trabalho",
+    "sigla": "CAPRT",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T16:00",
+  "idReuniao": 1100000112,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Administração Pública e Relações do Trabalho, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "Apreciar o PL 893/2024 e o PL 345/2026"
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T16:00",
+  "idReuniao": 1100000113,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 5,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "Apreciar o PL 1728/2023, PL 201/2025, PL 900/2025, PL 1038/2025 e PL 24/2026."
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12446,
+    "nome": "Comissão de Saúde",
+    "sigla": "CS",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T16:00",
+  "idReuniao": 1100000117,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Saúde, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": null
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
+   },
+   {
+    "id": 12447,
+    "nome": "Comissão de Educação e Cultura",
+    "sigla": "CEC",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO DE PAUTA",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T16:00",
+  "idReuniao": 1100000121,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Educação e Cultura, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "PL 464/2026"
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 1000001016,
+    "nome": "Comissão de Turismo",
+    "sigla": "CT",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T16:01",
+  "idReuniao": 1100000114,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Turismo, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "PL 870/2024 e PL 331/2026."
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 1000001016,
+    "nome": "Comissão de Turismo",
+    "sigla": "CT",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T16:01",
+  "idReuniao": 1100000115,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 1,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Turismo",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": null
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
+   },
+   {
+    "id": 1000001016,
+    "nome": "Comissão de Turismo",
+    "sigla": "CT",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T16:01",
+  "idReuniao": 1100000116,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Turismo",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "PL 950/2026"
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
+   },
+   {
+    "id": 12455,
+    "nome": "Comissão de Defesa dos Direitos da Pessoa Humana, da Cidadania, da Participação e das Questões Sociais",
+    "sigla": "CDD",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [
+   {
+    "ano": null,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "E",
+    "colegiados": null,
+    "descricao": "Áudio de Reunião de Comissão",
+    "dtDocumento": "2026-12-09",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027356,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000120,
+    "idSessao": null,
+    "idTipoDocumento": 20014,
+    "interessados": null,
+    "linkArquivo": "https://www3.al.sp.gov.br/legis/docs/audio/2026/12/9/310000027356.mp3",
+    "linkArquivoPDF": null,
+    "nomeTipoSessaoReuniao": "Extraordinária",
+    "numero": null,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "Reunião Conjunta (17:48)",
+    "tipo": "Áudio de Reunião de Comissão",
+    "txNomeArq": "310000027356.mp3",
+    "txNomePDF": null,
+    "txPath": "/docs/audio/2026/12/9/",
+    "urlDocumento": null
+   }
+  ],
+  "dtReuniao": "2026-12-09T17:50",
+  "idReuniao": 1100000120,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Defesa dos Direitos da Pessoa Humana, da Cidadania, da Participação e das Questões Sociais, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": null
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12455,
+    "nome": "Comissão de Defesa dos Direitos da Pessoa Humana, da Cidadania, da Participação e das Questões Sociais",
+    "sigla": "CDD",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T17:50",
+  "idReuniao": 1100000122,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Defesa dos Direitos da Pessoa Humana, da Cidadania, da Participação e das Questões Sociais, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": null
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T17:50",
+  "idReuniao": 1100000123,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 6,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "apreciar o PL 529/2023."
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
+   },
+   {
+    "id": 12447,
+    "nome": "Comissão de Educação e Cultura",
+    "sigla": "CEC",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T17:50",
+  "idReuniao": 1100000124,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Educação e Cultura, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "Apreciação do PL nº 926/2026."
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
+   },
+   {
+    "id": 12446,
+    "nome": "Comissão de Saúde",
+    "sigla": "CS",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T17:50",
+  "idReuniao": 1100000125,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Saúde, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "PL 557/2026"
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 8509,
+    "nome": "Comissão de Fiscalização e Controle",
+    "sigla": "CFC",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-09T17:50",
+  "idReuniao": 1100000129,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 1,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Fiscalização e Controle",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": null
  }
 ]
