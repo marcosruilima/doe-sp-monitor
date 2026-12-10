@@ -1,0 +1,556 @@
+
+=== PAGINA 27/28 ===
+ 
+Volume 136, nº 227, Caderno Legislativo, Atos Legislativos e Parlamentares da Assembleia, quinta-feira, 10 de dezembro de 2026
+repetida? “Segurança”. Só o Chen falou, hein. Falou quatro vezes. Quase
+todos os discursos trouxeram “segurança” ou “insegurança”.
+E aí eu queria perguntar para o deputado Altair Moraes, que é
+apresentador do “Cidade Alerta”. Deputado, o senhor consegue
+contabilizar ou lembrar mais ou menos quantas vezes o senhor já
+noticiou assalto a condomínio? O senhor consegue lembrar mais ou
+menos quantas vezes?
+O SR. ALTAIR MORAES - REPUBLICANOS - Não, não consigo.
+O SR. FRANCISCO TADEU - Mas foram poucas, né?
+O SR. ALTAIR MORAES - REPUBLICANOS - Não, muitas.
+O SR. FRANCISCO TADEU - Muitas. Poxa, muitas vezes. A gente tem
+aqui um apresentador do “Cidade Alerta”, um programa policial, falando
+que foram muitas vezes. Mas eu posso também remeter à lembrança,
+talvez infeliz, de cada um dos senhores, porque a principal preocupação
+do brasileiro, a principal preocupação dos síndicos, qual que é?
+Segurança. A gente sabe disso.
+A gente quer um convívio social tranquilo, mas, acima de tudo, nós
+queremos segurança. E a principal porta de entrada dos criminosos em
+muitos condomínios tem sido os dados dos condôminos. E isso acontece
+não 
+porque 
+necessariamente 
+há 
+um 
+vazamento, 
+não 
+porque
+necessariamente alguém está passando informação, mas porque, no
+cotidiano, os dados não têm uma preservação efetiva, não têm um
+cuidado efetivo que deveriam ter.
+E isso não acontece por maldade, volto a dizer. Isso acontece muitas
+vezes porque agimos no automático, sem preocupação devida com essa
+chave que abre todas as portas, especialmente na era da inteligência
+artificial, que são os dados e informações sensíveis.
+Então, veja só, o criminoso não é um gênio, ele é um oportunista.
+Temos que diminuir as oportunidades dos criminosos. E eu vim aqui
+deixar sete dicas, separei sete passos importantes, que eu vou tentar
+explicar dentro do tempo, para que os senhores possam estabelecer, do
+ponto de vista prático, mais segurança para os seus condomínios e, assim,
+ter a sua atividade de síndico ainda mais valorizada, porque o que o seu
+condomínio mais quer é segurança. Todos nós queremos isso.
+Então, vamos seguir. Primeiro passo, não transmitir os dados para
+fornecedores, dados dos condôminos. Por quê? Construtora faz muito
+isso, mas, em alguns casos, às vezes, o gerente do condomínio, o gerente,
+o síndico, o administrador ou mesmo qualquer funcionário acaba
+repassando para aquele mercadinho que tem lá no condomínio, que quer
+fazer uma promoção, passa para a gente o mailing.
+E aí ele transmite e daqui a pouco o condômino está recebendo
+chamada de escritório de arquitetura, está recebendo chamada de
+empresas querendo fazer promoções, só que não se tem o controle
+desses dados após transmitidos. E não são poucos os casos em que esses
+bancos de dados vazam.
+Transmitiu-se para algum fornecedor. Esse fornecedor tem um
+vazamento de dados. Esses dados vão para onde? Em vários sites da
+internet. E os criminosos vão lá, compram esses dados e aí têm acesso a
+algumas informações para fazer engenharia reversa, para fazer
+engenharia social, para aplicar o golpe do Pix invertido.
+Já ouviram falar desse? Golpe do Pix invertido, deputado. O senhor
+lembra desse? Você já desceu no “Cidade Alerta”, o senhor já noticiou?
+Como é que é o golpe do Pix invertido?
+Eu ligo para o senhor e falo assim: “eu sou o síndico aqui do
+condomínio, sou administrador. Vê só, você pagou em dobro a parcela do
+mês de janeiro. Você não quer o dinheiro de volta? É pouquinho, R$ 80,00,
+mas espera aí que eu vou te passar as instruções de como fazer isso”.
+Você vai entrar nesse link, vai copiar esse link que eu estou te
+mandando e vai colar no seu aplicativo do banco. Agora você aperta em
+“enviar”. E o que acontece? O Pix foi, ele não veio. Isso acontece muito.
+Então, primeiro passo: não transmitir os dados.
+Vamos para o segundo. Restringir o acesso de dados apenas a alguns
+funcionários específicos. Não tem sentido todo funcionário ter acesso a
+todo tipo de dado de condômino. Então, criam-se restrições ou deixam a
+recomendação para assim se proceder. Apenas alguns funcionários.
+E aí já vou para um terceiro passo. Contratem registro de log de
+acesso. Se apenas aqueles três, quatro, cinco funcionários têm acessos
+aos dados sensíveis de condôminos, então, registrando-se o log de
+acesso, você vai saber quando o funcionário número um acessou, qual
+horário ele acessou.
+Isso restringe e diminui o potencial de responsabilização do síndico.
+Porque, se não faz isso, acaba responsabilizado, se faz, também vai ser
+responsabilizado, porque a gente sabe como é a sociedade, mas do ponto
+de vista jurídico, você consegue pulverizar a culpa, porque você verifica
+quem acessou naquele dia e naquela hora. Então o log de acesso é uma
+necessidade.
+Vamos para o próximo passo: estabelecer dupla ou tripla camada de
+autorização. Se algum funcionário tem autorização para receber
+determinado ou para acessar determinado dado, para que ele possa
+eventualmente compartilhar, e eu já explico algumas hipóteses em que
+ele poderá ou não compartilhar, é necessária uma autorização.
+Se aquele funcionário pode acessar e pode compartilhar, ele só
+poderá fazer isso se tiver anuência do síndico, e o síndico só se tiver
+anuência de um terceiro. Então cria-se um escalonamento para criar mais
+proteção: quanto mais barreira, mais proteção.
+Um próximo passo: criar e manter o registro com justificativa de
+acessos e fornecimento das informações. Por que eu estou falando isso?
+Não é raro, vocês sabem disso, que algum policial em determinada
+investigação bata lá no condomínio e peça: “olha, você tem as imagens
+aí?” O pessoal de bom grado cede, isso é importante, é importante
+manter essa comunicação.
+Só que mais importante que isso é você, síndico, fazer um registro da
+justificativa apontando e arquivando por que você entregou determinada
+imagem para tal policial de tal distrito, de tal batalhão, que seja, por qual
+motivo, em que momento e através de qual mídia.
+Se você entregou um pen drive, anota ali o número do pen drive,
+anota o nome do policial que está levando, guarda isso com você, porque
+você tem o controle daquela informação e isso com certeza também te
+protege.
+E, por fim, mais dois passos: preservar as evidências digitais e evitar a
+sobrescrição. O que tem acontecido muito? Lembra-se... Ou muito se
+lembra de que os locais de crime são locais físicos e que às vezes
+precisam de perícia, mas o pessoal às vezes não lembra que, hoje, o
+crime está no cenário digital.
+Então, as evidências digitais também precisam ser preservadas. E
+como isso é feito? Evitando-se a sobrescrição. A gente sabe que, passado
+determinado momento, aquela filmagem vai ter uma filmagem que vai
+sobrepô-la, isso para evitar sobrecarga do sistema.
+Se você verificou um crime, é seu papel conseguir preservar um
+tempo que demonstre, para quem for assistir, o que está acontecendo, o
+que aconteceu antes, o que acontece durante e o que aconteceu depois
+do crime. Então, você evita a sobrescrição, já salva aquela mídia, já passa
+para um pen drive, já coloca numa nuvem e com acesso restrito.
+E, por fim, deixo também uma última dica de segurança: criem um
+canal exclusivo para autoridades. O que eu quero dizer? Compre um chip,
+nem que seja pré-pago, abre uma chave de e-mail, cria alguma forma em
+que eventuais autoridades que precisem ou mesmo vítimas que precisem
+daqueles dados, que precisam daquelas filmagens, daquelas imagens,
+para que elas possam te contatar apenas por aquele e-mail.
+Por que isso? Porque isso vai facilitar o seu controle e também vai
+fazer com que você se aproxime de grandes empresas do ponto de vista
+de organização. As maiores empresas têm canais exclusivos para
+autoridades. Qualquer empresa praticamente que você imaginar - um
+Ifood - tem isso, e outras empresas.
+Não tem por que os condomínios e as grandes empresas
+condominiais, hoje, não terem isso, canal exclusivo para autoridades,
+mais controle, menos funcionários acessando, controle de acesso
+daqueles dados, controle de quem tem aquele telefone e acesso daquele
+e-mail. Reparem como tudo vai se fechando.
+São essas dicas, espero ter sido prático, estamos à disposição e
+espero muito que o deputado Altair Moraes, apresentador do “Cidade
+Alerta”, não precise continuar noticiando furto, furto com restrição da
+liberdade da vítima, roubo, assalto a condomínios. Espero muito que isso
+caia. Espero ter trazido uma pequena colaboração para a segurança dos
+condomínios...
+O SR. PRESIDENTE - ALTAIR MORAES - REPUBLICANOS - Por sinal, dá
+licença, Francisco, só é... O Dr. Francisco trabalhou comigo aqui durante
+oito anos, foi meu chefe de gabinete, e a gente desenvolveu um projeto
+de lei importante vocês saberem disso.
+Estava conversando com o Rodrigo aqui agora, acho que você lembra
+bem, nós trabalhamos aqui num projeto de lei para que em todos os
+condomínios sejam registrados a face da pessoa, a identificação facial.
+Por quê? Por quê? Porque eu moro num condomínio em Campinas, por
+sinal o pessoal da Haganá que toma conta lá. Parabéns. Muito bom.
+Então, eu moro num condomínio em Campinas e, hoje, infelizmente, o
+crime, Dr. Francisco, o senhor que é delegado sabe muito bem disso, o
+crime está muito espalhado em todo o Brasil e em alguns condomínios. E
+você faz... A pessoa faz a documentação compra um terreno, compra uma
+casa ou aluga e tal, e tal, e tal e vai morar naquele condomínio e, muitas
+vezes, a pessoa é do crime.
+Então, qual é a proposta? A proposta é que esteja um
+reconhecimento facial interligado ao Smart Sampa, entendeu? Aí, há
+quem diga assim: “Ah, mas vai tirar a privacidade.” Não, só vai tirar a
+privacidade de quem é bandido, de quem é certo, não. Quem é bandido
+paga. O Smart Sampa está aí para isso.
+Então, é um projeto que a gente está trabalhando para passar aqui;
+eu vou levar isso a Brasília. Vou levar isso a Brasília, porque eu acho que
+é importante a gente colocar bandido na cadeia e não dentro de
+condomínios, está certo? Então, só para... Foi a gente que desenvolveu
+junto, lembra? A gente fez esse projeto?
+O SR. FRANCISCO TADEU - Fantástico.
+O SR. PRESIDENTE - ALTAIR MORAES - REPUBLICANOS - Então, é
+importante a gente falar isso para segurança também.
+Obrigado.
+O SR. FRANCISCO TADEU - Não... E vejam como as pontas se fecham. A
+pessoa, ela fornece os dados biométricos, a face, enfim... e é importante
+tudo isso que a gente acabou de mencionar, do cuidado com esses dados
+para que, eventualmente, um terceiro não utilize aqueles dados
+fornecidos para acessar os condomínios.
+Espero ter trazido um pouquinho de contribuição. Fico à disposição
+para qualquer dúvida. A nossa ideia é que o deputado Altair,
+apresentador do “Cidade Alerta”, cada vez menos tenha que falar de
+roubo a condomínio, e a minha esperança, também, é que a gente
+consiga combater esse mal que vem assolando o nosso país.
+Então, muito obrigado. E agora, não poderia deixar de mencionar
+parabéns a todos, depois desse discurso tão cativante. (Palmas.) Parabéns
+pelo Dia do Síndico.
+Obrigado.
+A SRA. MESTRE DE CERIMÔNIAS - Antes de darmos continuidade,
+devolvo a palavra ao Dr. Rodrigo Karpat, para as suas considerações e
+discurso para os síndicos. Além de uma homenagem à síndica Quitéria.
+O SR. RODRIGO KARPAT - Eu já fiz o meu discurso, não sei se eu me
+antecipei. Isso me lembrou do encontro dos ansiosos. O senhor lembra
+dessa história? O encontro dos ansiosos era num certo dia, e daí o rapaz
+chegou e bateu na porta e falou: “Eu vim pro encontro dos ansiosos.” “O
+senhor está cinco dias adiantado.” “Poxa, desculpe.” “Não, mas pode
+entrar, já está todo mundo aqui.”
+É isso, agradecer a todos, os discursos foram maravilhosos. É nesta
+Casa que nascem iniciativas, é dessa interlocução que a gente precisa,
+seja no Poder Executivo, no Legislativo ou no Judiciário, essa união, esse
+entendimento daquilo que precisa ser feito e de pessoas que estão
+dispostas a construir. O síndico constrói. Ele não apenas gere aquele
+patrimônio, nós somos agentes transformadores.
+Então, a gente faz essa solenidade, não é só uma solenidade, é uma
+oportunidade de um networking, é uma oportunidade de troca de ideias,
+de surgimento de projetos, e essas pessoas, essas autoridades aqui
+presentes, assim como vocês são autoridades, estão dispostas a
+colaborar pela mudança da sociedade nas mais diversas áreas.
+Esse é o nosso papel, eu não me contentei em ser síndico, em ser
+advogado, 
+em 
+ser 
+corretor 
+de 
+imóveis; 
+nós 
+precisamos 
+ser
+transformadores da sociedade em que a gente vive, e é esse o papel do
+síndico.
+Então, agradeço a todos. E, em nome de todos vocês, eu presto a
+minha solidariedade à Quitéria, que é uma síndica por quem eu tenho
+muito carinho, assim como tenho por todos vocês. Eu acho que o nosso
+trabalho é uma consequência, é o que fica, como vocês já disseram. É o
+olho no olho, é o carinho.
+O que a gente vai lembrar não é a chegada, a chegada é o fim para
+todo mundo. Na hora em que eu chego nos meus objetivos, eu estou
+chegando no fim da minha jornada. O que vale é o percurso, essa batalha,
+os dias difíceis, porque, no dia fácil, é fácil acordar.
+Depois que você é eleito deputado federal é só alegria; depois que
+você é eleito síndico é alegria, mas e o percurso que foi percorrido? E
+aqueles dias doídos em que ninguém me ouvia? Aqueles dias doídos em
+que a palavra não era escutada?
+Então, é esse percurso que nos fortalece. Depois disso, aquele café
+contando a minha história, aquele momento. Então, eu quero, em nome
+de todos vocês, prestar homenagem a essa síndica maravilhosa que está
+superando um momento difícil e que nunca mediu palavras para nos
+ajudar no nosso crescimento.
+Então, também, nada cresce grande, nada cresce grande, e o que
+cresce grande, cai. Árvore que cresce sem vento, no primeiro vento ela cai.
+Então, ninguém chega a lugar nenhum sem ter passado uma história
+triste, uma história de superação, um momento difícil. E essa síndica nos
+ajudou sempre, e nós somos muito gratos.
+Então, todas as vezes que eu escuto dela “Obrigada, Rodrigo”, eu digo:
+“Quitéria, obrigado a você por dar voz naqueles momentos em que
+ninguém dava voz, e obrigado por transformar a sua coletividade, a sua
+comunidade, e por ter tanta vontade de transformar a nossa sociedade”.
+Então receba os aplausos e a energia positiva deste plenário.
+(Palmas.)
+Quero prestar essa singela homenagem aqui embaixo, você me
+acompanha, Quitéria?
+* * *
+- É entregue a homenagem.
+* * *
+A SRA. QUITÉRIA MARQUES - Boa noite a todos. Quero dizer que estou
+muito feliz com a homenagem hoje e por estar aqui para poder falar a
+respeito de toda a minha trajetória. Eu cronometrei cinco minutos, não
+vou passar disso. Vou começar.
+Boa noite a todos. Hoje, estar aqui na Assembleia Legislativa de São
+Paulo recebendo esta homenagem é motivo de muita honra, gratidão e
+emoção. Mas quero começar dizendo que ser síndica não mudou apenas
+a minha vida profissional. Ser síndica mudou a mulher que eu sou hoje.
+Quem me conhece sabe que eu sempre fui uma pessoa de
+personalidade forte, de pouca paciência, que, muitas vezes, acreditava
+que os problemas se resolviam na força, na imposição, falando mais alto.
+Venho de uma família humilde, onde eu tive que me defender e saber me
+posicionar muitas das vezes.
+Mas a vida condominial vem me ensinando dia após dia que a
+verdadeira força não está em falar mais alto, mas em saber ouvir. Aprendi
+que antes de julgar precisamos compreender, que antes de responder
+precisamos escutar e que acima de tudo precisamos nos colocar no lugar
+do próximo. E é isso que eu venho fazendo dia após dia. O condomínio
+não me ensinou apenas a administrar prédios, ele vem me ensinando a
+administrar sentimentos, conflitos e principalmente a mim mesma.
+E essa transformação não aconteceu sozinha. Quero agradecer ao
+Escritório Karpat, a toda essa equipe maravilhosa e humanizada que
+tantas vezes me ajudou a enxergar as situações de uma outra maneira.
+Quantas vezes cheguei querendo resolver algo com a minha
+personalidade forte e encontrei profissionais que me fizeram refletir,
+respirar e buscar o diálogo.
+Por isso, meu agradecimento ao Escritório Karpat, ao Dr. Rodrigo e a
+todos aqueles que fazem parte. E que continuem assim... Comigo, que fui
+uma síndica que queria impor, queria colocar a minha imposição e aí eles
+diziam: “Quitéria, vai dessa forma, vai por aqui, que é a melhor solução
+para não sofrer consequências”. Então, meu muito obrigada ao Escritório
+Karpat, ao Dr. Rodrigo e a todos que fazem parte da equipe.
+Hoje vivo também um dos maiores desafios da minha vida.
+Recentemente recebi um diagnóstico de câncer com metástase no cérebro
+e no fígado - e ainda estão investigando onde tudo começou, porque eles
+não sabem onde está o primário. Mas quero dizer algo a vocês: eu não
+estou aqui para falar de derrota, estou aqui para falar de fé, coragem e
+esperança.
+Eu tenho a certeza, dentro do meu coração, que Deus já me deu a
+minha cura. Agora eu estou passando pelo processo dos homens, pela
+medicina, pelos tratamentos... Pelos tratamentos - E eu sou fruto de vocês
+dois... Ah, espera aí... Não, isso aqui é do meu pai - que muitas das vezes
+são dolorosos, mas sigo firme, confiante e agradecida a Deus por cada
+novo amanhecer.
+E é justamente por estar vivendo tudo isso que quero deixar uma
+reflexão aqui nesta Casa de Leis. Nós, síndicos, cuidamos diariamente de
+tantas pessoas, de tantas famílias, de tantas histórias. Por que não
+unirmos essa força para também ajudar aqueles que estão enfrentando
+uma doença, uma dificuldade, que precisam de acolhimento, apoio e
+solidariedade?
+Que possamos pensar em um 2027 diferente, um ano em que nossa
+profissão seja reconhecida não apenas pela capacidade de administrar,
+mas também pela capacidade de transformar vidas. Porque é o que eu
+falei: eu venho aprendendo muito dentro do condomínio.
+Eu sempre fui uma pessoa de personalidade forte, geniosa, mas eu
+acho que, devido às consequências, por ser uma pessoa nordestina... Eu
+tenho muito orgulho de onde eu vim, das minhas raízes, dos meus pais,
+pelos ensinamentos. Então, desde pequena, eu aprendi a me defender e
+a cuidar dos que estavam ao meu redor, como a minha irmã, que está
+aqui presente, meu esposo Eduardo e meu cunhado.
+Então, eu sempre quis proteger as dificuldades que meus pais
+enfrentavam. Eu dizia: “O que eu posso fazer para ajudar?” Meu Deus, eu
+tinha nove anos, oito, e eu já pensava em querer ajudar dentro da minha
+casa os meus pais. E eu não sabia por onde começar.
+Então, eu acho que 2027 seria um ano para a gente repensar. Nós,
+síndicos, fazer, dentro do condomínio, alguma coisa por aqueles
+moradores que estão ali, porque muitas das vezes a gente não sabe o que
+está passando dentro da casa de cada um. A gente julga, e julgar não é o
+certo.
+Então, essa é uma reflexão que eu deixo aqui no plenário para o
+deputado, o Dr. Altair, para a gente trazer algo diferente e levar para os
+condomínios. Porque hoje um tratamento de um câncer na rede pública é
+muito demorado. Por que não fazer algo? Por que não antecipar? Por que
+não ajudar? Por que não trazer algo diferente? Então, essa é uma reflexão
+que eu deixo aqui no plenário.
+E vamos, para finalizar... Eu sempre dizia, meu pai... Aí aqui vai...
+Obrigado por acreditar... Quero agradecer de maneira muito especial ao
+meu esposo, meu esposo Eduardo. Eu o chamo carinhosamente de “véio”
+ 
+Este documento pode ser verificado pelo código E.2026.12.10.2.4.1
+em http://www.doe.sp.gov.br/autenticidade
+Documento assinado digitalmente conforme MP nº 2.200-2/2001,
+que institui a Infraestrutura de Chaves Públicas (ICP-Brasil).
+27/28 - Diário Oficial do Estado de São Paulo
+
+
+=== PAGINA 28/28 ===
+ 
+Volume 136, nº 227, Caderno Legislativo, Atos Legislativos e Parlamentares da Assembleia, quinta-feira, 10 de dezembro de 2026
+e ele de “véia”. Ele sempre me apoia em muitas loucuras. E aí eu falei que
+eu quero agradecer a ele pela maneira muito especial, ao meu esposo, o
+meu companheiro e o meu maior incentivador.
+Toda vez que eu tenho uma ideia, que eu penso em algo novo, ele me
+diz: “Faça. Você é capaz”. Aí eu fico: “Que loucura o que ele está falando”.
+Mas eu vou. Obrigada por acreditar em mim, meu esposo Eduardo, meu
+“véio”, meu companheiro de 25 anos de casados que completamos.
+Éramos novinhos, não é? Agora estamos aí, com a idade já seguindo.
+Obrigada por acreditar em mim, muitas das vezes até mais do que eu
+mesma acredito.
+À minha irmã Jadi, ao meu cunhado Edvaldo, que estão aqui comigo,
+e a toda a minha família, a minha gratidão por tanto amor e apoio. E não
+poderia deixar de falar das minhas raízes, dos meus pais. Meu pai, um
+homem simples, que não teve oportunidade de estudar, mas que ensinou
+uma das maiores lições da minha vida.
+Ele sempre dizia: “Minha filha, ser pobre não é vergonha, vergonha é
+não ter caráter. A gente tem que saber entrar e sair do lugar, de qualquer
+lugar, porque o maior patrimônio que temos é o nosso nome”. Pai, hoje
+estou aqui nesta Casa honrando o nome e os ensinamentos que o senhor
+me deu. Tenho muito orgulho, imenso, de ser sua filha.
+E minha mãe, uma mulher de fé, de oração, que sempre dizia: “os
+humilhados serão exaltados”. Carinhosamente eu chamo painho e
+mãinha. Mãinha, hoje recebo esta homenagem e vejo o quanto suas
+orações e seus ensinamentos fazem parte da minha caminhada.
+E aqui, agora finalizando. Eu sou fruto de vocês dois, da simplicidade,
+da honestidade, da fé e do amor. E para encerrar, quero dizer que hoje
+compreendo que o amor, reconhecimento, não estão apenas nesta
+homenagem, mas na pessoa que venho me tornando ao longo dessa
+trajetória como síndica. Ainda tenho muito a aprender, muito a melhorar
+e muito a oferecer.
+Agradeço a todos que confiaram e confiam no meu trabalho. Aos
+moradores, aos parceiros e a todos que tornaram possível este momento.
+Que 2027 seja um ano de mais humanidade, mais empatia, mais união e
+mais amor ao próximo. Porque no final não importa apenas quantos
+condomínios administramos, mas quantas vidas conseguimos tocar
+positivamente.
+Muito obrigada a todos, que Deus abençoe cada um de vocês.
+(Palmas.)
+A SRA. MESTRE DE CERIMÔNIAS - Muito obrigada, Dr. Rodrigo e
+Quitéria. Eu peço licença para cantar uma canção, “Estrela”, do Gilberto
+Gil, e ela é dedicada a Quitéria, da equipe toda para você, Quitéria.
+* * *
+- É feita a apresentação musical.
+* * *
+A SRA. MESTRE DE CERIMÔNIAS - Muito obrigada. Neste momento,
+ouviremos uma breve saudação dos síndicos Bruna Mathias e Willem Van.
+Eles vêm à tribuna representando os outros 15 síndicos homenageados
+nessa sessão, que também receberão seus diplomas após o término.
+A SRA. BRUNA MATHIAS - Boa noite a todos. É uma grande honra estar
+aqui nesta Casa, hoje, para poder homenagear o Dia do Síndico, essa
+profissão tão especial e tão importante para todos nós. O nosso maior
+desafio como síndico vai muito além de administrar condomínios.
+O nosso maior desafio é administrar as relações humanas. O
+condomínio é, na verdade, uma pequena comunidade, um espaço onde
+convivem pessoas com diferentes histórias, culturas, gerações, opiniões e
+expectativas. E é justamente nesse ambiente que enfrentamos os grandes
+desafios da sociedade atual, que é aprender a conviver com as diferenças.
+E eu acredito que existe algo muito poderoso nessa missão de ser
+síndico. Se conseguimos transformar a convivência dentro de um
+condomínio, estamos, então, contribuindo para transformar toda uma
+sociedade. E nós, síndicos, temos essa oportunidade de ser agentes desta
+transformação.
+Eu acredito que existe algo muito poderoso nessa missão. Não é uma
+missão fácil, mas é justamente nesses momentos que precisamos lembrar
+por que estamos aqui e qual é a importância do nosso papel de síndico.
+Ser síndico não é apenas cuidar do lugar onde as pessoas moram, é
+também cuidar e ajudar a construir a maneira como elas convivem.
+Hoje eu quero homenagear todos os colegas que assumem e exercem
+essa função com dedicação, com coragem, com ética e com compromisso.
+Que a gente possa continuar valorizando o diálogo, promovendo o
+respeito e mostrando que a boa convivência começa nas pequenas
+atitudes do dia a dia.
+E, se cada condomínio pudesse tornar uma comunidade mais
+humana, nós vamos estar dando uma contribuição muito importante para
+toda uma sociedade, para uma sociedade melhor.
+Parabéns a todos os síndicos. (Palmas.)
+O SR. WILLEM VAN WEERELT - Boa noite a todos. Eu vou dar uma boa
+notícia para vocês. O meu discurso aqui, eu estou meio rouco, mas não
+vai passar de três minutos e meio. Três e meio e encerro. Como síndico do
+Villaggio Panamby, gostaria de agradecer a oportunidade de compartilhar
+as minhas experiências como gestor de um espaço para mais de 4.000
+moradores e 320 colaboradores.
+Por que eu fiz essa observação? A proporção entre moradores e
+colaboradores dá um para 12 e meio. Ou seja, um colaborador para 12, 13
+moradores. Imagina, é uma proporção bem larga.
+Aí eu vou dar um exemplo de um navio, um transatlântico. Um
+transatlântico, a proporção entre passageiros e tripulantes, geralmente
+fica um para dois e meio. Então você vê, foi de um para 12 para um para
+dois e meio.
+Então 3.000 passageiros têm 1.200 encarregados para dar segurança e
+conforto para os passageiros. Nos navios de grande luxo, é um para um,
+ou seja, um suporte para cada passageiro.
+Isso mostra que em um terreno de 238.000 metros quadrados, que é
+o tamanho do condomínio que eu estou como gestor, o Villaggio Panamby
+- 15 torres, clube, 62.000 mil metros quadrados de floresta - você
+trabalhar um para 12 tem que ser muito eficiente, senão não rola, não
+rola.
+Um síndico também deve ser muito sensível às demandas dos
+moradores, o custo do boleto. Por isso que essa proporção tem que ser
+um para 12, um para 13, um para 15, para custo.
+Eu presenciei uma reunião numa torre que não me esqueço. O
+síndico, o subsíndico da torre estava propondo ou a reforma da academia
+ou a reforma do piso, que estava crítico, e a moradora começou a chorar
+no meio de 15 participantes da reunião.
+Eu fiquei sensibilizado com ela, porque eu sou morador e eu vi a
+angústia dela de não poder fazer as duas, e ela apelou para o subsíndico
+não fazer as duas coisas ao mesmo tempo. Então o custo do boleto é um
+fator fundamental.
+Consegui, em agosto de 2026, agora recente, que o reajuste anual
+ficasse em 5,85. E eu li que nos anteriores era 12, 10, 9. Então 5,85 é um
+coeficiente de ajuste muito razoável para a inflação pela qual o País está
+passando. Desculpe aí a minha voz ruim, até pedi para Débora umas
+pastilhas, que me ajudaram aqui um pouco, senão estaria pior.
+Agora nós temos pela frente a reforma tributária, temos a escala de
+trabalho de 6x1 para 5x2, isso claramente vai impedir que a gente consiga
+um índice muito bom na casa de 5 ou 6%. Vai ser muito difícil, acho que
+para todos nós. O que a gente tem feito para melhorar? Vou dar alguns
+exemplos.
+Tem o IPTU verde, os terrenos que tiverem bastante verde podem ter
+um desconto de IPTU, e é um IPTU muito grande, vai dar na casa de 20%
+de desconto para a área comum, eu acho que todos vocês devem tentar
+na medida do possível.
+A gente perfurou um poço para pegar água das profundezas, que
+também dá um grande desconto para o condomínio. Já na área de energia
+fotovoltaica, o condomínio vertical não tem a vantagem das casas, porque
+as casas podem botar nos telhados, mas a gente tem pequenos espaços
+que a gente pode aproveitar.
+Agora - a gente estava falando de segurança há pouco tempo - o
+ponto mais caro para o nosso condomínio é exatamente a segurança: um
+milhão de reais por mês, R$ 950,00, quase mil reais por morador, só de
+segurança.
+Então, você vê como é crítico. O que a gente estava fazendo para
+tentar melhorar esse custo? Botar monitoração, reconhecimento facial, o
+Smart Sampa, como foi dito, isso tudo vai fazer diferença. Menos pessoas
+físicas e mais gestão eletrônica.
+Quando o trabalho começa a mostrar resultado, fica claro o apoio da
+maioria dos moradores. Você começa a perceber comentários a seu favor,
+mas, de outro lado, gera um incômodo para quem não queria que você
+ganhasse. Aí você tem que ser político, um síndico tem que ser político,
+não existe síndico que não seja político, por isso que eu acho que nós
+estamos no lugar certo na Assembleia Legislativa.
+A segurança, também, dentro da administração é fundamental. A
+gente passa a notar que eles tentam, eventualmente - se puderem ler o
+síndico, o e-mail do condomínio - eles tentam acessar os dados do
+condomínio, e também se precisa de uma gestão de segurança nessa
+área.
+O que eu posso aconselhar? Cercar-se de amigos, pessoas que
+estejam do seu lado, porque, senão, a gestão fica mais difícil. Para isso, é
+fundamental estar cercado de pessoas de confiança na equipe de
+trabalho, na administradora, nas comissões, no corpo diretivo, no TI e, por
+último, e não menos importante, um jurídico sempre presente.
+Para deixar um legado, precisamos trabalhar em equipe, e quero
+aproveitar para agradecer a Karpat pela parceria e pela segurança que
+sempre me deu na sua assessoria jurídica especializada em Direito
+Condominial. Obrigado a todos, gente.
+Eu gostaria de chamar Pâmela de Cássia Alexandre Galvin, Pâmela
+Navarro Brusco Ferraz, Rafael Lotti, Roberto Moura, Sylvio Levy e Wagner
+de Carvalho Vieira. (Palmas.)
+A SRA. BRUNA MATHIAS - Vou chamar também a síndica Amanda
+Accioli, Ana Paula Silvestre de Queiroz, síndico Carlos de Alexandre,
+síndico Ernande Lopes, síndico Helio Furlan, síndico José Jaime e a síndica
+Margarete Assali.
+A SRA. MESTRE DE CERIMÔNIAS - Eu quero convidar também a Bruna
+Mathias e o Willem, por favor, e a Priscila.
+* * *
+- São entregues as homenagens.
+* * *
+A SRA. MESTRE DE CERIMÔNIAS - Passo a palavra ao deputado Altair
+Moraes, para que proceda ao encerramento dessa solenidade.
+O SR. PRESIDENTE - ALTAIR MORAES - REPUBLICANOS - Oi. Pessoal, é...
+mais uma vez obrigado por vocês terem vindo aqui, tá? É um grande
+prazer, a gente já está familiarizado com alguns aqui, né, que a gente já vê
+o rostinho sempre, todo ano.
+Então sejam muito bem-vindos. Espero que no próximo ano, com o
+deputado que a gente vai deixar para homenagear vocês, eu fazia questão
+de estar aqui também mais uma vez. Mas eu queria falar com a Quitéria,
+que está ali.
+Quitéria, deixa eu falar uma coisa para você: eu sou nordestino
+também, pernambucano, tá? E a gente tem uma história muito parecida:
+painho e mãinha também. E com nove anos de idade eu comecei a
+trabalhar.
+Eu quero dizer para você o seguinte - Hebreus 11,6: "Sem fé é
+impossível agradar a Deus. Mas importa que aqueles que se aproximam
+dele creiam que ele é galardoador daqueles que o buscam." Ou seja, Deus
+é aquele que dá recompensa para quem o busca. Então que Deus te
+abençoe, te guarde e te ilumine. E a fé vence tudo, tá bom? Deus te
+abençoe muito.
+Como pastor, desculpa, gente, eu não posso deixar de pregar, né?
+Palavra de Deus que a gente tem que pregar em tempo e fora de tempo.
+Então que essa palavra entre no coração de todos que creem.
+E muito obrigado por terem vindo. No próximo ano, eu quero estar
+aqui com vocês também, tá? Mesmo que o outro deputado esteja, eu vou
+meter a cara aqui, pelo menos para olhar para a cara do povo aqui, né,
+para ele não esquecer de mim depois lá na frente.
+Mas olha, gente, é um prazer estar com vocês. Muito obrigado, tá? E,
+esgotando o objeto da presente sessão, eu agradeço a todos os
+envolvidos na realização dessa solenidade, assim como agradeço a
+presença de todos, em especial vocês que são os homenageados, que são
+síndicos.
+Que Deus guarde, ilumine e abençoe.
+Está encerrada essa sessão solene.
+Obrigado a todos. (Palmas.)
+* * *
+- Encerra-se a sessão às 21 horas e 33 minutos.
+* * *
+ 
+Este documento pode ser verificado pelo código E.2026.12.10.2.4.1
+em http://www.doe.sp.gov.br/autenticidade
+Documento assinado digitalmente conforme MP nº 2.200-2/2001,
+que institui a Infraestrutura de Chaves Públicas (ICP-Brasil).
+28/28 - Diário Oficial do Estado de São Paulo
+
