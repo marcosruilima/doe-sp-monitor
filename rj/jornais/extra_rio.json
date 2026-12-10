@@ -1,7 +1,11 @@
 {
- "coletado_em": "2026-12-09T19:12:46.912772Z",
+ "coletado_em": "2026-12-10T11:18:20.647053Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "'Juntos nos bons e nos maus momentos', diz vereador que estava com prefeito de Rio Bonito no momento do assassinato",
+   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/juntos-nos-bons-e-nos-maus-momentos-diz-vereador-que-estava-com-prefeito-de-rio-bonito-no-momento-do-assassinato.ghtml"
+  },
   {
    "titulo": "Polícia tenta identificar três: veja o que se sabe sobre a morte do bicheiro Vinícius Drumond na Barra",
    "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/policia-tenta-identificar-tres-veja-o-que-se-sabe-sobre-a-morte-do-bicheiro-vinicius-drumond-na-barra.ghtml"
@@ -37,10 +41,6 @@
   {
    "titulo": "Traficantes do Comando Vermelho filmam sessões de tortura com mutilações, espancamentos e queimaduras no Rio",
    "url": "https://extra.globo.com/rio/noticia/2026/12/traficantes-do-comando-vermelho-filmam-sessoes-de-tortura-com-mutilacoes-espancamentos-e-queimaduras-no-rio.ghtml"
-  },
-  {
-   "titulo": "Conheça a igreja no Centro do Rio, com obras de Mestre Valentim, que reabre depois de passar quase dez anos fechada",
-   "url": "https://extra.globo.com/rio/noticia/2026/12/conheca-a-igreja-no-centro-do-rio-que-ficou-fechada-por-cerca-de-dez-anos.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
