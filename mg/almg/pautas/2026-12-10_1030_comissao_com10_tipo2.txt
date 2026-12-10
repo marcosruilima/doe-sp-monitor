@@ -72,7 +72,6 @@ PLC Projeto de Lei Complementar 101/2026
  Altera a Lei Complementar nº 129, de 8 de novembro de 2013, que contém a Lei Orgânica da Polícia Civil do Estado de Minas Gerais – PCMG –, o regime jurídico dos integrantes das carreiras policiais civis e aumenta o quantitativo de cargos nas carreiras da PCMG.
  Autoria:
  Dep. Delegado Christiano Xavier
- Situação: Matéria já apreciada em reunião anterior
  Relatoria: Dep. Zé Guilherme
 PLC Projeto de Lei Complementar 118/2026
  PLC
@@ -170,6 +169,7 @@ PL Projeto de Lei 6027/2026
  Autoriza o Tribunal de Justiça Militar do Estado de Minas Gerais a transferir recursos para custeio de despesas do Colégio Permanente de Corregedores-Gerais dos Tribunais de Justiça do Brasil - CCOGE - e do Conselho de Presidentes dos Tribunais de Justiça do Brasil - Consepre.
  Autoria:
  Tribunal de Justiça
+ Relatoria: Dep. Zé Guilherme
 PL Projeto de Lei 6209/2026
  PL
  6209/2026
@@ -179,6 +179,7 @@ PL Projeto de Lei 6209/2026
  Altera a Lei nº 6.763, de 26 de dezembro de 1975, que consolida a Legislação Tributária do Estado de Minas Gerais.
  Autoria:
  Dep. João Magalhães
+ Relatoria: Dep. Zé Guilherme
 PL Projeto de Lei 6329/2026
  PL
  6329/2026
@@ -188,6 +189,7 @@ PL Projeto de Lei 6329/2026
  Institui o Adicional de Desempenho e o auxílio-transporte no âmbito da Defensoria Pública do Estado, cria cargos de provimento em comissão, altera a Lei nº 22.790, de 27 de dezembro de 2017, e dá outras providências.
  Autoria:
  Defensoria Pública
+ Relatoria: Dep. Zé Guilherme
 PL Projeto de Lei 5080/2026
  PL
  5080/2026
@@ -197,6 +199,34 @@ PL Projeto de Lei 5080/2026
  Institui o Programa Estadual de Atenção à Saúde Mental dos Vigilantes Privados.
  Autoria:
  Dep. Eduardo Azevedo
+PL Projeto de Lei 5251/2026
+ PL
+ 5251/2026
+ Projeto de Lei
+ 1º Turno
+ Ementa:
+ Institui o Porto Seco do Norte do Estado e estabelece diretrizes para sua construção, operação e integração logística.
+ Autoria:
+ Dep. Carlos Pimenta
+PL Projeto de Lei 4216/2025
+ PL
+ 4216/2025
+ Projeto de Lei
+ 1º Turno
+ Ementa:
+ Dispõe sobre a garantia de espaços de amamentação ou recebimento de leite humano congelado nas escolas públicas e privadas do Estado.
+ Autoria:
+Dep. Ana Paula Siqueira
+Dep. Leninha
+Dep. Andréia de Jesus
+Dep. Beatriz Cerqueira
+Dep. Bella Gonçalves
+Dep. Carol Caram
+Dep. Ione Pinheiro
+Dep. Lohanna
+Dep. Maria Clara Marra
+Dep. Marli Ribeiro
+Dep. Lud Falcão
 2ª Fase
 Discussão e votação de proposições que dispensam a apreciação do plenário
  Nenhuma proposição para apreciação nesta fase.

@@ -5,7 +5,24 @@
   "mes": "12",
   "ano": "2026",
   "hr": "14:00",
-  "arquivo": "mg/almg/pautas/2026-12-09_1400_plenario.txt"
+  "arquivo": "mg/almg/pautas/2026-12-09_1400_plenario.txt",
+  "ja_baixada": true
+ },
+ {
+  "data": "2026-12-10",
+  "dia": "10",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "10:00",
+  "arquivo": "mg/almg/pautas/2026-12-10_1000_plenario.txt"
+ },
+ {
+  "data": "2026-12-10",
+  "dia": "10",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "14:00",
+  "arquivo": "mg/almg/pautas/2026-12-10_1400_plenario.txt"
  },
  {
   "data": "2026-12-14",
