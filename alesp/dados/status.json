@@ -1,12 +1,17 @@
 {
  "arquivos_de_sessao": 4,
- "coletado_em_utc": "2026-12-10T11:06:19Z",
- "erros": [],
+ "coletado_em_utc": "2026-12-10T12:05:18Z",
+ "erros": [
+  {
+   "erro": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+   "url": "https://www.al.sp.gov.br/legis/docs/2026/12/7/310000027106.html"
+  }
+ ],
  "janela": [
   "2026-12-03",
   "2027-02-08"
  ],
- "pautas_baixadas": 2,
+ "pautas_baixadas": 1,
  "reunioes": 25,
  "sessoes": 13
 }
