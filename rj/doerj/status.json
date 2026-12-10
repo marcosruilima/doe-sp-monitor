@@ -1,22 +1,11 @@
 {
- "coletado_em_utc": "2026-12-09T18:56:02",
- "hoje": "2026-12-09",
+ "coletado_em_utc": "2026-12-10T10:54:14",
+ "hoje": "2026-12-10",
  "cadernos": [
   {
-   "dia": "2026-12-09",
-   "caderno": "Parte I (Poder Executivo)",
-   "arquivo": "rj/doerj/2026-12-09_parte-i-poder-executivo.txt",
-   "bytes_pdf": 4501678,
-   "chars": 962021,
-   "itens_sumario": 178
-  },
-  {
-   "dia": "2026-12-09",
-   "caderno": "Parte II (Poder Legislativo)",
-   "arquivo": "rj/doerj/2026-12-09_parte-ii-poder-legislativo.txt",
-   "bytes_pdf": 3960434,
-   "chars": 669108,
-   "itens_sumario": 7
+   "dia": "2026-12-10",
+   "caderno": null,
+   "nota": "sem cadernos listados"
   }
  ],
  "erros": []
