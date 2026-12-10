@@ -85,6 +85,13 @@
  },
  {
   "data": "2026-12-11",
+  "tipo": "14ª Reunião EXTRAORDINÁRIA",
+  "comissao": "Comissão de Orçamento Finanças Fiscalização Financeira e Controle",
+  "situacao": "",
+  "arquivo": "2026-12-11_comisso-de-oramento-finanas-fiscalizao-f_09108b.txt"
+ },
+ {
+  "data": "2026-12-11",
   "tipo": "5ª Reunião EXTRAORDINÁRIA",
   "comissao": "Comissão de Segurança Pública e Assuntos de Polícia",
   "situacao": "",
@@ -99,10 +106,45 @@
  },
  {
   "data": "2026-12-14",
+  "tipo": "5ª Reunião EXTRAORDINÁRIA",
+  "comissao": "Comissão de Defesa dos Direitos Humanos e Cidadania",
+  "situacao": "",
+  "arquivo": "2026-12-14_comisso-de-defesa-dos-direitos-humanos-e_6341f8.txt"
+ },
+ {
+  "data": "2026-12-14",
   "tipo": "Audiência Pública",
   "comissao": "Comissão de Trabalho Legislação Social e Seguridade Social",
   "situacao": "",
   "arquivo": "2026-12-14_comisso-de-trabalho-legislao-social-e-se_101362.txt"
+ },
+ {
+  "data": "2026-12-15",
+  "tipo": "2ª Reunião EXTRAORDINÁRIA",
+  "comissao": "Comissão de Defesa Civil",
+  "situacao": "",
+  "arquivo": "2026-12-15_comisso-de-defesa-civil_311a7b.txt"
+ },
+ {
+  "data": "2026-12-15",
+  "tipo": "4ª Reunião ORDINÁRIA",
+  "comissao": "Comissão de Esporte e Lazer",
+  "situacao": "",
+  "arquivo": "2026-12-15_comisso-de-esporte-e-lazer_a7ffb2.txt"
+ },
+ {
+  "data": "2026-12-15",
+  "tipo": "2ª Reunião EXTRAORDINÁRIA",
+  "comissao": "Comissão de Política Urbana Habitação e Assuntos Fundiários",
+  "situacao": "",
+  "arquivo": "2026-12-15_comisso-de-poltica-urbana-habitao-e-assu_0dd21a.txt"
+ },
+ {
+  "data": "2026-12-15",
+  "tipo": "3ª Reunião EXTRAORDINÁRIA",
+  "comissao": "Comissão de Saneamento Ambiental",
+  "situacao": "",
+  "arquivo": "2026-12-15_comisso-de-saneamento-ambiental_b2712e.txt"
  },
  {
   "data": "2026-12-16",
