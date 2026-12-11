@@ -350,5 +350,15 @@
   "ano": "2026",
   "hr": "16:00",
   "arquivo": "mg/almg/pautas/2026-12-16_1600_comissao_com14_tipo2.txt"
+ },
+ {
+  "data": "2026-12-16",
+  "idTipo": "1",
+  "idCom": "585",
+  "dia": "16",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "16:00",
+  "arquivo": "mg/almg/pautas/2026-12-16_1600_comissao_com585_tipo1.txt"
  }
 ]
