@@ -1,7 +1,11 @@
 {
- "coletado_em": "2026-12-10T19:31:38.853724Z",
+ "coletado_em": "2026-12-11T11:23:59.688947Z",
  "fonte": "https://extra.globo.com/rio/",
  "itens": [
+  {
+   "titulo": "Irmão de Jeff Machado questiona réu durante júri: ‘Por que ele não me olha?’; julgamento segue nesta sexta",
+   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/irmao-de-jeff-machado-questiona-reu-durante-juri-por-que-ele-nao-me-olha-julgamento-segue-nesta-sexta.ghtml"
+  },
   {
    "titulo": "Bicheiro, PM e prefeito assassinados em dois dias: desafios para o novo Ministério da Segurança Pública",
    "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/bicheiro-pm-e-prefeito-assassinados-em-dois-dias-desafios-para-o-novo-ministerio-da-seguranca-publica.ghtml"
@@ -37,10 +41,6 @@
   {
    "titulo": "Disputa na Justiça atrasa renovação da frota de ônibus da Zona Oeste do Rio",
    "url": "https://extra.globo.com/rio/noticia/2026/12/disputa-na-justica-atrasa-renovacao-da-frota-de-onibus-da-zona-oeste-do-rio.ghtml"
-  },
-  {
-   "titulo": "Operação mira esquema de manipulação de resultados de jogos de futebol envolvendo milicianos",
-   "url": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/operacao-mira-esquema-de-manipulacao-de-resultados-de-jogos-de-futebol-envolvendo-milicianos.ghtml"
   },
   {
    "titulo": "\\n \\n \\n \\n \\n \n\\n \\n ${s(e,n)} \\n ${((e=\"\")=>e?` Em ${e} `:\"\")(u)}\\n \n\\n",
