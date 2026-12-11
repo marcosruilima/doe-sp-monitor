@@ -1498,5 +1498,67 @@
   "tipoConvocacao": "Extraordinária",
   "tituloReuniao": "Reunião de Pauta",
   "txAssunto": null
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO DE PAUTA",
+  "documentosReuniao": [
+   {
+    "ano": 2026,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "E",
+    "colegiados": null,
+    "descricao": "Pauta de colegiado nº 9/2026",
+    "dtDocumento": "2026-12-09",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027394,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000128,
+    "idSessao": null,
+    "idTipoDocumento": 20011,
+    "interessados": null,
+    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/9/310000027394.html",
+    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/9/310000027394_cv.pdf",
+    "nomeTipoSessaoReuniao": "Extraordinária",
+    "numero": 9,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "8ª Reunião Extraordinária de 09/12/2026 às 20:00, da CCJR.",
+    "tipo": "Pauta de colegiado",
+    "txNomeArq": "310000027394.html",
+    "txNomePDF": "310000027394_cv.pdf",
+    "txPath": "/docs/2026/12/9/",
+    "urlDocumento": null
+   }
+  ],
+  "dtReuniao": "2026-12-09T19:50",
+  "idReuniao": 1100000128,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 8,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "apreciação da redação final do PL 946/2026."
  }
 ]
