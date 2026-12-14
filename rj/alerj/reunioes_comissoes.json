@@ -1,68 +1,5 @@
 [
  {
-  "data": "2026-12-09",
-  "tipo": "13ª Reunião EXTRAORDINÁRIA",
-  "comissao": "Comissão de Constituição e Justiça",
-  "situacao": "",
-  "arquivo": "2026-12-09_comisso-de-constituio-e-justia_01bdf2.txt"
- },
- {
-  "data": "2026-12-09",
-  "tipo": "3ª Reunião ORDINÁRIA",
-  "comissao": "Comissão de Defesa do Meio Ambiente",
-  "situacao": "",
-  "arquivo": "2026-12-09_comisso-de-defesa-do-meio-ambiente_6b0ac2.txt"
- },
- {
-  "data": "2026-12-09",
-  "tipo": "1ª Reunião ORDINÁRIA",
-  "comissao": "Comissão de Turismo",
-  "situacao": "",
-  "arquivo": "2026-12-09_comisso-de-turismo_9468e0.txt"
- },
- {
-  "data": "2026-12-10",
-  "tipo": "4ª Reunião ORDINÁRIA",
-  "comissao": "Comissão da Pessoa com Deficiência",
-  "situacao": "",
-  "arquivo": "2026-12-10_comisso-da-pessoa-com-deficincia_fee308.txt"
- },
- {
-  "data": "2026-12-10",
-  "tipo": "4ª Reunião ORDINÁRIA",
-  "comissao": "Comissão de Educação",
-  "situacao": "",
-  "arquivo": "2026-12-10_comisso-de-educao_cd033b.txt"
- },
- {
-  "data": "2026-12-11",
-  "tipo": "6ª Reunião EXTRAORDINÁRIA",
-  "comissao": "Comissão de Emendas Constitucionais e Vetos",
-  "situacao": "",
-  "arquivo": "2026-12-11_comisso-de-emendas-constitucionais-e-vet_3ee159.txt"
- },
- {
-  "data": "2026-12-11",
-  "tipo": "14ª Reunião EXTRAORDINÁRIA",
-  "comissao": "Comissão de Orçamento Finanças Fiscalização Financeira e Controle",
-  "situacao": "",
-  "arquivo": "2026-12-11_comisso-de-oramento-finanas-fiscalizao-f_09108b.txt"
- },
- {
-  "data": "2026-12-11",
-  "tipo": "5ª Reunião EXTRAORDINÁRIA",
-  "comissao": "Comissão de Segurança Pública e Assuntos de Polícia",
-  "situacao": "",
-  "arquivo": "2026-12-11_comisso-de-segurana-pblica-e-assuntos-de_e16db7.txt"
- },
- {
-  "data": "2026-12-11",
-  "tipo": "8ª Reunião EXTRAORDINÁRIA",
-  "comissao": "Comissão de Transportes",
-  "situacao": "",
-  "arquivo": "2026-12-11_comisso-de-transportes_1949c4.txt"
- },
- {
   "data": "2026-12-14",
   "tipo": "5ª Reunião EXTRAORDINÁRIA",
   "comissao": "Comissão de Defesa dos Direitos Humanos e Cidadania",
@@ -82,6 +19,13 @@
   "comissao": "Comissão de Defesa Civil",
   "situacao": "",
   "arquivo": "2026-12-15_comisso-de-defesa-civil_311a7b.txt"
+ },
+ {
+  "data": "2026-12-15",
+  "tipo": "5ª Reunião ORDINÁRIA",
+  "comissao": "Comissão de Defesa dos Direitos da Mulher",
+  "situacao": "",
+  "arquivo": "2026-12-15_comisso-de-defesa-dos-direitos-da-mulher_d8cb96.txt"
  },
  {
   "data": "2026-12-15",
