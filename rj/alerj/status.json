@@ -1,11 +1,9 @@
 {
- "coletado_em_utc": "2026-12-14T12:31:39.499244Z",
+ "coletado_em_utc": "2026-12-14T19:31:51.119323Z",
  "hoje": "2026-12-14",
  "editais_na_lista": 776,
  "editais_coletados": 10,
  "sessoes_plenario_na_lista": 915,
  "sessoes_coletadas": 3,
- "erros": [
-  "noticias js: URLError(TimeoutError('timed out'))"
- ]
+ "erros": []
 }
