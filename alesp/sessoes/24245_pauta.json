@@ -1,0 +1,416 @@
+{
+ "corpo": null,
+ "data": "2026-12-16T14:00",
+ "dataDiarioOficial": "2026-12-16",
+ "dtFimSessao": null,
+ "dtInicioSessao": "2026-12-16T14:00",
+ "idPauta": 1100000092,
+ "idSessaoPlenaria": 24245,
+ "secoes": [
+  {
+   "gruposSessao": [
+    {
+     "itens": [
+      {
+       "dtInclusao": "2026-12-15T14:43",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2793,
+       "idProcesso": 1100007178,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Denomina “João Meneguelli” a ponte PTC 174/316, localizada no km 174,550 da Rodovia Constante Peruchi - SP 316, sobre o Ribeirão Claro, em Rio Claro.",
+       "txNomeAutores": "Marcos Damasio",
+       "txProcesso": "PL 978/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:43",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2794,
+       "idProcesso": 1100007184,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Susta os efeitos da Resolução Seduc nº 146, de 26 de novembro de 2025, que altera dispositivos da Resolução SEDUC nº 83, de 19 de maio de 2025, que dispõe sobre a Avaliação de Desempenho dos Integrantes do Quadro de Magistério - QM das Escolas de Tempo Parcial e das Escolas de Ensino Integral.",
+       "txNomeAutores": "Paula da Bancada Feminista",
+       "txProcesso": "PDL 32/2026"
+      }
+     ],
+     "nuDiaAtual": 1,
+     "txSessao": "1ª Sessão"
+    },
+    {
+     "itens": [
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2770,
+       "idProcesso": 1100007136,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Estabelece, em caráter excepcional e transitório, regra relativa ao arquivamento de proposições na transição da 20ª para a 21ª Legislatura da Assembleia Legislativa do Estado de São Paulo.",
+       "txNomeAutores": "Professora Bebel",
+       "txProcesso": "PR 16/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2771,
+       "idProcesso": 1100007141,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Institui a Política Estadual de Controle do Tabagismo e Enfrentamento à Dependência de Nicotina.",
+       "txNomeAutores": "Marina Helou, Caio França",
+       "txProcesso": "PL 977/2026"
+      }
+     ],
+     "nuDiaAtual": 2,
+     "txSessao": "2ª Sessão"
+    },
+    {
+     "itens": [
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2772,
+       "idProcesso": 1100007089,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Declara o Município de São José do Rio Pardo \"Capital Estadual da Beterraba\".",
+       "txNomeAutores": "Luiz Fernando T. Ferreira",
+       "txProcesso": "PL 969/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2773,
+       "idProcesso": 1100007090,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Inclui no Calendário Oficial do Estado o Campeonato de Futebol das Guardas Municipais.",
+       "txNomeAutores": "Carla Morando",
+       "txProcesso": "PL 970/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2774,
+       "idProcesso": 1100007093,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Proíbe visitas íntimas nos estabelecimentos penitenciários e nas unidades de atendimento socioeducativo da Fundação Centro de Atendimento Socioeducativo ao Adolescente - Fundação CASA, no Estado.",
+       "txNomeAutores": "Letícia Aguiar",
+       "txProcesso": "PL 971/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2775,
+       "idProcesso": 1100007095,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Declara de utilidade pública a Associação Nova Dimensão de Apoio Social Educativo e Terapêutico às Pessoas com Necessidades Especiais, com sede em Santos.",
+       "txNomeAutores": "Paulo Correa Jr",
+       "txProcesso": "PL 972/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2776,
+       "idProcesso": 1100007100,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Declara de utilidade pública a Associação de Assistência Multiprofissional a Especiais Flores de Maria, com sede em Santos.",
+       "txNomeAutores": "Paulo Correa Jr",
+       "txProcesso": "PL 973/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2777,
+       "idProcesso": 1100007117,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Estabelece regras para a publicidade de produtos e serviços relacionados à exploração, refino, distribuição e comercialização de carvão, petróleo e gás natural no Estado.",
+       "txNomeAutores": "Paula da Bancada Feminista",
+       "txProcesso": "PL 974/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2778,
+       "idProcesso": 1100007119,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Institui o Sistema Estadual de Adaptação Climática Municipal e estabelece diretrizes para o monitoramento da vulnerabilidade climática, o apoio técnico aos municípios, a integração de dados e a promoção da justiça climática.",
+       "txNomeAutores": "Paula da Bancada Feminista",
+       "txProcesso": "PL 975/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2779,
+       "idProcesso": 1100007123,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Estabelece diretrizes para a cooperação do Estado com os Municípios na proteção integral de crianças e adolescentes em ações de fiscalização e diligências, e parâmetros para iniciativas municipais de apoio preventivo.",
+       "txNomeAutores": "Rodrigo Moraes",
+       "txProcesso": "PL 976/2026"
+      }
+     ],
+     "nuDiaAtual": 3,
+     "txSessao": "3ª Sessão"
+    },
+    {
+     "itens": [
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2780,
+       "idProcesso": 1100007031,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Proíbe a utilização de animais como atração em programas de entretenimento produzidos no Estado e estabelece condições para a presença de animais em gravações.",
+       "txNomeAutores": "Rafael Saraiva",
+       "txProcesso": "PL 967/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2781,
+       "idProcesso": 1100007032,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Denomina “Antonio Apparecido Appolinario” a ponte PTC 172/316, localizada no km 171,900 da Rodovia Constante Peruchi - SP 316, em Santa Gertrudes.",
+       "txNomeAutores": "Marcos Damasio",
+       "txProcesso": "PL 968/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2782,
+       "idProcesso": 1100007034,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Aplaude os Policiais Militares da Força Tática de Agudos, pela atuação durante uma operação de combate ao tráfico de entorpecentes.",
+       "txNomeAutores": "Tenente Coimbra",
+       "txProcesso": "Moção 292/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2783,
+       "idProcesso": 1100007035,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Manifesta solidariedade pelo falecimento, em 8 de dezembro de 2026, de Régia Viviane Veiga Barbosa, que ao longo de toda a sua trajetória demonstrou zelo e comprometimento para com todos os cidadãos e dedicação ao trabalho.",
+       "txNomeAutores": "Marta Costa",
+       "txProcesso": "Moção 293/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2784,
+       "idProcesso": 1100007036,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Aplaude os pesquisadores do Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP) e da Universidade de Campinas (Unicamp), pelo desenvolvimento do seu kit portátil de baixo custo para a realização do Teste de Suor, importante avanço científico e tecnológico que poderá ampliar o acesso ao diagnóstico de fibrose cística. ",
+       "txNomeAutores": "Tenente Coimbra",
+       "txProcesso": "Moção 294/2026"
+      }
+     ],
+     "nuDiaAtual": 4,
+     "txSessao": "4ª Sessão"
+    },
+    {
+     "itens": [
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2785,
+       "idProcesso": 1100006933,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Aplaude a Faculdade de Tecnologia de Itapetininga – FATEC “Professor Antonio Belizandro Barbosa Rezende” pelos seus 20 anos de fundação e de excelência dos serviços prestados na oferta de ensino superior público e gratuito à população de Itapetininga e dos municípios da região.",
+       "txNomeAutores": "Edson Giriboni",
+       "txProcesso": "Moção 289/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2786,
+       "idProcesso": 1100006940,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Repudia os atos de violência praticados contra integrantes do Movimento de Mulheres Olga Benário, na ocupação Casa Laudelina de Campos Melo Vive, Amelinha Teles Presente!, no bairro do Bom Retiro, na Capital, manifesta integral solidariedade às mulheres atingidas e exige a rigorosa investigação dos fatos, a identificação e responsabilização dos envolvidos, bem como a adoção das medidas necessárias à preservação da integridade física e da segurança das vítimas.",
+       "txNomeAutores": "Ana Perugini",
+       "txProcesso": "Moção 290/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2787,
+       "idProcesso": 1100006954,
+       "itensPorSecao": null,
+       "nuDiaTotal": 5,
+       "tpEmenda": "N",
+       "tpEmendaDescricao": "Normal",
+       "txEmentaPauta": "Aplaude a Casa do Pequeno Cidadão – Nossa Senhora Aparecida, por ter sido reconhecida entre as 100 Melhores ONGs do Brasil e as 50 Melhores do Estado de São Paulo em 2026, além de ter sido eleita a Melhor ONG do Brasil na categoria Assistência Social, na 10ª edição do Prêmio Melhores ONGs.",
+       "txNomeAutores": "Capitão Telhada",
+       "txProcesso": "Moção 291/2026"
+      }
+     ],
+     "nuDiaAtual": 5,
+     "txSessao": "5ª Sessão"
+    }
+   ],
+   "id": 1,
+   "txDescricao": "5 Sessões-Ordinária",
+   "txDescricaoCompleta": "Em pauta por 5 (cinco) sessões, para conhecimento, recebimento de emendas e estudos das Sras. Deputadas e dos Srs. Deputados, de acordo com o artigo 156 e o item 2 do parágrafo único do artigo 148 do Regimento Interno",
+   "txSigla": "PAUTA_CAB_EM"
+  },
+  {
+   "gruposSessao": [
+    {
+     "itens": [
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2788,
+       "idProcesso": 1000548841,
+       "itensPorSecao": null,
+       "nuDiaTotal": 3,
+       "tpEmenda": "C",
+       "tpEmendaDescricao": "Recurso",
+       "txEmentaPauta": "Declara de utilidade pública a Associação dos Engenheiros, Arquitetos e Agrônomos de Monte Alto - AEAA-MA, com sede naquele município.",
+       "txNomeAutores": "Ricardo Madalena",
+       "txProcesso": "PL 275/2024"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2789,
+       "idProcesso": 1000600171,
+       "itensPorSecao": null,
+       "nuDiaTotal": 3,
+       "tpEmenda": "C",
+       "tpEmendaDescricao": "Recurso",
+       "txEmentaPauta": "Declara de utilidade pública o Serviço de Acolhimento Institucional de Crianças e Adolescentes - SAICA SEMEAR, com sede em Junqueirópolis.",
+       "txNomeAutores": "Mauro Bragato",
+       "txProcesso": "PL 153/2025"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2790,
+       "idProcesso": 1000604773,
+       "itensPorSecao": null,
+       "nuDiaTotal": 3,
+       "tpEmenda": "C",
+       "tpEmendaDescricao": "Recurso",
+       "txEmentaPauta": "Declara de utilidade pública a Associação dos Engenheiros e Arquitetos de Sorocaba - AEAS, com sede naquele Município.",
+       "txNomeAutores": "Ricardo Madalena",
+       "txProcesso": "PL 342/2025"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2791,
+       "idProcesso": 1000682428,
+       "itensPorSecao": null,
+       "nuDiaTotal": 3,
+       "tpEmenda": "C",
+       "tpEmendaDescricao": "Recurso",
+       "txEmentaPauta": "Declara de utilidade pública a Associação de Judô de Bastos, com sede naquele Município.",
+       "txNomeAutores": "Letícia Aguiar",
+       "txProcesso": "PL 243/2026"
+      },
+      {
+       "dtInclusao": "2026-12-15T14:41",
+       "flSuspenso": "N",
+       "idPauta": 1100000092,
+       "idPautaItem": 2792,
+       "idProcesso": 1100004025,
+       "itensPorSecao": null,
+       "nuDiaTotal": 3,
+       "tpEmenda": "C",
+       "tpEmendaDescricao": "Recurso",
+       "txEmentaPauta": "Declara de utilidade pública a União das Associações de Engenharia, Agronomia, Geociências e Tecnólogos da Região Oeste da Grande São Paulo - UNARO, com sede em Cajamar.",
+       "txNomeAutores": "Ricardo Madalena",
+       "txProcesso": "PL 818/2026"
+      }
+     ],
+     "nuDiaAtual": 3,
+     "txSessao": "3ª Sessão"
+    }
+   ],
+   "id": 10,
+   "txDescricao": "3 Sessões-Recurso",
+   "txDescricaoCompleta": "Em pauta por 3 (três) sessões, para conhecimento e recebimento de recursos das Sras. Deputadas e dos Srs. Deputados, de acordo com o § 1º do artigo 33 do Regimento Interno (Pauta para Recursos)",
+   "txSigla": "PAUTA_CAB_REC"
+  }
+ ],
+ "titulo": "PAUTA PARA EMENDAS E RECURSOS PARA A 193ª SESSÃO ORDINÁRIA, EM 16 DE DEZEMBRO DE 2026",
+ "txTituloSessao": "193ª Sessão Ordinária",
+ "urlDocumento": null
+}
