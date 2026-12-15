@@ -132,7 +132,7 @@ RQC Requerimento de Comissão 24277/2026
  Claudia Aparecida Gabriel de Mendonça
  Repórter - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Daniel Protzner de Melo
- Repórter Fotográfico - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Repórter Fotográfico - Gerência-Geral de Imprensa e Divulgação - GID - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Eduardo Martins da Silva
  Repórter Cinematográfico - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Emanuel Vitor Gabriel Prado
@@ -142,11 +142,11 @@ RQC Requerimento de Comissão 24277/2026
  Geraldo Francisco Soares
  Assistente de Operações Audiovisuais - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Guilherme Bergamini Mascarenhas
- Repórter Fotográfico - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Repórter Fotográfico - Gerência-Geral de Imprensa e Divulgação - GID - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Otto da Silva Marques
  Assistente de Operações Audiovisuais - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Ramon de Oliveira Bitencourt
- Repórter - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Repórter Fotográfico - Gerência-Geral de Imprensa e Divulgação - GID - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Reginaldo Moreira de Paula
  Assistente de Operações Audiovisuais - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Ricardo Sergio Miranda
@@ -158,19 +158,42 @@ RQC Requerimento de Comissão 24277/2026
  Yuri Alexandre Dias Mendes
  Assistente de Operações Audiovisuais - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Heitor Gonçalves Costa
- Repórter Cinematográfico - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Repórter - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Henrique Chendes Ferreira
- Repórter Fotográfico - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Repórter Fotográfico - Gerência-Geral de Imprensa e Divulgação - GID - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Wenderson Batista dos Santos
  Assistente de Operações Audiovisuais - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  José Alexandre de Oliveira Neto
- Repórter Fotográfico - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Repórter Fotográfico - Gerência-Geral de Imprensa e Divulgação - GID - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Luiz Antonio Santana
- Repórter Fotográfico - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Repórter Fotográfico - Gerência-Geral de Imprensa e Divulgação - GID - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  William Eustáquio Dias
- Repórter Fotográfico - Gerência-Geral de Rádio e Televisão - GTV - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Repórter Fotográfico - Gerência-Geral de Imprensa e Divulgação - GID - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Marcel Phillip do Carmo
+ Motorista - Gerência de Transportes - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
  Motorista - Gerência de Transportes
+ Alex Gualberto de Sena
+ Motorista - Gerência de Transporte - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Carlos Alberto Ribeiro
+ Motorista - Gerência de Transporte - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Carlos Eduardo Pereira da Silva
+ Motorista - Gerência de Transporte - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Flavio Augusto da Silva
+ Motorista - Gerência de Transporte - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Helias de Magalhães Rocha
+ Motorista - Gerência de Transporte - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Isaías do Nascimento Quaresma
+ Motorista - Gerência de Transporte - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Josué Mateus da Silva
+ Motorista - Gerência de Transporte - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Kelson Dos Santos Pereira
+ Motorista - Gerência de Transporte - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Marcelo de Queiroz Silva
+ Motorista - Gerência de Transporte - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Reinaldo Silveira Nocce
+ Motorista - Gerência de Transporte - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
+ Minervino dos Santos Alves
+ Motorista - Gerência de Transportes - Gerência-Geral de Suporte Logístico - GSL - Assembleia Legislativa do Estado de Minas Gerais - ALMG
 2ª Fase
  Recebimento e votação de requerimentos
  Assessores, consultores e apoio da comissão

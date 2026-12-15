@@ -1,6 +1,6 @@
 URL: https://www.almg.gov.br/atividade-parlamentar/plenario/reuniao/?dia=15&mes=12&ano=2026&hr=14:00
 
-45ª Reunião Ordinária de Plenário - 15/12/2026 14:00 - Assembleia Legislativa de Minas Gerais
+Reunião Ordinária de Plenário - 15/12/2026 14:00 - Assembleia Legislativa de Minas Gerais
  Compartilhar
  Compartilhar via apps
  Compartilhar por e-mail
@@ -11,10 +11,10 @@ URL: https://www.almg.gov.br/atividade-parlamentar/plenario/reuniao/?dia=15&mes=
  Facebook
  X (Antigo Twitter)
  Email
- {"type":"br.gov.almg.sipub.modelo.plenario.DetalheEstruturadoReuniaoPlenarioSipub","reuniao":{"id":8625,"data":"2026-12-15T00:00:00.000-03:00","hora":"14:00","numero":45,"tipo":{"id":1,"descricao":"ORDINÁRIA","idCategoria":0},"descricao":"45ª Reunião Ordinária de Plenário","pautaCompleta":true,"resultadoCompleto":false,"situacao":{"codigo":"AGENDADA","descricao":"Agendada"},"reuniaoDesconvocada":false},"primeiraParte":{"titulo":"1ª Parte","descricao":"","primeiraFase":{"titulo":"1ª Fase","descricao":"Expediente","itens":["Leitura e aprovação da ata anterior","Leitura da correspondência"]},"segundaFase":{"titulo":"2ª Fase","descricao":"Grande Expediente","itens":["Apresentação de proposições e oradores inscritos"]}},"segundaParte":{"titulo":"2ª Parte","descricao":"Ordem do Dia","primeiraFase":{"titulo":"1ª Fase","descricao":"","comunicacoesAtosPresidencia":{"titulo":"Comunicações e atos da presidência"},"apreciacoes":{"titulo":"Apreciação de pareceres, requerimentos e indicações"}},"terceiraFase":{"titulo":"3ª Fase","descricao":"","pareceresRedacaoFinal":{"titulo":"Pareceres de redação final"}},"segundaFase":{"titulo":"2ª Fase","descricao":""}},"hashAtualizacao":477287513,"_Id":"6b2064144793ccdc2ee0ef65","_id":"6b2064144793ccdc2ee0ef65"}
+ {"type":"br.gov.almg.sipub.modelo.plenario.DetalheEstruturadoReuniaoPlenarioSipub","reuniao":{"id":8625,"data":"2026-12-15T00:00:00.000-03:00","hora":"14:00","tipo":{"id":1,"descricao":"ORDINÁRIA","idCategoria":0},"descricao":"Reunião Ordinária de Plenário","pautaCompleta":true,"resultadoCompleto":true,"situacao":{"codigo":"NAO_OCORRIDA","descricao":"Não ocorrida"},"reuniaoDesconvocada":false,"textoEncerramento":"Próximas reuniões de Plenário: amanhã, dia 16, extraordinária às 10 horas e ordinária às 14 horas."},"primeiraParte":{"titulo":"1ª Parte","descricao":"","primeiraFase":{"titulo":"1ª Fase","descricao":"Expediente","itens":["Leitura e aprovação da ata anterior","Leitura da correspondência"]},"segundaFase":{"titulo":"2ª Fase","descricao":"Grande Expediente","itens":["Apresentação de proposições e oradores inscritos"]}},"segundaParte":{"titulo":"2ª Parte","descricao":"Ordem do Dia","primeiraFase":{"titulo":"1ª Fase","descricao":"","comunicacoesAtosPresidencia":{"titulo":"Comunicações e atos da presidência"},"apreciacoes":{"titulo":"Apreciação de pareceres, requerimentos e indicações"}},"terceiraFase":{"titulo":"3ª Fase","descricao":"","pareceresRedacaoFinal":{"titulo":"Pareceres de redação final"}},"segundaFase":{"titulo":"2ª Fase","descricao":""}},"hashAtualizacao":2134836924,"_Id":"6b2064144793ccdc2ee0ef65","_id":"6b2064144793ccdc2ee0ef65"}
  15/12/2026 às 14:00
  Plenário
- 45ª Reunião Ordinária
+ Reunião Ordinária
  1ª Parte
 1ª Fase
  Expediente
@@ -32,3 +32,4 @@ Apreciação de pareceres, requerimentos e indicações
  Discussão e votação de propostas de emenda à Constituição, vetos e projetos
  Nenhuma proposição para apreciação nesta fase.
 3ª Fase - Pareceres de redação final
+ Próximas reuniões de Plenário: amanhã, dia 16, extraordinária às 10 horas e ordinária às 14 horas.
