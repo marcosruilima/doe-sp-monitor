@@ -401,6 +401,16 @@
  },
  {
   "data": "2026-12-16",
+  "idTipo": "2",
+  "idCom": "13",
+  "dia": "16",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "09:45",
+  "arquivo": "mg/almg/pautas/2026-12-16_0945_comissao_com13_tipo2.txt"
+ },
+ {
+  "data": "2026-12-16",
   "idTipo": "1",
   "idCom": "14",
   "dia": "16",
@@ -478,6 +488,16 @@
   "ano": "2026",
   "hr": "14:15",
   "arquivo": "mg/almg/pautas/2026-12-16_1415_comissao_com508_tipo2.txt"
+ },
+ {
+  "data": "2026-12-16",
+  "idTipo": "1",
+  "idCom": "13",
+  "dia": "16",
+  "mes": "12",
+  "ano": "2026",
+  "hr": "14:15",
+  "arquivo": "mg/almg/pautas/2026-12-16_1415_comissao_com13_tipo1.txt"
  },
  {
   "data": "2026-12-16",
