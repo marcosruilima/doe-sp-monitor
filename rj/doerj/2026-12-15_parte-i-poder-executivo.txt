@@ -1,5 +1,5 @@
 # DOERJ 2026-12-15 - Parte I (Poder Executivo)
-# bytes_pdf=7256800 caracteres_texto=1188827
+# bytes_pdf=7256816 caracteres_texto=1188827
 
 ## SUMARIO
 Poder Executivo
@@ -28235,8 +28235,9 @@ Específi- Geral cr.
 Nasc.
 ca
 01
-03 00000117
-GISELLE PIRES DOS
+03 0000011GISELLE
+7
+PIRES DOS
 06/07/199134 20.00
 SANTOS PINTO *
 02
