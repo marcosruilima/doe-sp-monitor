@@ -64,16 +64,6 @@ PL Projeto de Lei 2176/2020
 Dep. Cleitinho Azevedo
 Dep. Leninha
  Relatoria: Dep. Coronel Henrique
-PL Projeto de Lei 2892/2024
- PL
- 2892/2024
- Projeto de Lei
- 1º Turno
- Ementa:
- Altera a Lei nº 14.009, de 5 de outubro de 2001, que dispõe sobre o incentivo à apicultura.
- Autoria:
- Dep. Ricardo Campos
- Relatoria: Dep. Coronel Henrique
 PL Projeto de Lei 3129/2021
  PL
  3129/2021
@@ -84,6 +74,16 @@ PL Projeto de Lei 3129/2021
  Autoria:
  Dep. Doutor Jean Freire
  Relatoria: Dep. Dr. Maurício
+PL Projeto de Lei 2892/2024
+ PL
+ 2892/2024
+ Projeto de Lei
+ 1º Turno
+ Ementa:
+ Altera a Lei nº 14.009, de 5 de outubro de 2001, que dispõe sobre o incentivo à apicultura.
+ Autoria:
+ Dep. Ricardo Campos
+ Relatoria: Dep. Coronel Henrique
 PL Projeto de Lei 3926/2025
  PL
  3926/2025
@@ -126,6 +126,7 @@ PL Projeto de Lei 2842/2024
  Autoria:
 Dep. Rodrigo Lopes
 Dep. Dr. Maurício
+ Situação: Parecer pela aprovação na forma original.
  Relatoria: Dep. Raul Belém
 PL Projeto de Lei 4913/2025
  PL
