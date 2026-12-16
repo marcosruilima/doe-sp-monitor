@@ -1,12 +1,17 @@
 {
- "arquivos_de_sessao": 6,
- "coletado_em_utc": "2026-12-16T11:23:57Z",
- "erros": [],
+ "arquivos_de_sessao": 7,
+ "coletado_em_utc": "2026-12-16T18:23:17Z",
+ "erros": [
+  {
+   "erro": "HTTPError: HTTP Error 504: Gateway Time-out",
+   "url": "https://legis-api-portal-prd.al.sp.gov.br/sessoes-plenarias/24244/ordem-do-dia"
+  }
+ ],
  "janela": [
   "2026-12-09",
   "2027-02-14"
  ],
  "pautas_baixadas": 20,
  "reunioes": 31,
- "sessoes": 12
+ "sessoes": 14
 }
