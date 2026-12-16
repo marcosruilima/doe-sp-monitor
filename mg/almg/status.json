@@ -1,45 +1,20 @@
 {
- "coletado_em_utc": "2026-12-16T10:20:51Z",
+ "coletado_em_utc": "2026-12-16T11:22:44Z",
  "hoje": "2026-12-16",
  "janela_dias": 30,
- "reunioes_comissoes": 0,
- "reunioes_plenario": 0,
+ "reunioes_comissoes": 52,
+ "reunioes_plenario": 4,
  "diario_legislativo": [],
- "noticias": 0,
+ "noticias": 20,
  "diagnostico_agenda_comissoes": {
   "periodo": "2026-12-15 a 2027-01-15",
-  "paginas_lidas": 0,
-  "reunioes_encontradas": 0
+  "paginas_lidas": 7,
+  "reunioes_encontradas": 52
  },
  "diagnostico_agenda_plenario": {
   "periodo": "2026-12-15 a 2027-01-15",
-  "paginas_lidas": 0,
-  "reunioes_encontradas": 0
+  "paginas_lidas": 2,
+  "reunioes_encontradas": 4
  },
- "erros": [
-  {
-   "url": "https://www.almg.gov.br/atividade-parlamentar/comissoes/agenda/?pesquisou=true&dataInicio=15/12/2026&dataFim=15/01/2027",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  },
-  {
-   "url": "https://www.almg.gov.br/atividade-parlamentar/plenario/agenda/?pesquisou=true&dataInicio=15/12/2026&dataFim=15/01/2027",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  },
-  {
-   "url": "https://diariolegislativo.almg.gov.br/2026/L20261214.pdf",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  },
-  {
-   "url": "https://diariolegislativo.almg.gov.br/2026/L20261213.pdf",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  },
-  {
-   "url": "https://diariolegislativo.almg.gov.br/2026/L20261209.pdf",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  },
-  {
-   "url": "https://www.almg.gov.br/comunicacao/noticias/index.html?lq=&reloaded=&pesquisou=true&q=&di=&df=&tagLocalizacao=73",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  }
- ]
+ "erros": []
 }
