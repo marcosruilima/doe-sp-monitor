@@ -2,719 +2,6 @@
  {
   "colegiadosRelacionados": [
    {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 9/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027008,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000104,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027008.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027008_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 9,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "8ª Reunião Ordinária de 08/12/2026 às 14:00, da CFOP.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000027008.html",
-    "txNomePDF": "310000027008_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 9/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027006,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000104,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027006.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027006_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 9,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "8ª Reunião Ordinária de 08/12/2026 às 14:00, da CFOP.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000027006.html",
-    "txNomePDF": "310000027006_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-08T14:00",
-  "idReuniao": 1100000104,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2015,
-   "txNome": "Plenário D. Pedro I"
-  },
-  "nuReuniao": 8,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 6,
-   "txNome": "Sem Quórum"
-  },
-  "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta sem Quorum",
-  "txAssunto": "deliberar sobre o RGL 15656/26, que trata do Balanço Geral do Estado acompanhado do Relatório sobre as contas do exercício financeiro de 2025."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12445,
-    "nome": "Comissão de Finanças, Orçamento e Planejamento",
-    "sigla": "CFOP",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Ata de Reunião de Comissão nº 5/2026",
-    "dtDocumento": "2026-12-08",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027185,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000106,
-    "idSessao": null,
-    "idTipoDocumento": 37,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/8/310000027185.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/8/310000027185_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 5,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Ata da 4ª Reunião Extraordinária da CFOP. Em 08/12/2026 às 14:16",
-    "tipo": "Ata de Reunião de Comissão",
-    "txNomeArq": "310000027185.html",
-    "txNomePDF": "310000027185_cv.pdf",
-    "txPath": "/docs/2026/12/8/",
-    "urlDocumento": null
-   },
-   {
-    "ano": null,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Áudio de Reunião de Comissão",
-    "dtDocumento": "2026-12-08",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027182,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000106,
-    "idSessao": null,
-    "idTipoDocumento": 20014,
-    "interessados": null,
-    "linkArquivo": "https://www3.al.sp.gov.br/legis/docs/audio/2026/12/8/310000027182.mp3",
-    "linkArquivoPDF": null,
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": null,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "Comissão de Finanças, Orçamento e Planejamento (13:48)",
-    "tipo": "Áudio de Reunião de Comissão",
-    "txNomeArq": "310000027182.mp3",
-    "txNomePDF": null,
-    "txPath": "/docs/audio/2026/12/8/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 5/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027026,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000106,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027026.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027026_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 5,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "4ª Reunião Extraordinária de 08/12/2026 às 14:16, da CFOP.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000027026.html",
-    "txNomePDF": "310000027026_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 5/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027028,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000106,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027028.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027028_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 5,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "4ª Reunião Extraordinária de 08/12/2026 às 14:16, da CFOP.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000027028.html",
-    "txNomePDF": "310000027028_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-08T14:16",
-  "idReuniao": 1100000106,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2015,
-   "txNome": "Plenário D. Pedro I"
-  },
-  "nuReuniao": 4,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Finanças, Orçamento e Planejamento",
-  "status": {
-   "idStatus": 3,
-   "txNome": "Realizada"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
-  "txAssunto": "deliberar sobre o RGL 15656/26, que trata do Balanço Geral do Estado acompanhado do Relatório sobre as contas do exercício financeiro de 2025."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12447,
-    "nome": "Comissão de Educação e Cultura",
-    "sigla": "CEC",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 3/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027047,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000057,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027047.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027047_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 3,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "2ª Reunião Ordinária de 08/12/2026 às 14:30, da CEC.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000027047.html",
-    "txNomePDF": "310000027047_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 3/2026",
-    "dtDocumento": "2026-11-10",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000024755,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000057,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/11/10/310000024755.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/11/10/310000024755_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 3,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "2ª Reunião Ordinária de 24/11/2026 às 14:53, da CEC.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000024755.html",
-    "txNomePDF": "310000024755_cv.pdf",
-    "txPath": "/docs/2026/11/10/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-08T14:30",
-  "idReuniao": 1100000057,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2018,
-   "txNome": "Auditório Teotônio Vilela"
-  },
-  "nuReuniao": 2,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Educação e Cultura",
-  "status": {
-   "idStatus": 6,
-   "txNome": "Sem Quórum"
-  },
-  "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta sem Quorum",
-  "txAssunto": "1) ouvir o Secretário Estadual de Educação, Senhor Renato Feder, quanto ao disposto no Artigo 52-A da Constituição do Estado de São Paulo - prestação de contas do andamento da gestão e avaliação das ações, programas e metas da Secretaria;\n2) deliberar sobre o Prêmio \"Inezita Barroso\";\n3) apreciar a pauta anexa."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12447,
-    "nome": "Comissão de Educação e Cultura",
-    "sigla": "CEC",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 2/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027064,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000108,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027064.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027064_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 2,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "1ª Reunião Extraordinária de 08/12/2026 às 14:46, da CEC.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000027064.html",
-    "txNomePDF": "310000027064_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 3/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027067,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000108,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027067.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027067_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 3,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "2ª Reunião Extraordinária de 08/12/2026 às 14:46, da CEC.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000027067.html",
-    "txNomePDF": "310000027067_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-08T14:46",
-  "idReuniao": 1100000108,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2018,
-   "txNome": "Auditório Teotônio Vilela"
-  },
-  "nuReuniao": 2,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Educação e Cultura",
-  "status": {
-   "idStatus": 6,
-   "txNome": "Sem Quórum"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta sem Quorum",
-  "txAssunto": "1) ouvir o Secretário Estadual de Educação, Senhor Renato Feder, quanto ao disposto no Artigo 52-A da Constituição do Estado de São Paulo - prestação de contas do andamento da gestão e avaliação das ações, programas e metas da Secretaria; 2) deliberar sobre o Prêmio \"Inezita Barroso\"; 3) apreciar a mesma pauta da reunião convocada para às 14:30 nesta mesma data."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 1000000128,
-    "nome": "Comissão de Defesa dos Direitos do Consumidor",
-    "sigla": "CDDC",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA CANCELADA",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 3/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027057,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000103,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027057.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027057_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 3,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "2ª Reunião Ordinária de 08/12/2026 às 15:00, da CDDC.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000027057.html",
-    "txNomePDF": "310000027057_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 3/2026",
-    "dtDocumento": "2026-12-03",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000026979,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000103,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/3/310000026979.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/3/310000026979_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 3,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "2ª Reunião Ordinária de 08/12/2026 às 15:00, da CDDC.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000026979.html",
-    "txNomePDF": "310000026979_cv.pdf",
-    "txPath": "/docs/2026/12/3/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-08T15:00",
-  "idReuniao": 1100000103,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2015,
-   "txNome": "Plenário D. Pedro I"
-  },
-  "nuReuniao": 2,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Defesa dos Direitos do Consumidor",
-  "status": {
-   "idStatus": 5,
-   "txNome": "Cancelada"
-  },
-  "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta Cancelada",
-  "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos de interesse da Comissão."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 1000001015,
-    "nome": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
-    "sigla": "CDDPD",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 2/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027036,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000105,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027036.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027036_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 2,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "1ª Reunião Ordinária de 08/12/2026 às 15:00, da CDDPD.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000027036.html",
-    "txNomePDF": "310000027036_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 2/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027025,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000105,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027025.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027025_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 2,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "1ª Reunião Ordinária de 08/12/2026 às 15:00, da CDDPD.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000027025.html",
-    "txNomePDF": "310000027025_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-08T15:00",
-  "idReuniao": 1100000105,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2017,
-   "txNome": "Plenário José Bonifácio"
-  },
-  "nuReuniao": 1,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
-  "status": {
-   "idStatus": 6,
-   "txNome": "Sem Quórum"
-  },
-  "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta sem Quorum",
-  "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos de interesse da Comissão."
- },
- {
-  "colegiadosRelacionados": [
-   {
-    "id": 12449,
-    "nome": "Comissão de Assuntos Metropolitanos e Municipais",
-    "sigla": "CAMM",
-    "tipo": null
-   }
-  ],
-  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
-  "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 4/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027031,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000107,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027031.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027031_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 4,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "3ª Reunião Extraordinária de 08/12/2026 às 15:30, da CAMM.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000027031.html",
-    "txNomePDF": "310000027031_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   },
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "E",
-    "colegiados": null,
-    "descricao": "Pauta de colegiado nº 4/2026",
-    "dtDocumento": "2026-12-04",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027033,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000107,
-    "idSessao": null,
-    "idTipoDocumento": 20011,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027033.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/4/310000027033_cv.pdf",
-    "nomeTipoSessaoReuniao": "Extraordinária",
-    "numero": 4,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "3ª Reunião Extraordinária de 08/12/2026 às 15:30, da CAMM.",
-    "tipo": "Pauta de colegiado",
-    "txNomeArq": "310000027033.html",
-    "txNomePDF": "310000027033_cv.pdf",
-    "txPath": "/docs/2026/12/4/",
-    "urlDocumento": null
-   }
-  ],
-  "dtReuniao": "2026-12-08T15:30",
-  "idReuniao": 1100000107,
-  "local": {
-   "flAtivo": "S",
-   "idLocal": 2016,
-   "txNome": "Plenário Tiradentes"
-  },
-  "nuReuniao": 3,
-  "parlamentaresPresentes": null,
-  "presidente": null,
-  "solicitante": "Comissão de Assuntos Metropolitanos e Municipais",
-  "status": {
-   "idStatus": 6,
-   "txNome": "Sem Quórum"
-  },
-  "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta sem Quorum",
-  "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos de interesse da Comissão."
- },
- {
-  "colegiadosRelacionados": [
-   {
     "id": 12444,
     "nome": "Comissão de Constituição, Justiça e Redação",
     "sigla": "CCJR",
@@ -1734,7 +1021,39 @@
    }
   ],
   "descricao": "REUNIÃO",
-  "documentosReuniao": [],
+  "documentosReuniao": [
+   {
+    "ano": 2026,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "E",
+    "colegiados": null,
+    "descricao": "Ata de Reunião de Comissão nº 1/2026",
+    "dtDocumento": "2026-12-15",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027899,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000125,
+    "idSessao": null,
+    "idTipoDocumento": 37,
+    "interessados": null,
+    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/15/310000027899.html",
+    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/15/310000027899_cv.pdf",
+    "nomeTipoSessaoReuniao": "Extraordinária",
+    "numero": 1,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "Ata da Reunião Extraordinária da CCJR, CS e CFOP. Em 09/12/2026 às 17:50",
+    "tipo": "Ata de Reunião de Comissão",
+    "txNomeArq": "310000027899.html",
+    "txNomePDF": "310000027899_cv.pdf",
+    "txPath": "/docs/2026/12/15/",
+    "urlDocumento": null
+   }
+  ],
   "dtReuniao": "2026-12-09T17:50",
   "idReuniao": 1100000125,
   "local": {
@@ -1795,6 +1114,37 @@
   ],
   "descricao": "REUNIÃO DE PAUTA",
   "documentosReuniao": [
+   {
+    "ano": null,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "E",
+    "colegiados": null,
+    "descricao": "Áudio de Reunião de Comissão",
+    "dtDocumento": "2026-12-09",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027388,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000128,
+    "idSessao": null,
+    "idTipoDocumento": 20014,
+    "interessados": null,
+    "linkArquivo": "https://www3.al.sp.gov.br/legis/docs/audio/2026/12/9/310000027388.mp3",
+    "linkArquivoPDF": null,
+    "nomeTipoSessaoReuniao": "Extraordinária",
+    "numero": null,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "Comissão de Constituição, Justiça e Redação (19:49)",
+    "tipo": "Áudio de Reunião de Comissão",
+    "txNomeArq": "310000027388.mp3",
+    "txNomePDF": null,
+    "txPath": "/docs/audio/2026/12/9/",
+    "urlDocumento": null
+   },
    {
     "ano": 2026,
     "apoiadores": null,
@@ -1857,6 +1207,37 @@
   ],
   "descricao": "REUNIÃO DE PAUTA",
   "documentosReuniao": [
+   {
+    "ano": null,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "E",
+    "colegiados": null,
+    "descricao": "Áudio de Reunião de Comissão",
+    "dtDocumento": "2026-12-15",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027885,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000132,
+    "idSessao": null,
+    "idTipoDocumento": 20014,
+    "interessados": null,
+    "linkArquivo": "https://www3.al.sp.gov.br/legis/docs/audio/2026/12/15/310000027885.mp3",
+    "linkArquivoPDF": null,
+    "nomeTipoSessaoReuniao": "Extraordinária",
+    "numero": null,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "Comissão de Finanças, Orçamento e Planejamento (11:08)",
+    "tipo": "Áudio de Reunião de Comissão",
+    "txNomeArq": "310000027885.mp3",
+    "txNomePDF": null,
+    "txPath": "/docs/audio/2026/12/15/",
+    "urlDocumento": null
+   },
    {
     "ano": 2026,
     "apoiadores": null,
@@ -1932,8 +1313,8 @@
   "presidente": null,
   "solicitante": "Comissão de Finanças, Orçamento e Planejamento",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 3,
+   "txNome": "Realizada"
   },
   "tipoConvocacao": "Extraordinária",
   "tituloReuniao": "Reunião de Pauta",
@@ -1948,7 +1329,7 @@
     "tipo": null
    }
   ],
-  "descricao": "REUNIÃO DE PAUTA",
+  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
   "documentosReuniao": [
    {
     "ano": 2026,
@@ -2025,11 +1406,11 @@
   "presidente": null,
   "solicitante": "Comissão de Habitação, Desenvolvimento e Reforma Urbana",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 6,
+   "txNome": "Sem Quórum"
   },
   "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta",
+  "tituloReuniao": "Reunião de Pauta sem Quorum",
   "txAssunto": "apreciar pauta anexa"
  },
  {
@@ -2041,7 +1422,7 @@
     "tipo": null
    }
   ],
-  "descricao": "REUNIÃO DE PAUTA",
+  "descricao": "REUNIÃO DE PAUTA CANCELADA",
   "documentosReuniao": [
    {
     "ano": 2026,
@@ -2118,11 +1499,11 @@
   "presidente": null,
   "solicitante": "Comissão de Finanças, Orçamento e Planejamento",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 5,
+   "txNome": "Cancelada"
   },
   "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta",
+  "tituloReuniao": "Reunião de Pauta Cancelada",
   "txAssunto": "PL 863/2026 - LOA"
  },
  {
@@ -2134,39 +1515,8 @@
     "tipo": null
    }
   ],
-  "descricao": "REUNIÃO DE PAUTA",
+  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
   "documentosReuniao": [
-   {
-    "ano": 2026,
-    "apoiadores": null,
-    "arquivos": null,
-    "autores": null,
-    "cdTipoSessaoOuReuniao": "O",
-    "colegiados": null,
-    "descricao": "Comunicado de colegiado nº 3/2026",
-    "dtDocumento": "2026-12-08",
-    "dtPublicacao": null,
-    "dtSessao": null,
-    "idDocumento": 310000027190,
-    "idDocumentoSpl": null,
-    "idReuniao": 1100000109,
-    "idSessao": null,
-    "idTipoDocumento": 20012,
-    "interessados": null,
-    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/8/310000027190.html",
-    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/8/310000027190_cv.pdf",
-    "nomeTipoSessaoReuniao": "Ordinária",
-    "numero": 3,
-    "ordem": null,
-    "processos": null,
-    "relatores": null,
-    "resumo": "2ª Reunião Ordinária de 15/12/2026 às 14:30, da CEC.",
-    "tipo": "Comunicado de colegiado",
-    "txNomeArq": "310000027190.html",
-    "txNomePDF": "310000027190_cv.pdf",
-    "txPath": "/docs/2026/12/8/",
-    "urlDocumento": null
-   },
    {
     "ano": 2026,
     "apoiadores": null,
@@ -2197,6 +1547,37 @@
     "txNomePDF": "310000027172_cv.pdf",
     "txPath": "/docs/2026/12/8/",
     "urlDocumento": null
+   },
+   {
+    "ano": 2026,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "O",
+    "colegiados": null,
+    "descricao": "Comunicado de colegiado nº 3/2026",
+    "dtDocumento": "2026-12-08",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027190,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000109,
+    "idSessao": null,
+    "idTipoDocumento": 20012,
+    "interessados": null,
+    "linkArquivo": "https://www.al.sp.gov.br/legis/docs/2026/12/8/310000027190.html",
+    "linkArquivoPDF": "https://www.al.sp.gov.br/legis/docs/2026/12/8/310000027190_cv.pdf",
+    "nomeTipoSessaoReuniao": "Ordinária",
+    "numero": 3,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "2ª Reunião Ordinária de 15/12/2026 às 14:30, da CEC.",
+    "tipo": "Comunicado de colegiado",
+    "txNomeArq": "310000027190.html",
+    "txNomePDF": "310000027190_cv.pdf",
+    "txPath": "/docs/2026/12/8/",
+    "urlDocumento": null
    }
   ],
   "dtReuniao": "2026-12-15T14:30",
@@ -2211,12 +1592,80 @@
   "presidente": null,
   "solicitante": "Comissão de Educação e Cultura",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 6,
+   "txNome": "Sem Quórum"
   },
   "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta",
+  "tituloReuniao": "Reunião de Pauta sem Quorum",
   "txAssunto": "1) recepcionar o Secretário Executivo da Secretaria da Educação do Estado de São Paulo, Senhor Vinicius Mendonça Neiva;\n2) deliberar sobre o Prêmio \"Inezita Barroso\";\n3) apreciar a pauta anexa."
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
+   },
+   {
+    "id": 12445,
+    "nome": "Comissão de Finanças, Orçamento e Planejamento",
+    "sigla": "CFOP",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO DE PAUTA",
+  "documentosReuniao": [
+   {
+    "ano": null,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "E",
+    "colegiados": null,
+    "descricao": "Áudio de Reunião de Comissão",
+    "dtDocumento": "2026-12-15",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027860,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000135,
+    "idSessao": null,
+    "idTipoDocumento": 20014,
+    "interessados": null,
+    "linkArquivo": "https://www3.al.sp.gov.br/legis/docs/audio/2026/12/15/310000027860.mp3",
+    "linkArquivoPDF": null,
+    "nomeTipoSessaoReuniao": "Extraordinária",
+    "numero": null,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "Reunião Conjunta (14:50)",
+    "tipo": "Áudio de Reunião de Comissão",
+    "txNomeArq": "310000027860.mp3",
+    "txNomePDF": null,
+    "txPath": "/docs/audio/2026/12/15/",
+    "urlDocumento": null
+   }
+  ],
+  "dtReuniao": "2026-12-15T14:45",
+  "idReuniao": 1100000135,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 0,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação, Comissão de Finanças, Orçamento e Planejamento",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "PL 964/2026."
  },
  {
   "colegiadosRelacionados": [
@@ -2227,7 +1676,7 @@
     "tipo": null
    }
   ],
-  "descricao": "REUNIÃO DE PAUTA",
+  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
   "documentosReuniao": [
    {
     "ano": 2026,
@@ -2304,11 +1753,11 @@
   "presidente": null,
   "solicitante": "Comissão de Educação e Cultura",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 6,
+   "txNome": "Sem Quórum"
   },
   "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
+  "tituloReuniao": "Reunião de Pauta sem Quorum",
   "txAssunto": "1) recepcionar o Secretário Executivo da Secretaria da Educação do Estado de São Paulo, Senhor Vinicius Mendonça Neiva; 2) deliberar sobre o Prêmio \"Inezita Barroso\"; 3) apreciar a mesma pauta da reunião convocada para às 14:30 nesta mesma data."
  },
  {
@@ -2320,7 +1769,7 @@
     "tipo": null
    }
   ],
-  "descricao": "REUNIÃO DE PAUTA",
+  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
   "documentosReuniao": [
    {
     "ano": 2026,
@@ -2397,11 +1846,11 @@
   "presidente": null,
   "solicitante": "Comissão de Administração Pública e Relações do Trabalho",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 6,
+   "txNome": "Sem Quórum"
   },
   "tipoConvocacao": "Extraordinária",
-  "tituloReuniao": "Reunião de Pauta",
+  "tituloReuniao": "Reunião de Pauta sem Quorum",
   "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos de interesse da Comissão."
  },
  {
@@ -2413,7 +1862,7 @@
     "tipo": null
    }
   ],
-  "descricao": "REUNIÃO DE PAUTA",
+  "descricao": "REUNIÃO DE PAUTA SEM QUORUM",
   "documentosReuniao": [
    {
     "ano": 2026,
@@ -2490,11 +1939,11 @@
   "presidente": null,
   "solicitante": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 6,
+   "txNome": "Sem Quórum"
   },
   "tipoConvocacao": "Ordinária",
-  "tituloReuniao": "Reunião de Pauta",
+  "tituloReuniao": "Reunião de Pauta sem Quorum",
   "txAssunto": "apreciar a pauta anexa e tratar de outros assuntos de interesse da Comissão."
  },
  {
@@ -2508,6 +1957,37 @@
   ],
   "descricao": "REUNIÃO DE PAUTA",
   "documentosReuniao": [
+   {
+    "ano": null,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "O",
+    "colegiados": null,
+    "descricao": "Áudio de Reunião de Comissão",
+    "dtDocumento": "2026-12-15",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027869,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000133,
+    "idSessao": null,
+    "idTipoDocumento": 20014,
+    "interessados": null,
+    "linkArquivo": "https://www3.al.sp.gov.br/legis/docs/audio/2026/12/15/310000027869.mp3",
+    "linkArquivoPDF": null,
+    "nomeTipoSessaoReuniao": "Ordinária",
+    "numero": null,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "Comissão de Defesa dos Direitos do Consumidor (13:48)",
+    "tipo": "Áudio de Reunião de Comissão",
+    "txNomeArq": "310000027869.mp3",
+    "txNomePDF": null,
+    "txPath": "/docs/audio/2026/12/15/",
+    "urlDocumento": null
+   },
    {
     "ano": 2026,
     "apoiadores": null,
@@ -2583,8 +2063,8 @@
   "presidente": null,
   "solicitante": "Comissão de Defesa dos Direitos do Consumidor",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 3,
+   "txNome": "Realizada"
   },
   "tipoConvocacao": "Ordinária",
   "tituloReuniao": "Reunião de Pauta",
@@ -2601,6 +2081,37 @@
   ],
   "descricao": "REUNIÃO DE PAUTA",
   "documentosReuniao": [
+   {
+    "ano": null,
+    "apoiadores": null,
+    "arquivos": null,
+    "autores": null,
+    "cdTipoSessaoOuReuniao": "E",
+    "colegiados": null,
+    "descricao": "Áudio de Reunião de Comissão",
+    "dtDocumento": "2026-12-15",
+    "dtPublicacao": null,
+    "dtSessao": null,
+    "idDocumento": 310000027894,
+    "idDocumentoSpl": null,
+    "idReuniao": 1100000127,
+    "idSessao": null,
+    "idTipoDocumento": 20014,
+    "interessados": null,
+    "linkArquivo": "https://www3.al.sp.gov.br/legis/docs/audio/2026/12/15/310000027894.mp3",
+    "linkArquivoPDF": null,
+    "nomeTipoSessaoReuniao": "Extraordinária",
+    "numero": null,
+    "ordem": null,
+    "processos": null,
+    "relatores": null,
+    "resumo": "Comissão de Constituição, Justiça e Redação (15:19)",
+    "tipo": "Áudio de Reunião de Comissão",
+    "txNomeArq": "310000027894.mp3",
+    "txNomePDF": null,
+    "txPath": "/docs/audio/2026/12/15/",
+    "urlDocumento": null
+   },
    {
     "ano": 2026,
     "apoiadores": null,
@@ -2676,12 +2187,42 @@
   "presidente": null,
   "solicitante": "Comissão de Constituição, Justiça e Redação",
   "status": {
-   "idStatus": 2,
-   "txNome": "Convocada"
+   "idStatus": 3,
+   "txNome": "Realizada"
   },
   "tipoConvocacao": "Extraordinária",
   "tituloReuniao": "Reunião de Pauta",
   "txAssunto": "deliberar sobre a pauta em anexo"
+ },
+ {
+  "colegiadosRelacionados": [
+   {
+    "id": 12444,
+    "nome": "Comissão de Constituição, Justiça e Redação",
+    "sigla": "CCJR",
+    "tipo": null
+   }
+  ],
+  "descricao": "REUNIÃO",
+  "documentosReuniao": [],
+  "dtReuniao": "2026-12-15T21:59",
+  "idReuniao": 1100000137,
+  "local": {
+   "flAtivo": "S",
+   "idLocal": 2019,
+   "txNome": "Salão Nobre"
+  },
+  "nuReuniao": 10,
+  "parlamentaresPresentes": null,
+  "presidente": null,
+  "solicitante": "Comissão de Constituição, Justiça e Redação",
+  "status": {
+   "idStatus": 3,
+   "txNome": "Realizada"
+  },
+  "tipoConvocacao": "Extraordinária",
+  "tituloReuniao": "Reunião de Pauta",
+  "txAssunto": "apreciar a Redação Final ao Projeto de Lei nº 414 / 2026."
  },
  {
   "colegiadosRelacionados": [
@@ -2764,7 +2305,7 @@
    "idLocal": 2015,
    "txNome": "Plenário D. Pedro I"
   },
-  "nuReuniao": 10,
+  "nuReuniao": 11,
   "parlamentaresPresentes": null,
   "presidente": null,
   "solicitante": "Comissão de Constituição, Justiça e Redação",
