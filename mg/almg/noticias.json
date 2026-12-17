@@ -1,6 +1,10 @@
 {
- "coletado_em": "2026-12-17T11:16:06Z",
+ "coletado_em": "2026-12-17T18:20:25Z",
  "itens": [
+  {
+   "titulo": "Jornalista e ex-deputado João Vítor Xavier será homenageado no Plenário",
+   "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Jornalista-e-ex-deputado-Joao-Vitor-Xavier-sera-homenageado-no-Plenario/"
+  },
   {
    "titulo": "Governo encaminha à ALMG projeto de mudança na legislação tributária",
    "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Governo-encaminha-a-ALMG-projeto-de-mudanca-na-legislacao-tributaria/"
@@ -76,10 +80,6 @@
   {
    "titulo": "Gestão compartilhada de municípios do Jequitinhonha já pode virar lei",
    "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Gestao-compartilhada-de-municipios-do-Jequitinhonha-ja-pode-virar-lei/"
-  },
-  {
-   "titulo": "ALMG recebe indicação do governador para o TCE",
-   "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/ALMG-recebe-indicacao-do-governador-para-o-TCE/"
   }
  ]
 }
