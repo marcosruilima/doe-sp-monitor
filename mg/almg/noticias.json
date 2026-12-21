@@ -1,6 +1,10 @@
 {
- "coletado_em": "2026-12-18T18:18:49Z",
+ "coletado_em": "2026-12-21T11:20:34Z",
  "itens": [
+  {
+   "titulo": "Reunião Solene no Plenário encerra ano legislativo",
+   "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Reuniao-Solene-no-Plenario-encerra-ano-legislativo/"
+  },
   {
    "titulo": "Jornalista e ex-deputado João Vítor Xavier será homenageado no Plenário",
    "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Jornalista-e-ex-deputado-Joao-Vitor-Xavier-sera-homenageado-no-Plenario/"
@@ -76,10 +80,6 @@
   {
    "titulo": "PL sobre divulgação do índice de revisão dos servidores é aprovado em 1º turno",
    "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/PL-sobre-divulgacao-do-indice-de-revisao-dos-servidores-e-aprovado-em-1-turno/"
-  },
-  {
-   "titulo": "Gestão compartilhada de municípios do Jequitinhonha já pode virar lei",
-   "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Gestao-compartilhada-de-municipios-do-Jequitinhonha-ja-pode-virar-lei/"
   }
  ]
 }
