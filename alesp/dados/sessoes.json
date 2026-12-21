@@ -1,27 +1,10 @@
 [
  {
-  "descricao": null,
-  "dtFim": "2026-12-11T14:48",
-  "dtInicio": "2026-12-11T14:07",
-  "dtPublicacao": null,
-  "ementa": "Assume a Presidência e abre a sessão às 14h07min.\nPor inscrição, faz pronunciamento.\nAssume a Presidência.\nPor inscrição, faz pronunciamento.\nPor inscrição, faz pronunciamento.\nPara comunicação, faz pronunciamento.\r\n\nPara comunicação, faz pronunciamento.\nSolicita o levantamento da sessão, por acordo de lideranças.\nDefere o pedido. Convoca os Srs. Deputados para a sessão ordinária do dia 14/12, à hora regimental, sem Ordem do Dia. Levanta a sessão às 14h48min.",
-  "flDeliberativa": "N",
-  "id": 24242,
-  "numero": 190,
-  "situacao": "Levantada",
-  "temIntegra": true,
-  "temMidias": true,
-  "temOrdemDoDia": false,
-  "temPauta": true,
-  "tipo": "Sessão Ordinária",
-  "titulo": "190ª Sessão Ordinária"
- },
- {
   "descricao": "HOMENAGEM AO DIA DO MARINHEIRO",
   "dtFim": "2026-12-14T11:00",
   "dtInicio": "2026-12-14T09:59",
   "dtPublicacao": null,
-  "ementa": "Assume a Presidência e abre a sessão às 09h59min.\nNomeia os integrantes da Mesa e demais autoridades presentes. Convida o público a ouvir, de pé, o Hino Nacional Brasileiro. Anuncia apresentação musical da Banda de Música do Comando do 8º Distrito Naval.\nInforma que a Presidência efetiva convocou a presente sessão solene, em \"Homenagem ao Dia do Marinheiro\", por solicitação desta deputada, na direção dos trabalhos. Destaca a justeza desta solenidade dedicada à Marinha Brasileira, enaltecendo seus serviços prestados à nação.\nPresidente da Sociedade Amigos da Marinha em São Paulo (Soamar-SP), faz pronunciamento.\nVice-almirante e comandante do 8º Distrito Naval, faz pronunciamento.\nAlmirante de esquadra e diretor-geral de Desenvolvimento Nuclear e Tecnológico da Marinha, faz pronunciamento.\nAnuncia a exibição de vídeos institucionais da Marinha do Brasil.\nFaz agradecimentos gerais. Encerra a sessão às 11h.",
+  "ementa": "Assume a Presidência e abre a sessão às 09h59min.\nNomeia os integrantes da Mesa e demais autoridades presentes. Convida o público a ouvir, de pé, o Hino Nacional Brasileiro. Anuncia apresentação musical da Banda de Música do Comando do 8º Distrito Naval.\nInforma que a Presidência efetiva convocou a presente sessão solene, em \"Homenagem ao Dia do Marinheiro\", por solicitação desta deputada, na direção dos trabalhos. Destaca a justeza desta solenidade dedicada à Marinha Brasileira, enaltecendo seus serviços prestados à Nação.\nPresidente da Sociedade Amigos da Marinha em São Paulo (Soamar-SP), faz pronunciamento.\nVice-almirante e comandante do 8º Distrito Naval, faz pronunciamento.\nAlmirante de Esquadra e diretor-geral de Desenvolvimento Nuclear e Tecnológico da Marinha, faz pronunciamento.\nAnuncia a exibição de vídeos institucionais da Marinha do Brasil.\nFaz agradecimentos gerais. Encerra a sessão às 11h.",
   "flDeliberativa": "N",
   "id": 24225,
   "numero": 60,
