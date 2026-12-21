@@ -1,6 +1,10 @@
 {
- "coletado_em": "2026-12-21T11:20:34Z",
+ "coletado_em": "2026-12-21T18:25:54Z",
  "itens": [
+  {
+   "titulo": "Assembleia dá posse a Cleitinho em 6 de janeiro",
+   "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Assembleia-da-posse-a-Cleitinho-em-6-de-janeiro/"
+  },
   {
    "titulo": "Reunião Solene no Plenário encerra ano legislativo",
    "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Reuniao-Solene-no-Plenario-encerra-ano-legislativo/"
@@ -76,10 +80,6 @@
   {
    "titulo": "Projeto que prevê reaproveitamento de rejeitos de minério é votado em 2° turno",
    "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/Projeto-que-preve-reaproveitamento-de-rejeitos-de-minerio-e-votado-em-2-turno/"
-  },
-  {
-   "titulo": "PL sobre divulgação do índice de revisão dos servidores é aprovado em 1º turno",
-   "url": "https://www.almg.gov.br/comunicacao/noticias/arquivos/PL-sobre-divulgacao-do-indice-de-revisao-dos-servidores-e-aprovado-em-1-turno/"
   }
  ]
 }
