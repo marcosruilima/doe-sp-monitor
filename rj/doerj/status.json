@@ -1,5 +1,5 @@
 {
- "coletado_em_utc": "2026-12-23T11:17:59",
+ "coletado_em_utc": "2026-12-23T18:21:26",
  "hoje": "2026-12-23",
  "cadernos": [
   {
@@ -14,9 +14,17 @@
    "dia": "2026-12-23",
    "caderno": "Parte II (Poder Legislativo)",
    "arquivo": "rj/doerj/2026-12-23_parte-ii-poder-legislativo.txt",
-   "bytes_pdf": 2743685,
+   "bytes_pdf": 2743689,
    "chars": 1162540,
    "itens_sumario": 6
+  },
+  {
+   "dia": "2026-12-23",
+   "caderno": "Parte II (Poder Legislativo)",
+   "arquivo": "rj/doerj/2026-12-23_parte-ii-poder-legislativo.txt",
+   "bytes_pdf": 2600104,
+   "chars": 943073,
+   "itens_sumario": 2
   }
  ],
  "erros": []
