@@ -1,0 +1,106 @@
+{
+ "data": "2026-12-24",
+ "id": 331598,
+ "extra": false,
+ "cadernos": [
+  {
+   "descricao": "Diário do Executivo",
+   "secoes": [
+    {
+     "descricao": "Governo do Estado",
+     "paginaInicial": 1
+    },
+    {
+     "descricao": "Secretaria de Estado de Governo",
+     "paginaInicial": 8
+    },
+    {
+     "descricao": "Secretaria de Estado de Casa Civil",
+     "paginaInicial": 9
+    },
+    {
+     "descricao": "Controladoria-Geral do Estado",
+     "paginaInicial": 9
+    },
+    {
+     "descricao": "Advocacia-Geral do Estado",
+     "paginaInicial": 9
+    },
+    {
+     "descricao": "Polícia Militar de Minas Gerais",
+     "paginaInicial": 9
+    },
+    {
+     "descricao": "Polícia Civil do Estado de Minas Gerais",
+     "paginaInicial": 10
+    },
+    {
+     "descricao": "Corpo de Bombeiros Militar de Minas Gerais",
+     "paginaInicial": 13
+    },
+    {
+     "descricao": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento",
+     "paginaInicial": 13
+    },
+    {
+     "descricao": "Secretaria de Estado de Desenvolvimento Econômico",
+     "paginaInicial": 13
+    },
+    {
+     "descricao": "Secretaria de Estado de Desenvolvimento Social",
+     "paginaInicial": 16
+    },
+    {
+     "descricao": "Secretaria de Estado de Fazenda",
+     "paginaInicial": 16
+    },
+    {
+     "descricao": "Secretaria de Estado de Infraestrutura, Mobilidade e Parcerias",
+     "paginaInicial": 56
+    },
+    {
+     "descricao": "Secretaria de Estado de Justiça e Segurança Pública",
+     "paginaInicial": 56
+    },
+    {
+     "descricao": "Secretaria de Estado de Meio Ambiente e Desenvolvimento Sustentável",
+     "paginaInicial": 59
+    },
+    {
+     "descricao": "Secretaria de Estado de Planejamento e Gestão",
+     "paginaInicial": 62
+    },
+    {
+     "descricao": "Secretaria de Estado de Saúde",
+     "paginaInicial": 81
+    },
+    {
+     "descricao": "Secretaria de Estado de Educação",
+     "paginaInicial": 104
+    },
+    {
+     "descricao": "Editais e Avisos",
+     "paginaInicial": 115
+    }
+   ]
+  },
+  {
+   "descricao": "Diário dos Municípios Mineiros",
+   "secoes": []
+  },
+  {
+   "descricao": "Diário de Terceiros",
+   "secoes": [
+    {
+     "descricao": "Particulares e Pessoas Físicas",
+     "paginaInicial": 1
+    }
+   ]
+  }
+ ],
+ "chaves_resposta": [
+  "dataPublicacao",
+  "cadernos",
+  "arquivoCadernoPrincipal"
+ ]
+}
