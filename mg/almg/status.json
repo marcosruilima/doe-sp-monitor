@@ -1,20 +1,29 @@
 {
- "coletado_em_utc": "2026-12-23T18:21:28Z",
- "hoje": "2026-12-23",
+ "coletado_em_utc": "2026-12-24T10:28:37Z",
+ "hoje": "2026-12-24",
  "janela_dias": 30,
  "reunioes_comissoes": 0,
  "reunioes_plenario": 0,
  "diario_legislativo": [],
  "noticias": 20,
  "diagnostico_agenda_comissoes": {
-  "periodo": "2026-12-22 a 2027-01-22",
-  "paginas_lidas": 1,
+  "periodo": "2026-12-23 a 2027-01-23",
+  "paginas_lidas": 0,
   "reunioes_encontradas": 0
  },
  "diagnostico_agenda_plenario": {
-  "periodo": "2026-12-22 a 2027-01-22",
-  "paginas_lidas": 1,
+  "periodo": "2026-12-23 a 2027-01-23",
+  "paginas_lidas": 0,
   "reunioes_encontradas": 0
  },
- "erros": []
+ "erros": [
+  {
+   "url": "https://www.almg.gov.br/atividade-parlamentar/comissoes/agenda/?pesquisou=true&dataInicio=23/12/2026&dataFim=23/01/2027",
+   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+  },
+  {
+   "url": "https://www.almg.gov.br/atividade-parlamentar/plenario/agenda/?pesquisou=true&dataInicio=23/12/2026&dataFim=23/01/2027",
+   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+  }
+ ]
 }
