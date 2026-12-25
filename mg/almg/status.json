@@ -1,45 +1,20 @@
 {
- "coletado_em_utc": "2026-12-25T10:25:03Z",
+ "coletado_em_utc": "2026-12-25T11:16:27Z",
  "hoje": "2026-12-25",
  "janela_dias": 30,
  "reunioes_comissoes": 0,
  "reunioes_plenario": 0,
  "diario_legislativo": [],
- "noticias": 0,
+ "noticias": 20,
  "diagnostico_agenda_comissoes": {
   "periodo": "2026-12-24 a 2027-01-24",
-  "paginas_lidas": 0,
+  "paginas_lidas": 1,
   "reunioes_encontradas": 0
  },
  "diagnostico_agenda_plenario": {
   "periodo": "2026-12-24 a 2027-01-24",
-  "paginas_lidas": 0,
+  "paginas_lidas": 1,
   "reunioes_encontradas": 0
  },
- "erros": [
-  {
-   "url": "https://www.almg.gov.br/atividade-parlamentar/comissoes/agenda/?pesquisou=true&dataInicio=24/12/2026&dataFim=24/01/2027",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  },
-  {
-   "url": "https://www.almg.gov.br/atividade-parlamentar/plenario/agenda/?pesquisou=true&dataInicio=24/12/2026&dataFim=24/01/2027",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  },
-  {
-   "url": "https://diariolegislativo.almg.gov.br/2026/L20261225.pdf",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  },
-  {
-   "url": "https://diariolegislativo.almg.gov.br/2026/L20261221.pdf",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  },
-  {
-   "url": "https://diariolegislativo.almg.gov.br/2026/L20261220.pdf",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  },
-  {
-   "url": "https://www.almg.gov.br/comunicacao/noticias/index.html?lq=&reloaded=&pesquisou=true&q=&di=&df=&tagLocalizacao=73",
-   "erro": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
-  }
- ]
+ "erros": []
 }
