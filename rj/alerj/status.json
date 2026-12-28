@@ -1,12 +1,9 @@
 {
- "coletado_em_utc": "2026-12-25T18:23:24.470364Z",
- "hoje": "2026-12-25",
- "editais_na_lista": 0,
+ "coletado_em_utc": "2026-12-28T10:19:22.805129Z",
+ "hoje": "2026-12-28",
+ "editais_na_lista": 777,
  "editais_coletados": 0,
- "sessoes_plenario_na_lista": 0,
+ "sessoes_plenario_na_lista": 915,
  "sessoes_coletadas": 0,
- "erros": [
-  "lista editais: <HTTPError 500: 'Internal Server Error'>",
-  "plenario: <HTTPError 500: 'Internal Server Error'>"
- ]
+ "erros": []
 }
