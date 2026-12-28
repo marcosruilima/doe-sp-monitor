@@ -1,0 +1,1676 @@
+
+=== PAGINA 89/92 ===
+ 
+Volume 136, nº 246, Caderno Executivo, Atos Normativos, segunda-feira, 28 de dezembro de 2026
+040
+804
+008
+4
+ARTROPLASTIA TOTAL PRIMÁRIA DO
+QUADRIL CIMENTADA
+5
+174.6
+66,70 2.096.000,40
+040
+805
+0160
+RECONSTRUCAO LIGAMENTAR
+INTRA-ARTICULAR DO JOELHO
+(CRUZADO ANTERIOR)
+5
+160.1
+12,75 1.921.353,00
+040
+9010
+030
+CISTECTOMIA TOTAL
+1
+10.10
+4,95
+121.259,40
+040
+6010
+013
+ABERTURA DE COMUNICAÇÃO INTER-
+ATRIAL
+1
+57.47
+7,89
+689.734,68
+040
+6010
+021
+ABERTURA DE ESTENOSE AORTICA
+VALVAR
+1
+29.78
+0,68
+357.368,16
+040
+6010
+030
+ABERTURA DE ESTENOSE PULMONAR
+VALVAR
+1
+34.75
+6,23
+417.074,76
+040
+6010
+048
+AMPLIAÇÃO DE VIA DE SAÍDA DO
+VENTRICULO DIREITO E/OU RAMOS
+PULMONARES
+1
+55.54
+0,51
+666.486,12
+040
+6010
+056
+AMPLIAÇÃO DE VIA DE SAÍDA DO
+VENTRÍCULO ESQUERDO
+1
+62.76
+4,55
+753.174,60
+040
+6010
+080
+ANASTOMOSE SISTEMICO-
+PULMONAR
+1
+22.21
+9,80
+266.637,60
+040
+6010
+099
+BANDAGEM DA ARTÉRIA PULMONAR
+1
+22.51
+8,32
+270.219,84
+040
+6010
+153
+CORREÇÃO DE ATRESIA PULMONAR E
+COMUNICAÇÃO INTERVENTRICULAR
+1
+97.94
+1,96
+1.175.303,52
+040
+6010
+170
+CORREÇÃO DE BANDA ANÔMALA DO
+VENTRÍCULO DIREITO
+1
+50.19
+6,66
+602.359,92
+040
+6010
+188
+CORREÇÃO DE COARCTAÇÃO DA
+AORTA
+1
+23.20
+3,08
+278.436,96
+040
+6010
+196
+CORREÇÃO DE COMUNICAÇÃO
+INTERVENTRICULAR
+1
+63.93
+8,30
+767.259,60
+040
+6010
+200
+CORREÇÃO DE COMUNICAÇÃO
+INTER-VENTRICULAR E
+INSUFICIÊNCIA AORTICA
+1
+49.06
+1,36
+588.736,32
+040
+6010
+226
+CORREÇÃO DE CORONÁRIA
+ANÔMALA (CRIANÇA E
+ADOLESCENTE)
+1
+103.6
+19,34 1.243.432,08
+040
+6010
+234
+CORREÇÃO DE DRENAGEM ANÔMALA
+DO RETORNO SISTÊMICO
+1
+39.49
+6,40
+473.956,80
+040
+6010
+242
+CORREÇÃO DE DRENAGEM ANÔMALA
+PARCIAL DE VEIAS PULMONARES
+1
+45.41
+7,47
+545.009,64
+040
+6010
+250
+CORREÇÃO DE DRENAGEM ANÔMALA
+TOTAL DE VEIAS PULMONARES
+1
+106.7
+74,03 1.281.288,36
+040
+6010
+269
+CORREÇÃO DE DUPLA VIA DE SAÍDA
+DO VENTRÍCULO DIREITO
+1
+107.2
+24,42 1.286.693,04
+040
+6010
+277
+CORREÇÃO DE DUPLA VIA DE SAÍDA
+DO VENTRÍCULO ESQUERDO
+1
+97.27
+5,32
+1.167.303,84
+040
+6010
+285
+CORREÇÃO DE ESTENOSE AÓRTICA (0
+A 3 ANOS)
+1
+81.74
+3,44
+980.921,28
+040
+6010
+293
+CORREÇÃO DE ESTENOSE MITRAL
+CONGÊNITA
+1
+49.43
+0,04
+593.160,48
+040
+6010
+307
+CORREÇÃO DE ESTENOSE SUPRA-
+AÓRTICA
+1
+29.78
+0,68
+357.368,16
+040
+6010
+340
+CORREÇÃO DE INSUFICIÊNCIA DA
+VÁLVULA TRICÚSPIDE
+1
+50.16
+7,68
+602.012,16
+040
+6010
+358
+CORREÇÃO DE INSUFICIÊNCIA
+MITRAL CONGÊNITA
+1
+45.01
+8,69
+540.224,28
+040
+6010
+366
+CORREÇÃO DE INTERRUPÇÃO DO
+ARCO AÓRTICO
+1
+101.9
+25,42 1.223.105,04
+040
+6010
+382
+CORREÇÃO DE JANELA AORTO-
+PULMONAR
+1
+47.83
+2,37
+573.988,44
+040
+6010
+404
+CORREÇÃO DE PERSISTÊNCIA DO
+CANAL ARTERIAL
+1
+16.21
+0,28
+194.523,36
+040
+6010
+439
+CORRECAO DE TETRALOGIA DE
+FALLOT E VARIANTES
+1
+61.08
+6,88
+733.042,56
+040
+6010
+447
+CORREÇÃO DE TRANSPOSIÇÃO DOS
+GRANDES VASOS DA BASE (CRIANÇA
+E ADOLESCENTE)
+1
+106.9
+90,72 1.283.888,64
+040
+6010
+463
+CORREÇÃO DE TRONCO ARTERIOSO
+PERSISTENTE
+1
+106.7
+90,65 1.281.487,80
+040
+6010
+480
+CORREÇÃO DO CANAL ÁTRIO-
+VENTRICULAR (PARCIAL /
+INTERMEDIÁRIO)
+1
+45.66
+1,91
+547.942,92
+040
+6010
+501
+CORREÇÕES DE ANOMALIAS DO
+ARCO AÓRTICO
+1
+32.07
+7,88
+384.934,56
+040
+6010
+536
+FECHAMENTO DE COMUNICAÇÃO
+INTERATRIAL
+1
+37.03
+4,25
+444.411,00
+040
+6010
+544
+FECHAMENTO DE COMUNICAÇÃO
+INTERVENTRICULAR
+1
+36.49
+1,59
+437.899,08
+040
+6010
+552
+IMPLANTE C/ TROCA DE POSIÇÃO DE
+VALVAS (CIRURGIA DE ROSS)
+2
+80.02
+9,48
+960.353,76
+040
+6010
+838
+RECONSTRUÇÃO DA RAIZ DA AORTA
+1
+48.63
+9,58
+583.674,96
+040
+6010
+994
+TROCA DE ARCO AÓRTICO
+1
+46.06
+2,08
+552.744,96
+040
+6011
+265
+ABERTURA DE ESTENOSE AORTICA
+VALVAR (CRIANÇA E ADOLESCENTE)
+2
+114.4
+39,28 1.373.271,36
+040
+6011
+273
+ABERTURA DE ESTENOSE PULMONAR
+VALVAR (CRIANÇA E ADOLESCENTE)
+1
+49.79
+9,37
+597.592,44
+040
+6011
+281
+AMPLIAÇÃO DE VIA DE SAÍDA DO
+VENTRÍCULO DIREITO E/OU RAMOS
+PULMONARES (CRIANÇA E
+ADOLESCENTE)
+1
+73.24
+5,03
+878.940,36
+040
+6011
+290
+AMPLIAÇÃO DE VIA DE SAÍDA DO
+VENTRÍCULO ESQUERDO (CRIANÇA E
+ADOLESCENTE)
+1
+83.25
+9,55
+999.114,60
+040
+6011
+320
+BANDAGEM DA ARTERIA PULMONAR
+(CRIANÇA E ADOLESCENTE)
+1
+55.55
+2,68
+666.632,16
+040
+6011
+338
+CORRECAO DE COARCTACAO DA
+AORTA (CRIANÇA E ADOLESCENTE)
+1
+46.23
+6,01
+554.832,12
+040
+6011
+354
+CORREÇÃO DE DRENAGEM ANOMALA
+PARCIAL DE VEIAS PULMONARES
+(CRIANÇA E ADOLESCENTE)
+1
+57.171
+,94
+686.063,28
+040
+6011
+362
+CORRECAO DE ESTENOSE MITRAL
+CONGENITA (CRIANÇA E
+ADOLESCENTE)
+1
+86.28
+6,23
+1.035.434,76
+040
+6011
+400
+CORRECAO DE INSUFICIENCIA DA
+VALVULA TRICUSPIDE (CRIANÇA E
+ADOLESCENTE)
+1
+86.35
+9,28
+1.036.311,36
+040
+6011
+419
+CORRECAO DE INSUFICIENCIA
+MITRAL CONGENITA (CRIANÇA E
+ADOLESCENTE)
+1
+74.94
+5,74
+899.348,88
+040
+6011
+443
+CORRECOES DE ANOMALIAS DO
+ARCO AORTICO (CRIANÇA E
+ADOLESCENTE)
+1
+62.52
+0,23
+750.242,76
+040
+6011
+451
+FECHAMENTO DE COMUNICACAO
+INTERATRIAL (CRIANÇA E
+ADOLESCENTE)
+1
+42.88
+6,80
+514.641,60
+040
+6011
+460
+FECHAMENTO DE COMUNICACAO
+INTERVENTRICULAR (CRIANÇA E
+ADOLESCENTE)
+1
+50.84
+9,55
+610.194,60
+040
+6011
+516
+CORRECAO DE COARCTACAO DA
+AORTA COM CEC (CRIANÇA E
+ADOLESCENTE)
+1
+42.57
+6,48
+510.917,76
+040
+603
+0154
+FECHAMENTO PERCUTÂNEO DE
+COMUNICAÇÃO INTERATRIAL SEPTAL. 1
+69.45
+2,84
+833.434,08
+040
+605
+0023
+ESTUDO ELETROFISIOLÓGICO
+TERAPÊUTICO I (ABLAÇÃO DE
+FLUTTER ATRIAL)
+1
+24.09
+1,04
+289.092,48
+040
+605
+005
+8
+ESTUDO ELETROFISIOLÓGICO
+TERAPÊUTICO I (ABLAÇÃO DO
+NÓDULO ARCHOV-TAWARA)
+1
+23.99
+5,52
+287.946,24
+040
+605
+008
+2
+ESTUDO ELETROFISIOLÓGICO
+TERAPÊUTICO II (ABLAÇÃO DE
+TAQUICARDIA ATRIAL CICATRICIAL)
+1
+34.44
+3,98
+413.327,76
+040
+605
+0112
+ESTUDO ELETROFISIOLÓGICO
+TERAPÊUTICO II (ABLAÇÃO DE
+TAQUICARDIA VENTRICULAR
+IDIOPÁTICA DO SEIO DE VALSALVA
+ESQUERDO)
+1
+30.64
+2,02
+367.704,24
+040
+605
+0120
+ESTUDO ELETROFISIOLÓGICO
+TERAPÊUTICO II (ABLAÇÃO DE
+TAQUICARDIA VENTRICULAR
+SUSTENTADA COM CARDIOPATIA
+ESTRUTURAL)
+1
+25.96
+9,44
+311.633,28
+040
+605
+0139
+ESTUDO ELETROFISIOLÓGICO
+TERAPÊUTICO II (ABLAÇÃO DE VIAS
+ANÔMALAS ESQUERDAS)
+1
+27.79
+7,06
+333.564,72
+040
+803
+0143
+ARTRODESE INTERSOMATICA VIA
+POSTERIOR / POSTERO-LATERAL
+DOIS NÍVEIS
+1
+13.89
+7,88
+166.774,56
+040
+803
+0151
+ARTRODESE INTERSOMATICA VIA
+POSTERIOR / POSTERO-LATERAL
+QUATRO NÍVEIS
+1
+15.63
+4,26
+187.611,12
+040
+803
+0160
+ARTRODESE INTERSOMATICA VIA
+POSTERIOR / POSTERO-LATERAL
+TRES NÍVEIS
+1
+15.179
+,28
+182.151,36
+040
+803
+0259
+ARTRODESE TORACO-LOMBO-SACRA
+ANTERIOR, TRES NIVEIS,
+1
+15.36
+2,58
+184.350,96
+040
+803
+0275
+ARTRODESE TORACO-LOMBO-SACRA
+POSTERIOR TRÊS NIVEIS
+1
+16.09
+3,81
+193.125,72
+040
+803
+0283
+ARTRODESE TORACO-LOMBO-SACRA
+POSTERIOR CINCO NÍVEIS
+1
+17.27
+7,51
+207.330,12
+040
+803
+0291
+ARTRODESE TORACO-LOMBO-SACRA
+POSTERIOR, DOIS NÍVEIS,
+1
+14.54
+2,39
+174.508,68
+040
+803
+0305
+ARTRODESE TORACO-LOMBO-SACRA
+POSTERIOR, QUATRO NÍVEIS,
+1
+17.74
+8,25
+212.979,00
+040
+803
+0313
+ARTRODESE TORACO-LOMBO-SACRA
+POSTERIOR, SEIS NÍVEIS,
+1
+19.68
+4,11
+236.209,32
+040
+803
+0321
+ARTRODESE TORACO-LOMBO-SACRA
+POSTERIOR, SETE NIVEIS,
+1
+19.83
+5,12
+238.021,44
+040
+803
+0356
+DESCOMPRESSÃO DA JUNÇÃO
+CRANIO-CERVICAL VIA TRANSORAL /
+RETROFARINGEA
+1
+7.172,
+80
+86.073,60
+040
+803
+050
+0
+RESSECÇÃO DE 2 OU MAIS CORPOS
+VERTEBRAIS CERVICAIS
+1
+8.819
+,64
+105.835,68
+040
+803
+0550
+RESSECÇÃO DE UM CORPO
+VERTEBRAL CERVICAL
+1
+8.509
+,28
+102.111,36
+040
+803
+069
+0
+TRATAMENTO CIRÚRGICO DE
+DEFORMIDADE DA COLUNA VIA
+ANTERIOR POSTERIOR ATÉ OITO
+NÍVEIS
+1
+11.49
+2,32
+137.907,84
+040
+803
+0747
+TRATAMENTO CIRURGICO DE
+FRATURA NIVEL C1 - C2 POR VIA
+ANTERIOR (OSTEOSSINTESE)
+1
+7.209
+,08
+86.508,96
+040
+803
+084
+4
+TRATAMENTO CIRÚRGICO DE
+DEFORMIDADE DA COLUNA VIA
+ANTERIOR TRÊS NÍVEIS
+1
+16.24
+9,76
+194.997,12
+040
+804
+006
+8
+ARTROPLASTIA TOTAL DE
+CONVERSÃO DO QUADRIL
+1
+31.56
+8,43
+378.821,16
+040
+804
+0076
+ARTROPLASTIA DE REVISÃO OU
+RECONSTRUÇÃO DO QUADRIL
+5
+213.6
+20,20 2.563.442,40
+040
+804
+0092
+ARTROPLASTIA TOTAL PRIMARIA DO
+QUADRIL NÃO CIMENTADA /
+HÍBRIDA
+1
+28.70
+0,15
+344.401,80
+040
+805
+0047
+ARTROPLASTIA DE JOELHO (NAO
+CONVENCIONAL)
+1
+24.21
+0,08
+290.520,96
+040
+805
+0055
+ARTROPLASTIA TOTAL DE JOELHO -
+REVISAO / RECONSTRUCAO
+5
+213.9
+30,80 2.567.169,60
+040
+805
+006
+3
+ARTROPLASTIA TOTAL PRIMARIA DO
+JOELHO
+5
+133.2
+41,85 1.598.902,20
+040
+805
+0071
+ARTROPLASTIA
+UNICOMPARTIMENTAL PRIMARIA DO
+JOELHO
+1
+18.79
+9,47
+225.593,64
+0416
+0303
+19
+MANDIBULECTOMIA TOTAL EM
+ONCOLOGIA
+1
+24.14
+2,32
+289.707,84
+0416
+0402
+41
+RESSECÇÃO AMPLIADA DE VIA BILIAR
+EXTRA-HEPÁTICA EM ONCOLOGIA
+1
+9.588
+,88
+115.066,56
+0416
+040
+314
+GASTRECTOMIA
+VIDEOLAPAROSCÓPICA EM
+ONCOLOGIA
+1
+45.06
+3,72
+540.764,64
+0416
+040
+322
+ESOFAGOGASTRECTOMIA
+VIDEOLAPAROSCÓPICA EM
+ONCOLOGIA
+2
+102.1
+79,72 1.226.156,64
+0416
+040
+330
+LAPAROTOMIA EXPLORADORA
+VIDEOLAPAROSCÓPICA EM
+ONCOLOGIA
+2
+37.21
+6,82
+446.601,84
+0416
+0501
+23
+COLECTOMIA VIDEOLAPAROSCÓPICA
+EM ONCOLOGIA
+2
+107.5
+40,70 1.290.488,40
+TOTAL
+1.848
+5.847
+.419,1
+70.169.029,80
+ 
+Este documento pode ser verificado pelo código E.2026.12.28.1.18.1
+em http://www.doe.sp.gov.br/autenticidade
+Documento assinado digitalmente conforme MP nº 2.200-2/2001,
+que institui a Infraestrutura de Chaves Públicas (ICP-Brasil).
+89/92 - Diário Oficial do Estado de São Paulo
+
+
+=== PAGINA 90/92 ===
+ 
+Volume 136, nº 246, Caderno Executivo, Atos Normativos, segunda-feira, 28 de dezembro de 2026
+5
+COORDENADORIA DE CONTROLE DE DOENÇAS
+NOTA TÉCNICA CIVS
+COORDENADORIA DE CONTROLE DE DOENÇAS – CCD
+CENTRO DE INFORMAÇÕES ESTRATÉGICAS EM VIGILÂNCIA À SAÚDE –
+CIVS
+NOTA TÉCNICA CIVS/GAPPPS/CCD Nº 02/2026
+Dispõe sobre o envio dos dados de arquivos de transferência – AT dos
+Sistemas de Informações sobre Mortalidade - SIM e Sistema de
+Informações sobre Nascidos Vivos – SINASC no âmbito do Estado de São
+Paulo para o ano de 2027.
+I. INTRODUÇÃO
+O Centro de Informações Estratégicas em Vigilância à Saúde (CIVS), da
+Coordenadoria de Controle de Doenças (CCD), da Secretaria de Estado da
+Saúde de São Paulo, no âmbito de suas atribuições de gestão estadual
+dos Sistemas de Informações sobre Mortalidade (SIM) e sobre Nascidos
+Vivos (SINASC), apresenta as orientações técnicas e operacionais
+referentes à transferência de dados desses sistemas para o exercício de
+2027.
+A regularidade, a oportunidade e a qualidade das informações
+constituem requisitos fundamentais para o desenvolvimento das ações
+de 
+vigilância 
+em 
+saúde, 
+o 
+monitoramento 
+dos 
+indicadores
+epidemiológicos e o planejamento e a avaliação das políticas públicas de
+saúde.
+II. FUNDAMENTAÇÃO LEGAL E NORMATIVA
+As orientações constantes desta Nota Técnica fundamentam-se nos
+seguintes instrumentos
+normativos:
+· Resolução SS nº 140/2014, que estabelece a competência da
+Coordenadoria de Controle de Doenças na gestão estadual do SIM e do
+SINASC;
+· Portaria GM/MS nº 1.119, de 5 de junho de 2008, e Portaria GM/MS nº
+72, de 11 de janeiro de 2010, que estabelecem, entre outras disposições, o
+prazo de 30 dias, a partir da ocorrência, para a disponibilização ao
+Ministério da Saúde dos registros de óbitos de mulheres em idade fértil,
+maternos, infantis e fetais;
+· Portaria SVS/MS nº 116, de 11 de fevereiro de 2009, que regulamenta
+a necessidade de garantir a adequada e regular transferência das bases
+de dados do SIM e SINASC consolidadas no âmbito estadual ao Ministério
+da Saúde nos prazos determinados;
+· Deliberação CIB nº 19, de 1º de abril de 2010, que aprova o envio dos
+arquivos de transferência de dados – AT do SIM e do SINASC pelos
+municípios, considerando os tipos de estabelecimentos de assistência à
+saúde registrados no Cadastro Nacional de Estabelecimentos de Saúde
+(CNES), em seus territórios, segundo cronograma quinzenal e mensal em
+datas a serem estabelecidas pela CCD a cada ano;
+· Portaria GM/MS Nº 217, de 01 de março de 2023, que altera o Anexo 1
+do Anexo V da Portaria de Consolidação GM/MS nº 4, de 28 de setembro
+de 2017, para substituir o agravo "Acidente de trabalho: grave, fatal e em
+crianças e adolescentes" por "Acidente de Trabalho" na Lista Nacional de
+Notificação Compulsória de doenças, agravos e eventos de saúde pública,
+nos serviços de saúde públicos e privados em todo o território nacional;
+· Portaria GM/MS Nº 1.573, de 16 de outubro de 2023, que altera a
+Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, para
+dispor sobre o monitoramento da regularidade na alimentação do
+Sistema de Informação de Agravos de Notificação (SINAN), do Sistema de
+Informações sobre Nascidos Vivos (SINASC) e do Sistema de Informações
+sobre Mortalidade (SIM) para fins de manutenção do repasse de recursos
+do Piso Fixo de Vigilância em Saúde (PFVS) e do Piso Variável de Vigilância
+em Saúde (PVVS), no âmbito do Grupo de Vigilância em Saúde do Bloco
+de Manutenção das Ações e Serviços Públicos de Saúde;
+· Nota Técnica CIVS/CCD nº 01/2026, de 20 de julho de 2026, que
+estabelece o fluxo operacional para a tramitação de documentos de
+investigação e de solicitações de alterações de dados dos Sistemas de
+Informações sobre Mortalidade (SIM) e sobre Nascidos Vivos (SINASC), por
+meio das áreas de transferência de arquivos denominadas “Balcão
+SIM/SINASC” e “Balcão INVESTIGA”, no âmbito do Estado de São Paulo.
+· As orientações técnicas do CIVS/CCD referentes à digitação dos
+óbitos no SIM em até 48 horas após a ocorrência do evento, pelo
+município de ocorrência.
+III. OBJETIVO
+Estabelecer o cronograma de envio dos Arquivos de Transferência (AT)
+dos dados do SIM e SINASC pelos municípios e respectivas validações dos
+dados regionais pelos Grupos Regionais de Vigilância Epidemiológica
+(GVE), para o ano de 2027.
+IV. PERIODICIDADE DE ENVIO DOS ARQUIVOS DE TRANSFERÊNCIA
+Os 
+municípios 
+enviarão, 
+obrigatoriamente, 
+os 
+arquivos 
+de
+transferência (AT) de dados, semanalmente, sempre que houver óbitos
+constantes na Lista Nacional de Notificação Compulsória de doenças,
+agravos e eventos de saúde pública nos serviços públicos e privados, nos
+períodos estabelecidos conforme cronograma disposto no Anexo I.
+Na ausência, no período semanal, de óbitos relacionados a doenças,
+agravos e eventos de saúde pública constantes da Lista Nacional de
+Notificação Compulsória, os municípios que sediem, em seus territórios,
+estabelecimentos de assistência à saúde registrados no Cadastro
+Nacional de Estabelecimentos de Saúde (CNES), dos tipos abaixo
+relacionados, deverão encaminhar, quinzenalmente, os arquivos de
+transferência (AT) referentes aos óbitos e nascidos vivos, conforme
+cronograma estabelecido no Anexo II:
+· Centro de Parto Normal;
+· Hospital Especializado;
+· Hospital Geral;
+· Pronto-Socorro Especializado;
+· Pronto-Socorro Geral;
+· Unidade Mista;
+· Unidade Móvel de Nível Pré-Hospitalar na Área de Urgência e
+Emergência.
+Na ausência, no período semanal ou quinzenal, de óbitos
+relacionados a doenças, agravos e eventos de saúde pública constantes
+da Lista Nacional de Notificação Compulsória, os municípios que sediem,
+em seus territórios, estabelecimentos de assistência à saúde registrados
+no Cadastro Nacional de Estabelecimentos de Saúde (CNES), dos tipos
+abaixo relacionados, deverão encaminhar, mensalmente, os arquivos de
+transferência (AT) referentes aos óbitos e nascidos vivos, conforme
+cronograma estabelecido no Anexo III:
+· Unidade Autorizadora;
+· Unidade de Saúde da Família;
+· Unidade de Serviço de Apoio de Diagnose e Terapia;
+· Unidade de Vigilância Sanitária;
+· Unidade Móvel Fluvial;
+· Unidade Terrestre Móvel.
+V. NOTIFICAÇÃO NEGATIVA
+Na ausência de eventos (óbitos e/ou nascidos vivos) nos períodos
+estabelecidos para o envio semanal, quinzenal ou mensal, os municípios
+deverão encaminhar, obrigatoriamente, os arquivos de transferência de
+Notificação Negativa gerados pelos respectivos sistemas.
+O envio da Notificação Negativa deverá respeitar os prazos previstos
+no cronograma correspondente à periodicidade do município.
+VI. ALTERAÇÃO DA PERIODICIDADE DE ENVIO
+Os municípios que promoverem a inclusão ou a exclusão de
+estabelecimentos de assistência à saúde em seus territórios poderão
+alterar a periodicidade de envio dos arquivos de transferência,
+observando os critérios de enquadramento estabelecidos nesta Nota
+Técnica.
+· Inclusão de estabelecimentos
+Nas situações de inclusão de estabelecimentos de assistência à
+saúde, a alteração da
+periodicidade de envio será automática, a partir da data de
+autorização de funcionamento.
+· Exclusão de estabelecimentos
+Nas situações de exclusão de estabelecimentos de assistência à
+saúde, a alteração da periodicidade de envio ocorrerá somente após a
+efetiva exclusão do estabelecimento no Cadastro Nacional de
+Estabelecimentos de Saúde (CNES).
+VII. OPORTUNIDADE DO REGISTRO DOS ÓBITOS
+Conforme orientação técnica do CIVS/CCD, os municípios de
+ocorrência deverão realizar a digitação dos óbitos no SIM em até 48 horas
+após a ocorrência do evento.
+Essa medida visa contribuir para a identificação oportuna dos óbitos
+de interesse à vigilância em saúde e para o cumprimento dos prazos
+estabelecidos nas normativas vigentes.
+VIII. 
+PROCEDIMENTOS 
+PARA 
+O 
+ENVIO 
+DOS 
+ARQUIVOS 
+DE
+TRANSFERÊNCIA
+· Ambiente eletrônico de gerenciamento de arquivos
+Os arquivos de transferência (AT) gerados pelo SIM e pelo SINASC
+deverão ser depositados, nas datas estabelecidas nos respectivos
+cronogramas, no ambiente eletrônico de gerenciamento de arquivos,
+disponível no endereço: http://balcao.saude.sp.gov.br/
+· Credenciais de acesso
+O acesso ao ambiente eletrônico deverá observar as normas de
+utilização estabelecidas, mediante credenciais de acesso específicas e de
+uso exclusivo de cada município e Grupo de Vigilância Epidemiológica
+(GVE), fornecidas pelo Centro de Informações Estratégicas em Vigilância à
+Saúde - CIVS/CCD.
+· Indisponibilidade do ambiente eletrônico
+Na eventualidade de indisponibilidade do ambiente eletrônico, os
+municípios e os Grupos de Vigilância Epidemiológica deverão encaminhar
+os arquivos por meio eletrônico alternativo, conforme o seguinte fluxo:
+a) Municípios: encaminhamento ao respectivo GVE;
+b) GVE: encaminhamento ao CIVS/CCD.
+Em ambas as situações, deverão ser observados os prazos
+estabelecidos nos cronogramas, garantindo-se a segurança e a
+confidencialidade das informações.
+IX. TRAMITAÇÃO DE DOCUMENTOS DE INVESTIGAÇÃO E DE SOLICITAÇÕES
+DE
+ALTERAÇÕES DE DADOS
+A tramitação de documentos de investigação e de solicitações de
+alterações de dados do SIM e do SINASC deverá observar os fluxos e
+procedimentos estabelecidos na Nota Técnica CIVS/CCD nº 01/2026, de 20
+de julho de 2026, mediante a utilização das áreas de transferência de
+arquivos denominadas:
+· Balcão SIM/SINASC;
+· Balcão INVESTIGA.
+A utilização das respectivas áreas de transferência deverá ocorrer de
+acordo com a natureza e a finalidade da documentação encaminhada.
+Os períodos de inserção e as datas de retirada dos documentos
+deverão observar o cronograma constante do Anexo V desta Nota Técnica.
+X. VALIDAÇÃO REGIONAL DOS DADOS
+Compete aos Grupos de Vigilância Epidemiológica acompanhar o
+envio dos arquivos de transferência pelos municípios de suas respectivas
+áreas de abrangência e realizar as validações dos dados regionais,
+conforme os fluxos operacionais estabelecidos.
+XI. ENVIO DOS ARQUIVOS DE TRANSFERÊNCIA AO MINISTÉRIO DA SAÚDE
+O CIVS/CCD após o processamento e a análise dos dados recebidos,
+realizará o envio dos arquivos de transferência de óbitos e nascidos vivos
+ao Ministério da Saúde, conforme as datas estabelecidas no cronograma
+constante do Anexo IV desta Nota Técnica.
+XII. CONSIDERAÇÕES FINAIS
+O 
+cumprimento 
+dos 
+fluxos, 
+procedimentos 
+e 
+cronogramas
+apresentados nesta Nota Técnica é fundamental para assegurar a
+regularidade, a oportunidade e a qualidade das informações do SIM e do
+SINASC no Estado de São Paulo.
+Orienta-se que os Grupos de Vigilância Epidemiológica promovam a
+ampla divulgação desta Nota Técnica aos municípios de suas respectivas
+áreas de abrangência, acompanhando o cumprimento dos procedimentos
+e prazos estabelecidos.
+Eventuais dúvidas de natureza técnica ou operacional deverão ser
+encaminhadas ao Centro de Informações Estratégicas em Vigilância à
+Saúde – CIVS/CCD.
+São Paulo, 17 de dezembro de 2026.
+Centro de Informações Estratégicas em Vigilância à Saúde – CIVS
+Coordenadoria de Controle de Doenças – CCD
+Secretaria de Estado da Saúde de São Paulo
+ANEXO I - Cronograma SEMANAL do ano de 2027, para envio de
+arquivo de transferência – AT do SIM – Sistema de Informação sobre
+Mortalidade e do SINASC – Sistema de Informação sobre Nascidos Vivos
+pelos municípios.
+MÊS
+DIA
+EVENTO
+JANEIRO
+05/jan 29/12/26 a 04/01/27
+12/jan
+05/01 a 11/01
+19/jan
+12/01 a 18/01
+26/jan
+19/01 a 25/01
+FEVEREIRO
+02/fev
+26/01 a 01/02
+11/fev
+02/02 a 10/02
+16/fev
+11/02 a 15/02
+23/fev
+16/02 a 22/02
+MARÇO
+02/mar 23/02 a 01/03
+09/mar 02/03 a 08/03
+16/mar 09/03 a 15/03
+23/mar 16/03 a 22/03
+30/mar 23/03 a 29/03
+ABRIL
+06/abr 30/03 a 05/04
+13/abr
+06/04 a 12/04
+20/abr 13/04 a 19/04
+27/abr
+20/04 a 26/04
+MAIO
+04/mai 27/04 a 03/05
+11/mai 04/05 a 10/05
+18/mai 11/05 a 17/05
+25/mai 18/05 a 24/05
+JUNHO
+01/jun
+25/05 a 31/05
+08/jun 01/06 a 07/06
+15/jun
+08/06 a 14/06
+22/jun 15/06 a 21/06
+29/jun
+22/06 a 28/06
+JULHO
+06/jul
+29/06 a 05/07
+13/jul
+06/07 a 12/07
+20/jul
+13/07 a 19/07
+27/jul
+20/07 a 26/07
+AGOSTO
+03/ago 27/07 a 02/08
+10/ago 03/08 a 09/08
+17/ago
+10/08 a 16/08
+24/ago 17/08 a 23/08
+31/ago 24/08 a 30/08
+SETEMBRO
+08/set 31/08 a 07/09
+14/set
+08/09 a 13/09
+21/set
+14/09 a 20/09
+28/set
+21/09 a 27/09
+OUTUBRO
+05/out 28/09 a 04/10
+13/out
+05/10 a 12/10
+19/out
+13/10 a 18/10
+26/out 19/10 a 25/10
+NOVEMBRO
+03/nov 26/10 a 02/11
+09/nov 03/11 a 08/11
+16/nov 09/11 a 15/11
+23/nov 16/11 a 22/11
+30/nov 23/11 a 29/11
+DEZEMBRO
+07/dez 30/11 a 06/12
+14/dez 07/12 a 13/12
+21/dez
+14/12 a 20/12
+28/dez 21/12 a 27/12
+Anexo II – Cronograma QUINZENAL do ano de 2027, para envio de
+arquivo de transferência – AT do SIM – Sistema de Informação sobre
+Mortalidade e do SINASC – Sistema de Informação sobre Nascidos Vivos
+pelos municípios.
+MÊS
+DIA
+EVENTO
+JANEIRO
+12/jan
+29/12/26 a 11/01/27
+26/jan 12/01 a 25/01
+FEVEREIRO 11/fev
+26/01 a 10/02
+23/fev
+11/02 a 22/02
+MARÇO
+09/mar 23/02 a 08/03
+23/mar 09/03 a 22/03
+ABRIL
+06/abr 23/03 a 05/04
+20/abr 06/04 a 19/04
+MAIO
+04/mai 20/04 a 03/05
+18/mai 04/05 a 17/05
+JUNHO
+01/jun 18/05 a 31/05
+15/jun
+01/06 a 14/06
+29/jun 15/06 a 28/06
+JULHO
+13/jul
+29/06 a 12/07
+27/jul
+13/07 a 26/07
+AGOSTO
+10/ago 27/07 a 09/08
+24/ago 10/08 a 23/08
+SETEMBRO 08/set 24/08 a 07/09
+21/set
+08/09 a 20/09
+OUTUBRO
+05/out 21/09 a 04/10
+ 
+Este documento pode ser verificado pelo código E.2026.12.28.1.18.1
+em http://www.doe.sp.gov.br/autenticidade
+Documento assinado digitalmente conforme MP nº 2.200-2/2001,
+que institui a Infraestrutura de Chaves Públicas (ICP-Brasil).
+90/92 - Diário Oficial do Estado de São Paulo
+
+
+=== PAGINA 91/92 ===
+ 
+Volume 136, nº 246, Caderno Executivo, Atos Normativos, segunda-feira, 28 de dezembro de 2026
+MÊS
+DIA
+EVENTO
+19/out
+05/10 a 18/10
+NOVEMBRO
+03/nov 19/10 a 02/11
+16/nov 03/11 a 15/11
+30/nov 16/11 a 29/11
+DEZEMBRO 14/dez 30/11 a 13/12
+28/dez 14/12 a 27/12
+Anexo III – Cronograma MENSAL do ano de 2027, para envio de arquivo
+de transferência – AT do SIM – Sistema de Informação sobre Mortalidade
+e do SINASC – Sistema de Informação sobre Nascidos Vivos
+pelos municípios.
+MÊS
+DIA
+EVENTO
+JANEIRO
+26/jan
+29/12/26 a 25/01/27
+FEVEREIRO 23/fev
+26/01 a 22/02
+MARÇO
+30/mar 23/02 a 29/03
+ABRIL
+27/abr
+30/03 a 26/04
+MAIO
+25/mai 27/04 a 24/05
+JUNHO
+29/jun
+25/05 a 28/06
+JULHO
+27/jul
+29/06 a 26/07
+AGOSTO
+24/ago 27/07 a 23/08
+SETEMBRO 28/set
+24/08 a 27/09
+OUTUBRO
+26/out 28/09 a 25/10
+NOVEMBRO 30/nov 26/10 a 29/11
+DEZEMBRO 28/dez 30/11 a 27/12
+Anexo IV – Cronograma MENSAL do ano de 2027, para envio de arquivo
+de transferência – AT do SIM – Sistema de Informação sobre Mortalidade
+e do SINASC – Sistema de Informação sobre Nascidos Vivos
+pelo CIVS para o Ministério da Saúde.
+MÊS
+DIA
+EVENTO
+JANEIRO
+27/jan 30/12/26 a 26/01/27
+FEVEREIRO 24/fev 27/01 a 23/02
+MARÇO
+31/mar 24/02 a 30/03
+ABRIL
+28/abr 31/03 a 27/04
+MAIO
+26/mai 28/04 a 25/05
+JUNHO
+30/jun 26/05 a 29/06
+JULHO
+28/jul
+30/06 a 27/07
+AGOSTO
+25/ago 28/07 a 24/08
+SETEMBRO 29/set 25/08 a 28/09
+OUTUBRO
+27/out 29/09 a 26/10
+NOVEMBRO 01/dez 27/10 a 30/11
+DEZEMBRO 29/dez 01/12 a 28/12
+ANEXO V – Cronograma ano de 2027 de utilização de Balcão para
+transferências de arquivos de investigação e solicitação de alteração de
+dados no SIM e SINASC
+MÊS
+PERÍODO DE INSERÇÃO DE
+DOCUMENTOS
+DATA DE RETIRADA DE
+DOCUMENTOS
+JANEIRO
+28/12 a 03/01
+04/01
+04/01 a 10/01
+11/01
+11/01 a 17/01
+18/01
+18/01 a 25/01
+26/01
+FEVEREIR
+O
+26/01 a 31/01
+01/02
+01/02 a 10/02
+11/02
+11/02 a 14/02
+15/02
+15/02 a 21/02
+22/02
+MARÇO
+22/02 a 28/02
+01/03
+01/03 a 07/03
+08/03
+08/03 a 14/03
+15/03
+15/03 a 21/03
+22/03
+22/03 a 28/03
+29/03
+ABRIL
+29/03 a 04/04
+05/04
+05/04 a 11/04
+12/04
+12/04 a 18/04
+19/04
+19/04 a 25/04
+26/04
+MAIO
+26/04 a 02/05
+03/05
+03/05 a 09/05
+10/05
+10/05 a 16/05
+17/05
+17/05 a 23/05
+24/05
+24/05 a 30/05
+31/05
+JUNHO
+31/05 a 06/06
+07/06
+07/06 a 13/06
+14/06
+14/06 a 20/06
+21/06
+21/06 a 27/06
+28/06
+JULHO
+28/06 a 04/07
+05/07
+05/07 a 11/07
+12/07
+12/07 a 18/07
+19/07
+19/07 a 25/07
+26/07
+AGOSTO
+26/07 a 01/08
+02/08
+02/08 a 08/08
+09/08
+09/08 a 15/08
+16/08
+16/08 a 22/08
+23/08
+MÊS
+PERÍODO DE INSERÇÃO DE
+DOCUMENTOS
+DATA DE RETIRADA DE
+DOCUMENTOS
+23/08 a 29/08
+30/08
+SETEMBR
+O
+30/08 a 05/09
+06/09
+06/09 a 12/09
+13/09
+13/09 a 19/09
+20/09
+20/09 a 26/09
+27/09
+OUTUBR
+O
+27/09 a 03/10
+04/10
+04/10 a 10/10
+11/10
+11/10 a 17/10
+18/10
+18/10 a 24/10
+25/10
+NOVEMB
+RO
+25/10 a 31/10
+01/11
+01/11 a 07/11
+08/11
+08/11 a 15/11
+16/11
+16/11 a 21/11
+22/11
+22/11 a 28/11
+29/11
+DEZEMBR
+O
+29/11 a 05/12
+06/12
+06/12 a 12/12
+13/12
+13/12 a 19/12
+20/12
+20/12 a 26/12
+27/12
+CENTRO DE VIGILÂNCIA SANITÁRIA
+GRUPO DE VIGILÂNCIA XXVI - SÃO JOÃO DA BOA
+VISTA
+DESPACHO DA DIRETORA TÉCNICA DE SAÚDE II DE 23.12.2026
+Tornando público o arquivamento do processo de  avaliação físico
+funcional do projeto de reforma do Laboratório Municipal, em
+atendimento ao artigo 17 §§ 2º e 3º da RDC nº 51/2011. Razão Social:
+Prefeitura Municipal de Aguaí. CNPJ: 46.425.229/0001-79 Endereço: Rua
+Francisco Guilherme, s/nº, Jd. Santa Úrsula Município: Aguaí – SP Processo
+SEI nº 024.00171357/2026-31.
+SECRETARIA DA SEGURANÇA PÚBLICA
+POLÍCIA CIVIL DO ESTADO
+DELEGACIA GERAL DE POLÍCIA DR MAURÍCIO
+HENRIQUE GUIMARÃES PEREIRA
+ACADEMIA DE POLÍCIA DR CORIOLANO NOGUEIRA
+COBRA
+DELIBERAÇÃO, DE 2 DE DEZEMBRO DE 2026
+POLÍCIA CIVIL DO ESTADO
+DELEGACIA GERAL DE POLÍCIA
+ACADEMIA DE POLÍCIA “DR. CORIOLANO NOGUEIRA COBRA”
+Deliberação da Congregação, de 2 de dezembro de 2026
+Homologando, nos termos do artigo 22, inciso I, alínea “b”, do Decreto
+Estadual nº 60.930, de 2 de dezembro de 2014, o Plano Anual de Ensino –
+PAE da Academia de Polícia “Dr. Coriolano Nogueira Cobra”, para aplicação
+no exercício de 2027.
+TERMO DE EXTINÇÃO CONSENSUAL DE CONTRATO, DE 23 DE
+DEZEMBRO DE 2026
+TERMO DE EXTINÇÃO CONSENSUAL DE CONTRATO
+O ESTADO DE SÃO PAULO, por intermédio da Academia de Polícia “Dr.
+Coriolano Nogueira Cobra”, com sede na Praça Reynaldo Porchat, nº 219
+Cidade Universitária - Butantã , na cidade de São Paulo/SP , inscrita no
+CNPJ/MF sob o nº 04.236.548/0011-68, neste ato representada por
+Fernanda Herbella Maia, Delegada de Polícia Diretora, inscrita no CPF sob
+o nº 215.590.968-37 doravante denominada CONTRATANTE, e, de outro
+lado, a empresa Comercial São Carlos de produtos alimentícios Ltda,
+inscrita no CNPJ sob nº 44.798.994/0001-09 , com sede na Rua Alexandre
+Pedrazzani, 221 – Bairro Jardim Novo Horizonte - CEP 13571-512 São Carlos
+– SP, neste ato representada por Julio Cesar Ramires, Gerente Comercial,
+inscrito no CPF sob o nº 195.092.568-46 doravante denominada
+CONTRATADA,
+Considerando a celebração do Contrato decorrente da Ata de Registro
+de Preços nº 02/2026 - PREGÃO ELETRÔNICO Nº 90011/2025, Número da
+Contratação 180123/000025/2025 – cujo objeto consiste no fornecimento
+de água mineral em embalagem descartável de 200 ml, marca Levíssima;
+II – que o instrumento convocatório e Termo de Referência
+estabeleceram as especificações e condições que deveriam ser
+observadas no fornecimento do objeto;
+III – que, no curso da execução contratual, foi constatado o
+fornecimento de produto de marca diversa daquela expressamente
+especificada no orçamento inicial apresentado pela CONTRATADA;
+IV – que a CONTRATADA, devidamente cientificada dos fatos,
+apresentou manifestação nos autos, na qual informou a impossibilidade
+de fornecer o produto da marca originalmente especificada;
+V – que, após análise das circunstâncias do caso concreto, a
+Administração considerou a possibilidade de encerramento consensual
+do ajuste, nos termos do artigo 138, inciso II, da Lei Federal nº 14.133/2021;
+VI – que a CONTRATADA, por manifestação expressa e inequívoca,
+declarou sua concordância com a extinção consensual do contrato;
+VII – que a autoridade competente, mediante autorização escrita e
+fundamentada 
+constante 
+dos 
+autos 
+do 
+Processo 
+SEI 
+nº
+058.00136457/2026-05, reconheceu o interesse da Administração na
+solução consensual;
+Resolvem celebrar o presente TERMO DE EXTINÇÃO CONSENSUAL DO
+CONTRATO, mediante as cláusulas e condições seguintes:
+CLÁUSULA PRIMEIRA – DO FUNDAMENTO LEGAL
+1.1. O presente instrumento tem fundamento no artigo 138, inciso II e
+§ 1º, da Lei Federal nº 14.133/2021, bem como nas demais disposições
+legais e regulamentares aplicáveis à espécie.
+1.2. A extinção decorre de acordo entre as partes, precedida de
+autorização escrita e fundamentada da autoridade competente,
+considerando o interesse da Administração e a manifestação expressa de
+concordância da CONTRATADA.
+CLÁUSULA SEGUNDA – DO OBJETO
+2.1. Constitui objeto deste Termo a extinção consensual o contrato
+referente ao “Pregão Eletrônico nº 90011/2025 – Número da Contratação
+n° 180123/000025/2025, da Ata de Registro de Preços 02/2026, cujo objeto
+consiste no fornecimento de água mineral em copos descartáveis com
+200 ml, marca Levíssima, encerrando-se o vínculo contratual entre as
+partes, observadas as condições estabelecidas neste instrumento.
+CLÁUSULA TERCEIRA – DA EFICÁCIA DA EXTINÇÃO
+3.1. A extinção consensual produzirá efeitos a partir da publicação do
+respectivo Termo de extinção consensual no Diário Oficial do Estado de
+São Paulo.
+3.2. A partir da data indicada no item anterior, ficam encerradas as
+obrigações de execução futura do objeto contratual, sem prejuízo da
+apuração e solução de eventuais pendências anteriores à extinção.
+CLÁUSULA QUARTA – DA AUSÊNCIA DE ENTREGA E DO NÃO
+RECEBIMENTO DO OBJETO
+4.1. As partes reconhecem que o produto apresentado pela
+CONTRATADA para cumprimento do objeto contratual não correspondia à
+marca especificada no orçamento inicialmente apresentado.
+4.2. Em razão da desconformidade constatada, o produto foi recusado
+pela Administração, não tendo ocorrido seu recebimento, provisório ou
+definitivo, tampouco sua incorporação ao patrimônio público.
+4.3. Em decorrência da recusa, não subsiste qualquer obrigação de
+pagamento à CONTRATADA relativamente ao produto apresentado.
+4.4. A CONTRATADA declara estar ciente da recusa do produto e de
+que 
+a 
+extinção 
+consensual 
+ora 
+formalizada 
+não 
+representa
+reconhecimento de cumprimento da obrigação contratual originalmente
+assumida.
+CLÁUSULA QUINTA – DOS PAGAMENTOS E DA QUITAÇÃO
+5.1. As partes reconhecem que, em razão da situação da execução
+contratual, não existe nenhuma pendência financeira.
+5.2 A quitação decorrente deste Termo fica restrita às obrigações
+expressamente cumpridas e reconhecidas pelas partes, nos limites das
+disposições nele estabelecidas.
+.CLÁUSULA SEXTA – DAS SANÇÕES ADMINSTRATIVAS
+6.1. A celebração deste Termo não implica renúncia da Administração
+ao exercício de suas prerrogativas legais, especialmente quanto à
+apuração de eventual responsabilidade da CONTRATADA pelos fatos
+relacionados ao fornecimento de objeto em desconformidade com as
+especificações contratuais.
+6.2. A infração contratual decorrente da inexecução parcial do
+contrato já foi apurada no Processo SEI nº 0090331/2026-79, no termos da
+Lei do art. 155 da Lei 14.133/2021, assegurados o contraditório e ampla
+defesa, estando afastada com a assinatura do presente qualquer outra
+penalidade.
+CLÁUSULA SÉTIMA - DA PUBLICIDADE E DO REGISTRO
+7.1. O presente Termo será juntado ao Processo SEI nº
+058.00136457/2026-05, no qual se encontram a autorização da autoridade
+competente, a manifestação de concordância da CONTRATADA e os
+demais documentos que fundamentam a extinção.
+7.2. A unidade administrativa responsável adotará as providências
+necessárias à publicidade, ao registro e à atualização das informações
+contratuais nos sistemas oficiais pertinentes, observadas as normas
+aplicáveis.
+CLÁUSULA OITAVA – DAS DISPOSIÇÕES FINAIS
+8.1. O presente Termo representa o acordo celebrado entre as partes
+exclusivamente quanto à extinção consensual do Contrato referente da
+Ata de Registro de Preços nº 02/2026 - PREGÃO ELETRÔNICO Nº
+90011/2025, Número da Contratação 180123/000025/2025 prevalecendo
+suas disposições no que se refere às condições específicas aqui
+pactuadas, sem prejuízo das normas legais e regulamentares aplicáveis.
+8.2. Eventuais omissões serão solucionadas à luz da Lei Federal nº
+14.133/2021, das disposições contratuais e das demais normas pertinentes.
+8.3. As partes declaram que leram e compreenderam o conteúdo
+deste instrumento, firmando-o por seus representantes legalmente
+habilitados, de forma livre e consciente.
+E, por estarem de acordo, firmam o presente Termo, para que produza
+seus efeitos legais e administrativos.
+São Paulo, na data da assinatura digital.
+FERNANDA HERBELLA MAIA
+Delegada de Polícia Diretora
+JULIO CESAR RAMIRES
+Gerente Comercial
+DEPARTAMENTO DE POLÍCIA JUDICIÁRIA DE SÃO
+PAULO INTERIOR 6 - SANTOS
+DELEGACIA SECCIONAL DE POLÍCIA DE ITANHAÉM
+APOSTILA Nº 01/2026, DE 22 DE DEZEMBRO DE 2026
+EXTRATO DE APOSTILAMENTO
+Contrato nº 04/2025. Processo SEI nº 058.00075910/2024-20.
+Contratante: Delegacia Seccional de Polícia de Itanhaém, UGE 180315.
+Contratada: GOMAQ MÁQUINAS PARA ESCRITÓRIO LTDA. Objeto: Reajuste
+anual dos preços do contrato de prestação de serviços de impressão
+corporativa, mediante aplicação do IPC-FIPE de 3,42%, com efeitos
+financeiros a partir de 22/10/2026. Valor mensal estimado reajustado: R$
+13.428,67. Valor anual estimado reajustado: R$ 161.144,04. Fundamento
+legal: artigo 136, inciso I, da Lei Federal nº 14.133/2021. Data da assinatura:
+22/12/2026.
+ 
+Este documento pode ser verificado pelo código E.2026.12.28.1.18.1
+em http://www.doe.sp.gov.br/autenticidade
+Documento assinado digitalmente conforme MP nº 2.200-2/2001,
+que institui a Infraestrutura de Chaves Públicas (ICP-Brasil).
+91/92 - Diário Oficial do Estado de São Paulo
+
+
+=== PAGINA 92/92 ===
+ 
+Volume 136, nº 246, Caderno Executivo, Atos Normativos, segunda-feira, 28 de dezembro de 2026
+APOSTILA Nº 02/2026, DE 22 DE DEZEMBRO DE 2026
+POLÍCIA CIVIL DO ESTADO DE SÃO PAULO
+DELEGACIA SECCIONAL DE POLÍCIA DE ITANHAÉM – UGE 180315
+EXTRATO DE APOSTILAMENTO CONTRATUAL
+Contrato nº: 14/2023
+Contratante: Delegacia Seccional de Polícia de Itanhaém – UGE 180315.
+Contratada: FRIGIDEIRA SANTISTA LTDA.
+Objeto: Prestação de serviços de fornecimento de alimentação aos
+presos recolhidos à Cadeia Pública de Peruíbe/SP.
+Objeto do apostilamento: Reajuste dos preços contratuais mediante
+aplicação do índice de 3,55%, conforme variação apurada pelo CADTERC
+para o período de junho de 2025 a junho de 2026, com efeitos financeiros
+a partir de junho de 2026.
+Valores unitários reajustados:
+Desjejum: R$ 5,20;
+Almoço: R$ 17,34;
+Jantar: R$ 17,34.
+Valor mensal estimado reajustado: R$ 26.134,36.
+Valor semestral estimado reajustado: R$ 156.806,16.
+Valor anual estimado reajustado: R$ 313.612,32.
+Diferenças retroativas: R$ 3.505,27 (três mil, quinhentos e cinco reais e
+vinte e sete centavos), referentes às competências de junho a novembro
+de 2026.
+Fundamento legal: Cláusula contratual de reajuste, observada a
+legislação de regência do contrato.
+Data da assinatura: 22/12/2026.
+Archimedes Cassão Veras Júnior
+Ordenador de Despesas
+POLÍCIA MILITAR DO ESTADO
+COMANDO DE POLICIAMENTO DE TRÂNSITO
+1º BATALHÃO DE POLÍCIA DE TRÂNSITO
+DESPACHO Nº 065, DE 23 DE DEZEMBRO DE 2026 - CONSELHO
+DE JUSTIFICAÇÃO - PROCESSO SEI Nº 057.00403852/2026-29
+O PRESIDENTE do CONSELHO DE JUSTIFICAÇÃO - PROCESSO SEI Nº
+057.00403852/2026-29, no qual está submetido o justificante Major PM
+100279-1 José Milton de Paula Júnior, os defensores, Dr. Ricardo Zandonela
+dos Santos, inscrito sob a OAB/SP nº 416.912 e a Dr.ª Andrea Pedrina Dias
+de Alexandria, inscrita sob a OAB/SP nº 439.578, com endereço
+profissional situado na Av. São Luis nº 112, 3º andar, conjunto 304 –
+Consolação – São Paulo/SP.
+  1. Trata-se de Petição apresentada pela defesa técnica constituída
+pelo Justificante, Maj PM José Milton Paula Júnior, na qual requer a
+suspensão do feito, tendo em vista, o Recesso Forense de 20 de dezembro
+de 2026 a 20 de janeiro de 2027.
+1.1. INDEFIRO o pedido de suspensão do feito, no período
+compreendido de 20 de dezembro de 2026 a 20 de janeiro de 2027, pois,
+conforme preceitua a Resolução nº SSP-50/2024, de 09 de Setembro de
+2024, artigo 17, revogam-se a Resolução SSP nº 13/14, de 05 de fevereiro
+de 2014, a Resolução SSP nº 110/19, de 18 de dezembro de 2019 (que
+previa a suspensão de instrução dos Conselhos de Justificação), e o
+Despacho nº 19/15, publicado no Diário Oficial do Estado em 28 de janeiro
+de 2015, bem como quaisquer disposições em contrário.
+2. à Sra. Escrivã publique-se e junte-se aos autos.
+ 
+Este documento pode ser verificado pelo código E.2026.12.28.1.18.1
+em http://www.doe.sp.gov.br/autenticidade
+Documento assinado digitalmente conforme MP nº 2.200-2/2001,
+que institui a Infraestrutura de Chaves Públicas (ICP-Brasil).
+92/92 - Diário Oficial do Estado de São Paulo
+
