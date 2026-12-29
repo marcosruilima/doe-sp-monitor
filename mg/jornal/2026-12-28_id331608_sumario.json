@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-28",
+ "id": 331608,
+ "extra": true,
+ "cadernos": [
+  {
+   "descricao": "Edição Extra",
+   "secoes": [
+    {
+     "descricao": "Secretaria de Estado de Desenvolvimento Econômico",
+     "paginaInicial": 1
+    },
+    {
+     "descricao": "Secretaria de Estado de Educação",
+     "paginaInicial": 1
+    },
+    {
+     "descricao": "Editais e Avisos",
+     "paginaInicial": 1
+    }
+   ]
+  }
+ ],
+ "chaves_resposta": [
+  "dataPublicacao",
+  "cadernos",
+  "arquivoCadernoPrincipal"
+ ]
+}
