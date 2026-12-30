@@ -1,0 +1,81 @@
+{
+ "data": "2026-12-29",
+ "id": 1014,
+ "extra": false,
+ "cadernos": [
+  {
+   "descricao": "Diário do Executivo",
+   "secoes": [
+    {
+     "descricao": "Expediente",
+     "ordem": 1
+    },
+    {
+     "descricao": "Leis e Decretos",
+     "ordem": 1
+    },
+    {
+     "descricao": "Superintendência Central de Perícia Médica e Saúde Ocupacional",
+     "ordem": 2
+    },
+    {
+     "descricao": "Conselho Estadual de Política Ambiental – Copam",
+     "ordem": 2
+    },
+    {
+     "descricao": "Subsecretaria da Receita Estadual",
+     "ordem": 5
+    },
+    {
+     "descricao": "Atos do Governador",
+     "ordem": 5
+    },
+    {
+     "descricao": "Subsecretaria de Gestão de Recursos Humanos",
+     "ordem": 6
+    },
+    {
+     "descricao": "Superintendência de Gestão de Pessoas e Normas",
+     "ordem": 14
+    },
+    {
+     "descricao": "Superintendência de Planejamento, Gestão e Finanças",
+     "ordem": 16
+    },
+    {
+     "descricao": "Superintendências Regionais de Ensino",
+     "ordem": 20
+    },
+    {
+     "descricao": "Superintendências Regionais da Fazenda",
+     "ordem": 22
+    },
+    {
+     "descricao": "Editais e Avisos",
+     "ordem": 999
+    }
+   ]
+  }
+ ],
+ "chaves_resposta": [
+  "anoEdicao",
+  "ativo",
+  "cadernoPrincipal",
+  "cadernosPublicados",
+  "dataAtualizacao",
+  "dataCriacao",
+  "dataHoraPublicacao",
+  "dataPublicacao",
+  "extra",
+  "id",
+  "numeroEdicao"
+ ],
+ "sistema": "novo (api/v1/Edicao)",
+ "id_edicao": 1005,
+ "ano_edicao": 134,
+ "numero_edicao": 249,
+ "paginas": 704,
+ "data_validada_no_pdf": [
+  "2026-12-29"
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "data": "2026-12-30",
+ "id": 1017,
+ "extra": false,
+ "cadernos": [
+  {
+   "descricao": "Diário do Executivo",
+   "secoes": [
+    {
+     "descricao": "Leis e Decretos",
+     "ordem": 1
+    },
+    {
+     "descricao": "Expediente",
+     "ordem": 1
+    },
+    {
+     "descricao": "Conselho Estadual de Política Ambiental – Copam",
+     "ordem": 2
+    },
+    {
+     "descricao": "Corregedoria",
+     "ordem": 2
+    },
+    {
+     "descricao": "Superintendência Central de Perícia Médica e Saúde Ocupacional",
+     "ordem": 2
+    },
+    {
+     "descricao": "Atos do Governador",
+     "ordem": 5
+    },
+    {
+     "descricao": "Superintendência de Arrecadação e Informações Fiscais",
+     "ordem": 13
+    },
+    {
+     "descricao": "Superintendência de Gestão de Pessoas e Normas",
+     "ordem": 14
+    },
+    {
+     "descricao": "Superintendência de Planejamento, Gestão e Finanças",
+     "ordem": 16
+    },
+    {
+     "descricao": "Superintendência de Regulação e Inspeção Escolar",
+     "ordem": 19
+    },
+    {
+     "descricao": "Superintendências Regionais de Ensino",
+     "ordem": 20
+    },
+    {
+     "descricao": "Conselho Estadual de Educação – CEE",
+     "ordem": 21
+    },
+    {
+     "descricao": "Superintendências Regionais da Fazenda",
+     "ordem": 22
+    },
+    {
+     "descricao": "Editais e Avisos",
+     "ordem": 999
+    }
+   ]
+  }
+ ],
+ "chaves_resposta": [
+  "anoEdicao",
+  "ativo",
+  "cadernoPrincipal",
+  "cadernosPublicados",
+  "dataAtualizacao",
+  "dataCriacao",
+  "dataHoraPublicacao",
+  "dataPublicacao",
+  "extra",
+  "id",
+  "numeroEdicao"
+ ],
+ "sistema": "novo (api/v1/Edicao)",
+ "id_edicao": 1006,
+ "ano_edicao": 134,
+ "numero_edicao": 250,
+ "paginas": 591,
+ "data_validada_no_pdf": [
+  "2026-12-30"
+ ]
+}
