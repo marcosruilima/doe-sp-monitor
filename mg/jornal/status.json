@@ -1,29 +1,6 @@
 {
- "coletado_em_utc": "2026-12-30T12:22:32+00:00",
+ "coletado_em_utc": "2026-12-30T18:15:51+00:00",
  "ultima_edicao": "2026-12-30",
- "edicoes": [
-  {
-   "data": "2026-12-29",
-   "id": 1014,
-   "bytes_pdf": 207586854,
-   "pdftotext_rc": 0,
-   "sistema": "novo",
-   "data_validada_no_pdf": [
-    "2026-12-29"
-   ],
-   "paginas": 704
-  },
-  {
-   "data": "2026-12-30",
-   "id": 1017,
-   "bytes_pdf": 120161171,
-   "pdftotext_rc": 0,
-   "sistema": "novo",
-   "data_validada_no_pdf": [
-    "2026-12-30"
-   ],
-   "paginas": 591
-  }
- ],
+ "edicoes": [],
  "erros": []
 }
