@@ -1,0 +1,134 @@
+{
+ "data": "2026-12-30",
+ "id": 1017,
+ "extra": false,
+ "cadernos": [
+  {
+   "descricao": "Diário do Executivo",
+   "secoes": [
+    {
+     "descricao": "Diário do Executivo",
+     "paginaInicial": 1
+    },
+    {
+     "descricao": "Governo do Estado",
+     "paginaInicial": 1
+    },
+    {
+     "descricao": "Secretaria de Estado de Agricultura, Pecuária e Abastecimento",
+     "paginaInicial": 1
+    },
+    {
+     "descricao": "Secretaria de Estado de Cidades e de Integração Regional",
+     "paginaInicial": 1
+    },
+    {
+     "descricao": "Secretaria de Estado de Desenvolvimento Agrário",
+     "paginaInicial": 2
+    },
+    {
+     "descricao": "Secretaria de Estado de Cultura",
+     "paginaInicial": 2
+    },
+    {
+     "descricao": "Secretaria de Estado de Direitos Humanos, Participação Social e Cidadania",
+     "paginaInicial": 2
+    },
+    {
+     "descricao": "Secretaria de Estado de Desenvolvimento Econômico, Ciência, Tecnologia e Ensino Superior",
+     "paginaInicial": 2
+    },
+    {
+     "descricao": "Secretaria de Estado de Direitos Humanos, Participação Social e Ci\rDadania",
+     "paginaInicial": 2
+    },
+    {
+     "descricao": "Secretaria de Estado de Esportes",
+     "paginaInicial": 2
+    },
+    {
+     "descricao": "Secretaria de Estado de Fazenda",
+     "paginaInicial": 3
+    },
+    {
+     "descricao": "Secretaria de Estado do Meio Ambiente e do Desenvolvimento Sustentável",
+     "paginaInicial": 5
+    },
+    {
+     "descricao": "Secretaria de Estado de Planejamento e Gestão",
+     "paginaInicial": 6
+    },
+    {
+     "descricao": "Secretaria de Estado de Saúde",
+     "paginaInicial": 10
+    },
+    {
+     "descricao": "Secretaria de Estado de Administração Prisional",
+     "paginaInicial": 11
+    },
+    {
+     "descricao": "Secretaria de Estado de Segurança Pública",
+     "paginaInicial": 12
+    },
+    {
+     "descricao": "Secretaria de Estado de Trabalho e Desenvolvimento Social",
+     "paginaInicial": 12
+    },
+    {
+     "descricao": "Secretaria de Estado de Transportes e Obras Públicas",
+     "paginaInicial": 12
+    },
+    {
+     "descricao": "Secretaria de Estado de Educação",
+     "paginaInicial": 13
+    },
+    {
+     "descricao": "Controladoria-geral do Estado",
+     "paginaInicial": 69
+    },
+    {
+     "descricao": "Ouvidoria-geral do Estado",
+     "paginaInicial": 69
+    },
+    {
+     "descricao": "Defensoria Pública do Estado de Minas Gerais",
+     "paginaInicial": 69
+    },
+    {
+     "descricao": "Polícia Militar do Estado de Minas Gerais",
+     "paginaInicial": 69
+    },
+    {
+     "descricao": "Polícia Civil do Estado de Minas Gerais",
+     "paginaInicial": 70
+    },
+    {
+     "descricao": "Editais e Avisos",
+     "paginaInicial": 71
+    }
+   ]
+  },
+  {
+   "descricao": "Diário dos Municípios Mineiros",
+   "secoes": [
+    {
+     "descricao": "Particulares e Pessoas Físicas",
+     "paginaInicial": 1
+    },
+    {
+     "descricao": "Câmaras e Prefeituras do Interior",
+     "paginaInicial": 2
+    },
+    {
+     "descricao": "Editais de Comarcas",
+     "paginaInicial": 12
+    }
+   ]
+  }
+ ],
+ "chaves_resposta": [
+  "dataPublicacao",
+  "cadernos",
+  "arquivoCadernoPrincipal"
+ ]
+}
