@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-30T18:16:17.114281Z",
+ "coletado_em": "2026-12-31T10:21:19.156310Z",
  "fonte": "https://oglobo.globo.com/rio/",
  "itens": [
   {
@@ -7,196 +7,192 @@
    "url": "https://whatsapp.com/channel/0029Va7K3Lz0AgWIL2gVor02"
   },
   {
-   "titulo": "Tormenta prolongada: falta de energia persiste em mais de 70 bairros e impacta o serviço de água",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/tormenta-prolongada-falta-de-energia-persiste-em-mais-de-70-bairros-e-prejudica-o-abastecimento-de-agua-no-rio.ghtml"
+   "titulo": "Praia do Arpoador fica lotada na última madrugada do ano",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/praia-do-arpoador-fica-lotada-na-ultima-madrugada-do-ano.ghtml"
   },
   {
-   "titulo": "Quem é o condutor da lancha envolvida em acidente em Búzios",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/quem-e-o-condutor-da-lancha-envolvida-em-acidente-que-matou-mae-baba-e-filho-de-goleiro-diogenes-do-santos-em-buzios.ghtml"
+   "titulo": "Light: 'O sistema vai melhorar de forma gradativa, mas não há garantias que problemas não voltem'",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/o-sistema-vai-melhorar-de-forma-gradativa-mas-nao-ha-como-garantir-que-problemas-nao-voltem-a-acontecerdiz-executivo-da-light.ghtml"
   },
   {
-   "titulo": "Quem são as quatro vítimas do acidente de lancha em Búzios que matou goleiro do Santos",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/quem-sao-as-quatro-vitimas-do-acidente-de-lancha-em-buzios-que-matou-goleiro-do-santos.ghtml"
+   "titulo": "MPRJ pede à Justiça o bloqueio de R$ 10 bilhões da Light por falha no fornecimento de energia no Rio",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/ministerio-publico-pede-a-justica-o-bloqueio-de-r-10-bilhoes-da-light-por-falha-no-fornecimento-de-energia-no-rio.ghtml"
   },
   {
-   "titulo": "Câmera flagra lancha com goleiro Diógenes, do Santos, momentos antes do acidente em Búzios",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/video-camera-flagra-lancha-com-goleiro-diogenes-do-santos-momentos-antes-do-acidente-em-buzios.ghtml"
+   "titulo": "Viúva de goleiro do Santos morto em Búzios: 'Não consegui pegar meu filho, falhei'",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/viuva-de-goleiro-do-santos-morto-em-acidente-de-lancha-publica-relato-nas-redes-nao-consegui-pegar-meu-filho-falhei.ghtml"
   },
   {
-   "titulo": "A menos de 48 horas do réveillon, 37,3 mil clientes da Light estão sem luz no Rio",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/a-menos-de-48-horas-do-reveillon-373-mil-clientes-da-light-estao-sem-luz-no-rio.ghtml"
-  },
-  {
-   "titulo": "Feijoada pede tinto? O que beber com moqueca e outros clássicos brasileiros",
-   "url": "https://oglobo.globo.com/blogs/saideira/post/2026/12/feijoada-pede-tinto-o-que-beber-com-moqueca-churrasco-e-outros-classicos-brasileiros.ghtml"
-  },
-  {
-   "titulo": "Apagão no Leme faz teste em palco do réveillon ser pontinho iluminado em meio à escuridão",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/29/apagao-no-leme-faz-teste-em-palco-do-reveillon-ser-pontinho-iluminado-em-meio-a-escuridao.ghtml"
-  },
-  {
-   "titulo": "Apagão no Rio: dono do Grupo Belmonte perde R$ 1,5 milhão",
-   "url": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/apagao-na-zona-sul-dono-do-grupo-belmonte-perde-r-15-milhao.ghtml"
-  },
-  {
-   "titulo": "Chineses, australianos e russos entram no ranking dos estrangeiros que mais visitam o Rio",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/29/chineses-australianos-e-russos-entram-no-ranking-dos-estrangeiros-que-mais-visitam-o-rio.ghtml"
-  },
-  {
-   "titulo": "Dois banhistas morrem após choque térmico, em mar de praia de Búzios, na mesma tarde",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/29/dois-banhistas-morrem-apos-choque-termico-em-mar-de-praia-da-regiao-dos-lagos-na-mesma-tarde.ghtml"
-  },
-  {
-   "titulo": "Passaporte do metrô para o Réveillon de Copacabana esgota; saiba como ir à festa sem o bilhete",
-   "url": "http://api.cxense.com/public/widget/click/xMS4dVUoj6snzS96GXdxZocRrqdIyQXWIkS3Awg0A-NiNjSBXS5ghlK-p7m5YAi8VoTQ5tYo6TPubIFeut0UZTvTvMbP8rncTQZ5u-Nm83s15Eee5amgrfjgoWc-LIq2d6oFmcg7YGfZWBZODPLUEpV8zl8Ot4KYWAe84l6_lCiiOX7f0KdbjJ4r4UgvI6OcomTqd5dTHZHWePmOqybIqZYSulb3QTaq3XQNU4AHke_picXsiJhMSbrqFbeCeQmM8BofrFAiEzdhqspb1WoaP_ySn9xCox0h6VuvbX7cNjsmrcSF5S9uICYCBvwcRqtGIch8Koq7rM9eTSiZ3EI3nF_pekxEVPTbrKQwnk3vKh1tpSmImdGAkFcJ1rK2z4r8-svYs9SqyXDImeuKqVvlWmYH668AVqynXYUqTMYEDH53xk6CDyhaT8gr7OBGWy0jHYoURO65EStHUyfcbNhChOexGi7EMcwLcGRwS9oKRtaVn4UsarniWCoR8SmgZOrU9xg1WONLJ_dEvGdhZJwNpPi2RNI9XaOOy1CCAIdNoXKZRxZbh7S3eaN6jC4CCDUiAu_A4L02SaSCAP1dqnoUkgE6Shyad7DObheqMNNJAjEo-HmYPUPj7snA7PVBzScfGPQOR3bNKGLsyiNr1hUyW9GUcPE90mg0F659T7r_UcPgNoHVkRualXd-oOEkc5lVvC_FFg5PC72pRXT4TOoPYM-LSa6d4IXjIBjyo3EFxzaKOH2L9vV0d8J0zeXGTqCZs9-viGyNacmIpMlb_jc1sxH6yuf5rY-UlaVUunPN0"
-  },
-  {
-   "titulo": "Bolsonaro pede para receber irmãos de Michelle na virada do ano",
-   "url": "http://api.cxense.com/public/widget/click/bqZZ7y59GyHNkxO8hlhOC_IlXu981rJqZ6VG2v4BQzJsQU_Pg1SDgvBw0vkSN82lfDJCbJZw-QwI6XkIN7-9nPNFS_a9OwcvQAaPj0hunEOYYN9OJAkd9tdnEjchIhI6TZ8WCuV1erknbHgaENv2nB_AEWpcQN3L2RGZBfrgQ-EvI_mI7waTdXWHy0iepaBu385a_OEmBmoo3ylXub6bwPRhNF1i_h17JT2EKrCb1Dm9tR_SGI8CK0CgKISxH6s7Hrg7A15hZrSa5TLtX4FWztFPWXI-JI8L6V8daDA0OG9mb6revoOxD38Mulp0-TBb0K8GVBkjQGas_XvhTLqGQ2qaDBX2agFI28cc7NiuWoytNRJLfdCoq26hTVvgbf9HuFFsDA38QCd-pFi_ZB5RJdJyTnQ4ushu3sLek3meL-iF7U1ayDTLJhIC1EFOWlwJtch3_N8aTv_r9au5NuCmi5AkNR3_mFJI6MqK9-iX2mdiwVHQys6I1GRHeM5iTg_E60jyQ5tY6ZjtLnVLRltGRehDed7D8Pgjvk15Fkcw_nZcDo3ND1SAAGflwp6EAWn8SJDUxN4E0BB5JuO7YsCWxvUz7hmnGGSha1FqY3IwA6w86_vUSGoZwKdoOI_aJp42d-1ZBDWtW8DGVKxhyjAHKgslWgkglDOKrbxfPLPi9yiMw7KDyUELeegccmCh9HHbGTtw0vP6GolNSmzx1Rm9M7XR7_ywYXRc_gGGA5D_V_KAIr5zjRFtpGhO6dIpkDFye9yHWEM0"
-  },
-  {
-   "titulo": "Moraes nega reduzir pena de Bolsonaro com base na lei da dosimetria",
-   "url": "http://api.cxense.com/public/widget/click/kNmbUsvM7LvJHiq-5KMonsvvngs7FSvxKeq52EyUUuQgi26M4TSfkgZqJynwXHH5ViheWzeNb5q2YQ4wssBExEvXfI4AQpEFqigFxSzdi9fAMjlJOCjZ6NiUf62Nznhx5NBD1kDzZ4ZuIR3b6mudssohGVLn8bOzYmZbMdw-PZhaS8w_BUXxmfAELwYyA1BKlW0X3CPBp5wCqcOt-8Slrx222qiTj5y3EHT6uWTDgUu_MWRN-oDnZP5fkM6OJHnpRoyjZpkc_Z3jhU8DZYWHONYwtXboc0UmB0O_-vLk4EqzwGczx182bJqoGdoiPq6le7EI_nw6aasBKOzt3Y394M2N1_nM5fKeQPVnEf36CIhCo8PwORxWIlH-h-Bd6fwqnJRZ4MFl25JlpCb7Je6eyDHPXhyEwoOhuglFRCtvU31Foo3cMg6c7DOM5CUf-gWcWD0DeeH9T_RDgFKuVuqnMCJU5CmixhnDHTikp1wrLEKZVtwWYumTv7E4NpV4DGLnhDBAcr3zBsMR3vfTSuPkwMOw2AN2_aCFniiooFNp7XmSXjHtBCg4Y2kQLF95r3yUGkGDTYxMr5CGb6J9rGqnsaLh3OxCkXUgLe94L8UM2m6ve1obUq72VqNS6bhN5nB73uZwdoi6IKNNjVxhjhtfLBsFFVu4TpHPktKmwLtXNu4prLj5rvbN5aXKZNX90Okj06uCPuK39mj_u_LsCVk-O_HcCCaVZwtx6UVyMzaxGcFQI6E0IXcIJ-_mPQ1lLfZy9C0wP9zhbATi0"
-  },
-  {
-   "titulo": "Caso Diógenes: Maioria dos tripulantes estava sem colete e condutor 'se desesperou', afirma delegado",
-   "url": "http://api.cxense.com/public/widget/click/DTQbtpsHbky1AzIGMPKGyDnBIYj08ayin8Cqda7EKeY9ZiCgCVgqwF3EvQKYxwkMLH8PLflevJWR5bEFhbviTM2-VWHVJFVZfYOmI332xvDo4m6YInso-7i45sxlyCFYUk4mfXBrbwjGhcLE6cFkWVLP4ih_3Y1BNNs66e-ku2_u_jQp_Wypccxn7lrUxC-5tqpjcd4Z6EKwU_5jjCB2XvVSjQHbBD0falwcGiXATz-n0VW5JWBFTxiM8k9SzXlqpdveGk3ef-JCeLoyw5BoTnfeY6PC8UPk_QNYnxdT7eSV5ZRQYvXZwY9yN2G-cxPo9lpRIVrnzAO6sZBacxeU3kBxbs6RM6bHIr2KYjbRT1WwoUp6_ngneBoTNG4hwdauNye9oxv7hUxbyalI6ubMmNXf_mxq6aeW2F121s3Voonrg7DQPD-CRwJNfPN3xLKocgpH_7iRbwaJDuKupqhw7QmPWHfQN24KJKxN1TvG95io2R_0fKKn9TOCjKrCWlzH3VRZ4H6KNXyyiVcZzzrBCAjDOgz79D5ZOBT8st31UGKkl0h3nWhuQRder-IZDaQgJ-pCmm2iUXl0JnYaeeVt1Y5ZPZBdmMPY2RMhgU22_pWJhPu5mtIIrthXoewN9aYnBndMI4asJ1aKEpV9tGp8aqudYWMkiqkVDFodJQOWcrq0-Cr4XUn3JP8cqy0Ak3dCrzCzSeLd6dU6Lvye22fjBtAA_OwyqQUd48oIrM3_GCpxyk8W04YIkIVYYb_KuLn8oLf8HFtYC-9OyNKt8qh49VL6gDaVx8C-C6G-BP56qQ0"
-  },
-  {
-   "titulo": "VÍDEO: Câmera flagra lancha com goleiro Diógenes, do Santos, momentos antes do acidente em Búzios",
-   "url": "http://api.cxense.com/public/widget/click/COTkdxodf0RvO_-ZC8j9JwQhn4dlebRqelxfGE_ddE9wFSoBVKhEXvrXaGTM8ZY5xVcTWKUwk2XG_wz8s9lGltyzOkbZ20P0v3PckQZRirP2nm78HBX2iAtS0kgzshZbTKB5vdgzfShlzUmC7qcIht8dtaOicMJZGQ9sEGTDnvZ5DVnmKtGqSxJne3mBPNWbHEcA7bv3Iv2a8wtcONtF9xYUU3SGtlHyZ_BA1ZZ1uyzspDbe6yHf_1sImiRsIWr46XotErDG5AOvNCTluZrpe31A1guO7tKauh13hzt_qYPTBRQOM3eZk-nIyHrq571WKPch1MPXHkGXaROmXKIVubc0wFB5r7MwI-41VIYN67GA7uv6QELXHHkpa8LCn2Y0GQpl1pwjhJjL2mVMjdh2iIjla7rDD4rWEwNjQpsZgnThNfewPUEeZpJo5e3ZM7K8Qg2s3-LNbkPCWcv203VgQqIxSpALkxBDqpVihsKkLu-DJXcCb_-pL2cxLVUz0_9KBZnVxZRZkZV4GF5-DbWtPM4UIyun5ZjuWXoiaF-_GDlsE326qI-Q9H31szeWVYD5BJIq2e82oaCivHQ1lMn5k2s4OEOBvRqmIqnhN_fQy2BFlBrBxLhgdMZ5KRzwRn4_QFmbK8if3I9yNYKmEx3rapBT3eQJiF_x0e9OgB9kiwD9sR4WuC3aYi-x5-hBHQuMuJOkRKVF_JMdNhd0LBCUgo8oiLsiSEfELGgvjDHatwxTnaK9Ta136fQDnOnVhQ6KiOdo-p8S1gqV4zBZ3UH8dTa_I2makPI959t8Mc80"
-  },
-  {
-   "titulo": "Quem é a herdeira mais velha de Gloria Maria que namora filho de Drica Moraes",
-   "url": "http://api.cxense.com/public/widget/click/pmafksJEPXodPnHDsBE4cYtfrbNMqFiHbZ3kA5dmFfWcPcUiuH3ynjroy0aSBEvB96r81CsH46Jo0O1dyykSN0QPgAgeCCBjUU6puR6tF_B-svHeRAAI_OETNvC9auQ3nbVxu-t0fcYp6wRYyVnieWc82pkd54ej9YG0o-NWDtkO98rKouC-WWpFZ5W53iIy3Auuyuotr__T8NxzLhQi5vst6rwM64LBdmOMFHdj_zCmfBcqZmTUXsk2u-g8TKUxuncXPui0XXH8-MJPDfdJKG-ysOoqVW9owv4t3WBf3R6ayPY9lc4b7g8dB6C2eEUj9JqLF_7iXtJTsQDBzqR3f_KCW5_4ib7TEfGNKIt9O0WdI7VfdwG2RyC61ekQDWuUP-U6cYgDtmT4FbvJf7XONocDe2NfGztbU4mmn1jvT7O_2X3wB-kLmRMcXYv9foE3-30Wfic6PYthpmSYL1mqDguuhvB1cEAA8TJJM0TFXMB-KAB8T-wNiHesFgTytD0xxPpXXydj1vopZZbqQ8TRrbgwRqjc6kZhsosrY3ac9iEaSgSTawYBgpP9JghTtoT7HWI2XXfx0I-0ChjSq8r--LkZKVMXj8ru2gHVv4VElkSE796TCi9LFPdiA7Za20XVuELe13GjcZGzCINNM6Wd_RXL_bA021gAXee1Kfvy0mq9O_Ju6t65mzb69Y-ZAWRthHSgdO8lQVXoSuS88MIV0o_WCM4IwzjfJgVtdt_PgBT2lEgWy1Je6nCX4fLrW9cojrODuaPq99nGVZpQ3FjnHw0"
-  },
-  {
-   "titulo": "Quem é o condutor da lancha envolvida em acidente que matou mãe, babá e filho de goleiro Diógenes, do Santos, em Búzios",
-   "url": "http://api.cxense.com/public/widget/click/bkM-P-CBWC8QbBeXMLvXuoVghM-8j7BP0XZoNK55LnFMS3VNBZq-DtKfIHcNhr2NCGjpHQUPDdRv84bcmGK9_PVlYgpa7hA1_PxwzERYG4KCJ0chGcW_Y1SuVGgpRTRV6nniMpC99g0olP9D64fYUhNaNjKB4UAPAlRynBIaMQXtN1g2ISgjT9JFnMwIWpeLU7klFcuIBY-eGuR5ZgVDh-vfLUXJhiJjvcY4h2kqu-HZeNX77KfZmaC-OIAKpXON-OSoROd7E_LfVjr5ALlMeJauFpG8BoZYT_eLCXn4hPe6HZDv8tXaeqylf1gyFb-BeW3qfcvuD9pEaXi6JUQidSqw9R11rVCFMQGonzSNGcBtSApPpDLR5MRVcF9ucp1pAC_587gsRVEIEKtjoIwPfRHIPWHDaZHMHHXxy9-_BqeeD-A5sj3NxXOs5nLBPClyEe7SoqabMbM82_oxQ-yOiCcwavy1upro-WDjxQhiEARZ5KuKwF6H9Kalrpg80mDtmD0Av_uPM2MlXffcZnnffvyw9UCH5U2SRxZ56xfpCaUMG4Bf_NaQhIeBQrrIF-e2BQSBwQNzWwwpWuyGvZl-IvzpjKQqqVgwyotcWTPObRSDlYWjlUXzbVyeG2v2KU7SWx8bISKe54eF9var6LgkQ_ZzVmaGtFXkzFDXrvxxmMwXl9E4pqB64_efIXz2gQTVvnyC7JuKyQFPtaIoq_Mis4bCl7uOfoEypmlmOjCJfU0Gzmiw_B98fiuik4MnPMAEDh2zCGyIRn3qDUJ1J6llmkHLlST4vrNMVfOBPqLrf4mdymvkGQI3o333TW3BaM130ywe0"
-  },
-  {
-   "titulo": "Pressionado, Lula decide trocar ministro dos Povos Indígenas e escolhe Joenia Wapichana",
-   "url": "http://api.cxense.com/public/widget/click/3mI2HsG9_LcDP1HH5D8Is403sWahnp5RiU6NFT-9vwHMlO08mTEvBSPejljTWx7k35DldOfXBUqtOARxYssd-KCJrR3R28ybf1NBYxpZKB_AGKg2Gydmdr6cGYULtMJ4_fsWwBd40vfFpF9zh814vVzQF0gc34g0mTBRkLqBbkYgef8d_68eBHfqcVeY7zaFS7aBfsSn7P6SirJJOMFwp5OfFA5weu4lCzzjeQnVjpQV0cmB1qBRHMYeiHSWhYsdJuzyVjbxeE9TWPsHrHZXFeZnRew8pqPLtqdx5A2MA0l9Jwi7ePNsszmCjIDtNdJAv8jpwxudAnbLxSVkC2bM8VsVaoFoozlKIcLA2WyTn9aFrfJQGw2c6SXA_Nc4h0OmgvHFrFPnJy3y19kk6ArVlQh7MdOD7JV8sFndXhj1_EbAYj2F4uaF8yOpDxy53Z_86FE7BmuYoNtgPds5PoF1eqDTm2vpMBw7lRq5pZpqYlRYy32oegqa4eZWWM1I-ZNoJrzxFe4LFUjvZlnlsTNWlImPXdPsZhyz7JykgwhenWbs_6p8VXNjf1A2gziNRq80UiZHTH__6u37vfq6Wy5IModlSzzGSWZJqGw09aO6Kd5GRkDiKNNPp39-nkyls9byL8sDSncIFhfs2nRzmLVjAdHHkxAZWNfRVKDophwa2DaWwouYbQHS2d9hzte1nJ2Wupj8_wpTlqpdyJXkO6curF4ZrOWUQnetzKhZ6SVhMQ0ZmiyyDOXOs1zH0Fjz045wTh_jSlkqNRyCkUqBlU5X9ICnoNm4lOAOjt-SfFrV0"
-  },
-  {
-   "titulo": "'Cavalo Russo': conheça a região de Búzios onde ocorreu o acidente de lancha que matou goleiro do Santos",
-   "url": "http://api.cxense.com/public/widget/click/566RwVlp9_G6BWxfGDkhyyoD61ZrUB6qU01unlZTidX_NOJbSN3hT_5dbBkipfCHGvqqzif4gxKNGw2xwHOOU1T8BcKKi9YPeGiS7U0itb3z_t8OryEpdAS4vywNWlCet2wA-TOYWKYJP77MrrHqJYYeHr_-Ik6XvjBBdxjnEVcjROU7FGHyzRiHrd7jBFAnmNMkSm8OLhdXaw0lAtbEPW3bsSyykOutUuadJ7fHZMMqSh7UCLK0tfpZnR89h341xvxOgebxQ0kmo6wNHKqueoojyM2bqcLDpIoyvvJv1h5kGsMsfTUFknprLcz8_1L0W_xlk9qRh_kigd-i0KSyQsLt3-BpsloqCrU6d1I4R22L7TN-NOAldTEtlmLsAeODHO4sOa-CXuvgGWWBux6NY40MAgogYXw16I6NPqG23ekFDytGZCWHx3gSTV-71omyAvqVgj1AXhOA1DrFZGyN3YIKX-PQJIpXcS4UCmiYGnk9yTzNwMHHMurlNIoocD6i7qQGGmaB1Gf8PHmLLyhB4Jn0ZFeZLWF_lxh3wecK0oQsObTkF79f_tNj7o4A6Lw5hltO2oBGfcBiFI6SxA454Sqb2-LEc3lrRwvkbkpc2OwyOUHs_d3GFc_XoDXq8IJ9wITynX8d4SFeBe6I6yMtE3K4xEh1WewVGWk04Ctg9PtI3_VUJfPYuLP5zi48gNUVV1cD2KkpGXqk3mNZ2bdZprm82amo37iNdbc21-KfzaXQqfFonprCbpkf25vr6B4raoTjwMnEjVwqXsU9wbQngGIWYmhvm65RCiSvVQj5zcJBPSwD0"
-  },
-  {
-   "titulo": "Moraes nega redução de pena a Augusto Heleno e mantém 21 anos de prisão por tentativa de golpe",
-   "url": "http://api.cxense.com/public/widget/click/X96ZjIfODW2n7DApPr7A8U6IyI8e8NMZlx3cTtzcVLss7dhlfyMcipRIYYpdZzVBjltqPs2I_SpP5S_QvPjay77x0ruoTdnOdqktJpPTRTfmeberSeTaIRHboqhqKTldUD3WS9inf5VxtDlkRiXxv9mRDlIWWKjEUs9gVOMUeg55y5GKrAX74FpakWMR2chYYuSIPKQDcfdPFEWVhQaaL1ox64eIyNhGh6VWX2iE09GQdPx812HccZFDb4BceB6zXKttdjXrQedDKM5Hi9bQE7EOnN-oVPCzJ1vm0xfdmrpkw4SMAW6-9V1gxMNAXs2epDEP6TT4qPgN-MTU6srCyD98m3k4NZfrP2fb-8vbQA45Voa1KD6CGZaMDCrGkQhCyh6gvXjB5yzcMm4sUvMHmGuJBNZF_236_QSRtF4eBvYVUxSmpyt5XVzAOTfP225W5QGJ10HGARuq_J4KnzW8kOVP6alk2nduBIUB7lwBYEY7QHNq05zmQXImdk64Ghj10Lial25ZFxMu2MH904KovBCaTTc3JmeGlzSH1uu8-6i9hOptJgGL8aNc4TVGIKYTR_vot3S1mrnYqcK8X-0XbGb97cGfc87mieNBXvLdV23BY_qluOGD58FO21LuPiSndSfZyiRFb-C0L-E4N07NJs8Q5S4R3owQ2t10hOcU1Nphcql9w6w8LMmrX_IEIlAwBYzbr5TUJXB2qzBK2BS7xeSzAHhIdotXZb6XJcyYuDUtwwO0l-RdmRAOfVDSMX-AeD7849ftYmJu7v92dZ9wHNRsCyPDQoo-11tLDGwRVrpweB7s0"
-  },
-  {
-   "titulo": "MPRJ cobra medidas emergenciais da Light para solucionar apagões em bairros e ameaça ações judiciais",
-   "url": "http://api.cxense.com/public/widget/click/GaAhauXxal9yQjsi1e04c5nT4Jlg77Gy_AaCIo-BJjesSUwJYj1x3TSawlBsWndRDYuqvCuceE0DdQv1mntoNNo68dddBGwzogPsVkMHsWavLNjsovm1fPKOVlsP48a-LeiE7IW2jx9-XCqH620UjsKzchRk-ZwncTKqNDfXhdBYIZv3nMZQ-UmuNWAutaKZpQLd8XACtqmAC_A4A8D7ooK0LBKvYuilYTaG6awAhf_DcFiF4uL6UMUG8baKMcCAu__1kII4JSODdl6tsEaKjwpNKsIg_qyDtbbSSk529i565_apPxxZs5o62a8Qt9iq5i5sJ_zL6zmmistTWVPKYd1RH0sGjUgEucdQ9GdOOPRnEOHn5tBQGRpEMFB4SYTRlMfzYvzedgYErTFa5d6E3qvvN4TUvtWi0utHtRYeCKZDzZyGttllaTt2Phzd1H3udMb2jSdBP0sICujpgUeAzHyZoxW-w6_5v__md8VvQVxLm0_Kg_N8Kx1LeahHT6BsGnG-TMQ-c5GvJgTjtRUPI7qk_7ivuNmrlkpBHc0cdNwUwnddy1ZzZzjQjRlUaEmjqmItr_2vxzRPBsn5WxcRwsLy4TGmEqX-0elOUCjauPS23IHMZFN1vDJOz0XFrxr_8Ehht1Bsc53Fbil2yjF7srLS3pGeoxEGHMz4POfGKAmcf1VRDRBzXO_7r8N9_-ecTmaN7E8qyxZMh5bZ6fRbWVPj9mEThee6TZvtjiNv15bq3pxWZldUW56RKQxa2UoVHAaYs4QuAy6G4SUPHxQuG2yn6I6n9GaF9-Jf7rQ6YVxhlHHrAZqGzlY2ihUY0"
-  },
-  {
-   "titulo": "Selton Mello comemora 54 anos em post em que relembra os pais: 'de mãos dadas com meu menino guia'",
-   "url": "http://api.cxense.com/public/widget/click/d_bZy0Zpf2Y5z2PUX7Z1TqIUPvHNArl7LgxIL7pr4IMjX3NSt0gZl8XKyar_zb_zXv6WpybZxUzq1xLzqy45GSDH0U24jbUIhbQ4iZQB7d5ik2qKYDm50X7XcMsMu-mM13Hnzplal3oZpGaguEWk_Crw_i1asZeDQrQtzIAWOqK1Dy5QK8QI_1hyMl_M8yZPQDkiMpKtz7r_cwR5Z9CNnE6MQCTdgUhRcrgYcIrSw0lZiNYNEZjna7tShyhbdcTELef4bBo1tCsuBK0varqC8C3wExgcJ238_zir9TVzzgBAX6WqHBRK845szGAYX4oPItwSZeQlB2pMWo0Uju3JbXIiU4d3wA3QOBMb9TWxSa7-O10-P6QzZoKHWcksRNDX4KyypYg0bdV6vw7v2k8HzQg_suXG7MfBI7bM8upgOs0R63ot7wUxkYk_M0Alvie_XpvWbgZBUUmRdKb-n4OT-olfXZGGvg3SBOr1X6z9azqDh-IMTVv9pVBF3g2c16cmizhm5-fhQvi_OnjG7FQnydz_LgoRO6sgWqje9oxTxmfdhkFXp9aPxckG-ztYT7patF-cYMKnSkmXbMOasKziu1_mn8s9DEINwjyAxJ7E_va0VByG6tQSNXtFevbYvyMG1Of4sLbiraGd6RGrNDpPAXhfTg1N7rhgWgXBvaa8C9XHAsxdx3ixpauPxGozpit2agNsbzp_u5fvQuDu15GSAYjhXg_j8U6GSaK480wy1k0vWWkPrNlmGiF57D9L4AJrINd47Udfu3WAU72Fa_qSkFO3-Q1XMUK2cf4zBjIURoZ1I5G9xw0"
-  },
-  {
-   "titulo": "Prédio histórico do Iphan, no Centro do Rio, tem maçanetas de bronze furtadas",
-   "url": "http://api.cxense.com/public/widget/click/ZYD8Aes35m-ha3KxkBTJ1y2GtV5Me69AHWCjjd1ehQBaD2AS8KZDdm0b6m5uiYxOskhh4-CvT4qS9pxm4tWxMy8QHXusQL5WmxNQZQjeBI7ltJwoPB6BhxIPZKcbM1NTvgtmJiK-0YxCHuSleVsTt2Wau3aZ_24tW9r1p8tQTQimUMRZvhkMuPw3xIyCNCG59WN3aoLduq9zDYJkXHUmBybXCo45VkjIeNvxC4u616SRwPp_MBQU9h2fzx20sHMIZHPwvXQyWS_xlIfUQIUXDq_krZqZkUdb1l9C9IBuspBCigX7s91cqGPnyS69Pc4tjpc5aV1hvQ6FTXDRx48ZUtTgHJgP91JP-DBLLpnALui-kLBREZRXFFGAqy5GRTGJNwkKVzRq6xbw1go_NIgkUymUnwHXKz-hqg_tiyKuQY8you8vXpA7f8ncGVKi1ugCRs6MWk4YwhUjNYlg63rS3C5hWS60Y8SNAFc0NZ6G2W0ZRrvFHQhZq4yJt9AGrvpnhJ1NsP8kfYagA_lBaDua_DA_M7XzOnqvW7iMeW2rvybITOn4bU0rXN1BYq0L6TDsMjpUcc3hGITfZhOezbNd8Mx-0meaxy6l9zl_J910bbZbAQ_6YVKvjWc6MFeUGNN5XKAWfxkvyPjTCwgkiU9fsp5E79VNOHidFyxfejReU0eOOQDySi7PZIWmdwS03ryrM_qyuTd3MLb-HsLyadU3YGJzJPQf4_vCfYRNzV3tuJI0fXOZtGxk4ahdTEiLxbt5Ikd7iG7X0LkbEUcVy5RahVfueGM0"
-  },
-  {
-   "titulo": "Deputado do PT que defendeu J.K. Rowling critica 'cancelamentos' e 'postura agressiva' de setores da esquerda",
-   "url": "http://api.cxense.com/public/widget/click/3mNcWNN12qhy3axNzeLQk4BZ89Bv6Mlu2jaMsaf0NbVBw4jWScQkxDTjLFe61SW0-li80PdtcSMJI4bs5YJtQ0xH0nfrozk9ZzsETYxJjWfXJkNIlA1sqwCFDANCj_RzI3hPQYRYYdqHkiBpJJvxoAUJlnTg7M2mc32Y9tmbpmcRmM--JBDjyJ0xSptIhnF-Bz-9EY7RE9kR7Mpwy66el51F9ZeOappMZW1Q2N-IfU5DvIz5bEYDG3IiL1AEgTbSukksDjqrhFjQcucO4oFnkOsMCaf73a7qw26gtlpukHecVHoggfIoK4zQickcY6zljojpWUkT2mW-VicZyTGh0MBvPmQQQSEzGg7WRRH5sDVnQqk5mVJKy5cF8KkwAxtHh9XY2yg53aJsmxY77ebhY42MSryYPToFc7mgjwHKyeri70O8SPE9QG6PkpP0HyYkKp4SdH-GXwPtsvP_yiIs4o1EK_4zXfD6I1f1qSgLmlZNt_hbFwHiD-nlfHNjY62cstl1HT15-bEI_TEeJx5jLwwz76oK4e19KX31diu7Uf7KihDPqUi1rihDR_4apbdIQBK45KhjU8v0HkbvfkHw3gs0irIid_YhvyxtyU9wOQrzqnZmCt-E_LG27m7Fb-s-b1BVj40g_bq_zu7Cv-fvypr4gt067gaPbuU5R2XymmUiKE6oy9net-70k7EemA4NSz3Hy9xpGk9UtvNW0Imxf2IcH3DbctYDGdHjBJx-rR1K6kGoOpSLHcGJMxc09zbZ-q0xvhUV-_tOhILtDA1UoJeMbTrFPCtLdu5tRj6viXg7HLWqipMSW6pCg_6FHA0"
-  },
-  {
-   "titulo": "Quem é quem no grupo de amigos que viajou com Virginia Fonseca para o Réveillon em Alagoas",
-   "url": "http://api.cxense.com/public/widget/click/GY_HdzzzrSjBbG1LifLX-e8eEXob0OyXm6cG5qHS74wP9wUxkGMMLxVtr4zWlRBhYihjYbUJKyXTNrepqbz_7L1_m53CF0b1ud7OB2695_ZWMFfeAqRonOznSMmPsX3IlQHU4xYYzoqxEMOdSfENZpTQ8quSJ8rnlKIBgICtSL6Tvk_cbWVZQFqcFcB0ZQQgI5ED9HDZonWDCBM1icKhIq9tu2YHju_1pWOFJ8nCM-MB1e5ISVTqZI3rZhbkilnJHvBvlpVIbbHWEe9ILhoYmOcWyO2ITUl4yB8OYahWDhhvd-4RGFI3NivqhtzfxaSOvHq_d70l1zxVAibM3jSwZgMoBbYsHPD8cC0F2jEBwe5LWioWykMdCEgYoinlGLu3YW29hBVJ00b_ZvRIlda_anwkjqtDs4N8u3LRH2lnPQPutF9QPSOJZ3dQknMZCbXgRemy3dqAM7prqfN41UpTP9cbIkQyZSLzJYMKFTUXuUAk92dEtmLLhPliT6diSKj0_sXWeBYfAy7x_jD6rPf8XYYA6j41I1iz16Wetggumo7-dKrVpoudvqxQk570595ukki8jZF3l51JSZ5qNgrNIrI0rVSelDRWUtnmTuhegUlPF5mtiQOJiDUg9S_8DlfYcJRPi3wkX1-1duVvqOuz8esKO-yZuw4D7SJ_-aqKmpHc1rzMrvw9AIHTGpaVi67bNKuqEvSiibdBooH_50FYRGtJG5cKLwWN9TuSPQ7PnujAp3vvB26L_ur2wQ8QHx8t5AsOMqQdxe01eJxpANLb8OoP80l5hi7vq4MLX8w50"
-  },
-  {
-   "titulo": "Ex-primeira-dama morre após explosão de botijão em MT; rato teria roído a mangueira de gás",
-   "url": "http://api.cxense.com/public/widget/click/6OhAjX3VrGa2X0iepEUe8MJcN4CWt85ftwsLFmMbGOY0FsIwe8dqnzd1Mr4CSowUcITpVP0ctHiDJ2gbT9VXK3iK3nbPS6_-nPwUi9eyx6F7itan23Wy0aZAj46lbAGtItzhLU9RUiyHVz5jOQXyb9sowIGeM1TJnkUvv1rQn0Tx6UQ-WunKgEudx42KMF0MuL5nZ9-oiton8KRNH43mv9jLOX7ide84_uYi6ajqH4YggOUOLssVpOMpdq7Cmz4K4qWCYWLvdhBwdkGfhxlA0ZS5BKB3D9pykyvnVBB8QcuufbcbDzUp2vLgsGprQZ8bsjbEUEjNJ7bzxiwp9CLaVhF3rbzUqV2_HGBQxVowLVM4HCGEKP16vefpd-fQpg9CMFxynxOGrWzmISlvSnBm1G6Z-60F-SSp75jWz0WvDZQwxlILebUZEfXIBbQFRlzgoEqOjOil-l8NfpXDRbW4JR9Z9y7a5DkGzaM_M1_KJ2T_Ev5Dya4vOy1rnyZEX0jvDGO341oCtS-_M65qw9hZC4aB2ll0ah_VB7EETUHgvMKPlzJsHKoh_qVf1ZIW_8W5zRzf6ZIi-Bt3kXrmbl1Gaq3c3ECbs7kId_Syt-a4jjOZ71vtF7TazwUPinbNQaXkAmvdHaSEHyWqBYhjVYdGv-xNI_VAMU4L-Zjn8iXOt0tiUkrCMKaAo1VUG_x6qpuRQ3ASNRTDGGqnRwcmv_uxFTg-bybhqVbhqR33CsOOnkwaUz_XxmtgpKejkgiVS6ErB4Mbsd-I91sWoKkMpHY5_F78nzjr3dVSk-pHgw0"
-  },
-  {
-   "titulo": "Quem é a esposa de Carlos Alberto de Nóbrega, 42 anos mais jovem que o apresentador: 'Um verdadeiro amor'",
-   "url": "http://api.cxense.com/public/widget/click/VV3Mo4fhXAVMRM3pm_HnEMe94owQaMOzX0mK0i7tv8ZbvTdtbPG1bUs7coRwFy-E7sOKpnYxgpr-kpUYScz4F3CiYchKD-7-XCkIRVw3jXLNP0TGAXvJ35o9C_lHK0FlG5QFXRPYzylkQBoQJ7OIdO5_DRbWt25Eu9VDTPYiukIZjKAw5hImJAFM3NpCb0hLTZXvKr0l-S5lQTJ2NhIk_7GDJAoNuB1Unqq_Nj7oRQu8fuiU7qGptCeLxH-_w8-zk5ZSseb5HbUoaWfKieEgbaVKMQev8_pxX-dSGgPtN9SEOhd_8XUApIgxzeqcxoBuE5xIDRDgH9u-buM-h64TdjoOFzadWNbTj6nhnBMMpxZR70ERq2DMTW6nUuROn_l9Zx82UnMzuKutHmhZB7fC-i1Yp2CojVYrT5kfTRRqS2RbcFis6sa3tZaPxWynuihjrW1IW5m91KQlgXlmOoKS3DFsZ6twHMcNrpRn8e5EAuBIAyos3vvrtSjJiy4oP2T3MKaInONW3ssutJXFF_Dg9ntPyHNwIO75uEY_gqbqBU_0CkbPhZW3I69l5veCOUyHckALx54YSkX20EhVzYijzid__95SqutrEco_2JSE_AHozliWeJHUv10aaAVufWhbDpLw0tOoP8SO9hfhssN7CzaK9K6nKQw2fdh3_qv4XLl_8M1_bXhMF7PvcPhrpHHZM0r0RljMEaYinGtuIgzronNnghO7e3xj1nTHCq5njuXxviOOshqruz6ozfwmizC3-WXFD8yaSZP3tketnK-IucVKnPzGfAgsRCOZSTMXzNC0rt_jMPOR9AM0"
-  },
-  {
-   "titulo": "Justiça determina que Prefeitura do Rio ofereça água gratuita em todos os polos do Réveillon",
-   "url": "http://api.cxense.com/public/widget/click/4xaj7AJlhpJUCsobg6f1K31mNvKdxvRm8TSUSOyBSzyLtNC0NbpRIWvbFFA2ZpIVPSprfpo3bIsYNvR-K3Q6683FoPwK7mdFg5ADhVj0FPCl6hYNdgv0rk3T78Yfhr2c7kJK3yhJXkEPwuYoNZyBxorPmbBRHFL4dNn_CbitXzs9y0nMDa5i6lRYuWFSC2_J0iptXOuq2zwsGAoOoyFffMrbGlElXUYRamaV3XWeWI0mVESQlBlnQ2Y4INPKJ3_4P9eqbH4wzMboRQL0KbZoo1jHW834Qq07w1mhPJhNb7NLfUV69n3rY1c0zyZfpgAqPOyr9le3eyNKUa9bE3-9r9MWIFgUvPW6dcrz1rK6UuQG5j9kt1Og-K48Or0UXbrYn_ST-N8l45VV_U2y8JN9ciPWPHxR0F-5JKMVTcst-1o_AxhWoI7i1eIxFW2djHdRbpoYEvGZL42dAkQ-4TWHuB5Pp6-EhplzFFftby1w0QKG2ZjYbi643FNlZp3xO0xcx2hUfY8wtIu69mXssL3KQMbfEsxwpsFwhLtZgn58MvQr4ghkE43IDkxZmgz1Jn1DjiO-RZjy8i6-bX1_eY6OurvZ5Lj06IP_wzlbahYcsoVgncpX-H94a-ax722ZGPqNiTDmT8XDKHKqMLiGBqYwRtr9gO_oEuB2MtnhmuTRH5M3afUgZESmu1LjxsiiuEMSu0fAFXODEyQxjaZ2_30FIVkem5IxyQ2HvwvyDfS4-wdYniy0Y06iGB8BedlBKjEPJ-dUKoIlqKcYNjt_TQugQcZ4U-e4hSsVGWY8l8xj0"
-  },
-  {
-   "titulo": "Tudo o que se sabe sobre a morte de Filipe Catira, influenciador com 1,7 milhão de seguidores",
-   "url": "http://api.cxense.com/public/widget/click/NoiAWmix4dmIzYwQk1Op470lzDEDLfXEPXfkFVE7FFWywReLKu0GZSOrp7nQY_YEexOCRGaiG-HldOaZRPg1aEOjJJj1VpLYkzkhfGx4W-eiJxBJipSYmCTmhG4Sret2y2L0vN1J02o5I04ElJP90bR6QtWzOD_0x9oFEVBCE-ejcNKXWbJOcOzKRSTtES6gPyIzQucegpc5uPaRoUeJSxZ_i0384prozfx3s7GnpBLYl-RB1eybDscKdRfVNRS8w7ApzHZQCsxyAQPOtjkP4Wd3Zn761sy19GBZSCFhmTTz5irGT27z-zbo2HwwmykMi5usIcegGmKtC-YDSsJ0hPWMtWMaqHRZuQO-MYeHsdmc4tjbdc_RPzY7CDvugKtp-AV5ibbodSVmWILHc8XuKkc4MUsd8sAOdRwLJGUP6RMnck0Wkt5hyCyrdG1NhjBTfuIX-oG2oSwJRs9K3WVOkKU1Ta7A9-qliOq0fJ-5SEKgZuGA_og9dSplB5d8nFQB9LMsh60Dzlg8_2wwd847PsOVuoXq0wXGOuyWKkM1rljabfxJx7NZTc9TVDAgcU-pmhwcWpSHfpbnlpSiAngp5ZpNNLbiWfeJvT4cnR5Px0qmD5XhpNJzGPqPUvxZ4yiYXNrclAr0rekXr9G_rawhozaJgMBnEBxdw8YeCHKdCfCSORPpSVLmR51aPo6o5Q4L3NxxCuQnkgabt1OZCzu0gOMe3hdXORjq8kggOsUk3Tmp7u2BIZOGJ_aiVWwp39oO75geLK8x9dwABR76820FdKcasP9ZtD8wyjgpKXiv0"
-  },
-  {
-   "titulo": "Morte do goleiro Diógenes: imprensa internacional repercute acidente de lancha que matou atleta e familiares em Búzios",
-   "url": "http://api.cxense.com/public/widget/click/DKfzv-b6ux47Jo4uR4OWeodwamIzOPpDB6j4ZtT1AvnYnT_MKQ_G096ohP9AYYvb0wVAm78xDsgm7oTwK8YEW4QzB0FAtBDXKHOQJjEcxityqS7qIbv2FGSuZYbK1BqS5Z84i8Mcoo3qaZGe4SZNPmsN4ckltRacRK3PfE26GQ4yoF7rw7D2a7bjQ6biS5ol-yJ1KHZuzILZic_j--Xx-QdZqTQjxt8V6B59--U8mXp2ew6rJ5aFFAruyvuuYyfcg-lwVKlxQRn9M48bhfavWXK94qIs95howcYfvjp6GNIbIlXQUKmqY1UW7LYDJwKStVFurCcHcuBUgK26vPXVaDGmAQ1RuqD4E6p5L4yrBeMp3SyzQDo8LDiP-KFUXoy4EhEVWPx7coC3oOkurpf_CPsE0LH7yaFj1mllRa2c0cLqH2ZSEqQCa0VPvHQKbZlsOpRhCgtQjkHfQcFGnkkaAtt4X5GOE95p4tkzZ1cMOmnDl0St6lm3P0hnpJiJ_MNwBKFsKsAp5wMgqzZJr8ySgBgWhAorwAawFof4KRp_MBGzkdifFRibXY9FYPxxzCPYLmxY4WBydZxfDMj0wbvf-cXZfZnvA6eH79RnE4t5ROFFrt84fD5eqyeCCLI_iGw21KYforZ_TyvYXAVGMhRzEdI5qq2m3ZTbDM-aRkwbawiWb5xlWHimAitizggFcQpG4SrfR5tVD9C0j9H3vw3AHvtVkWa7W_AIexsXsc-O42SBWSl2XflmjFrWwGC45MIiyK7NnUVPhmFRGkhZaGs3brbKBR9_mfrhG2lNHRhY0DewTLO4FlaVr9DtQdYFgfodZQY84M961g0"
-  },
-  {
-   "titulo": "Rio volta ao nível 4 de calor após seis dias no índice máximo; termômetros chegarão aos 40oC na semana do réveillon",
-   "url": "http://api.cxense.com/public/widget/click/wS2711Lo24F8GhsUvEApOd2sVEYZM_U595aMsknbZnJtzLGb8Gqm1yeglNdsZOQ9yEa1ybeXknsbNB1iodns250lkpxQuoS_I-rudnCgKRBLODHmEat1yXahJAYT9LQ4rIB8PF-EG3McbGRV_E_IaKmA6Aw85oDvOX5kexHInPYq0VnH8UdFnR8jPSwUcFl271KxhG9gQUwvJMRxco9-QRMMaFJccqu0THmBozlgFxIj8CsCBvQqDap_VOPuHWhy2GMQhTGFJduuttB6sifDUShHIBnh7sI32KDIRYTPYk2r_8w9rLK81Vw8Xr_PfRzcSEx_Qva4AlZdS1kV_eEIb2BEymuC2oWjpSXRaH6ZseSctMOJnUA1uU0Rq-FhJFaRvjwBzGHyhezcWO0BmPfypVnbKwxW5AlCtvAyKWW45262Csev9q-tVUmOCc2eWtu3UJjSqSCVEgyWynVQX1yu31UGCL0fCKmhfLx4h7mFgbDtW92IMw7bFBiR9d80dtNiwCi2MILB-sywnBkj8nHKzCBTHlCEjTeh1dEE3myaHWlaYWSOVT6BuNsCOIx8RvgEA7rjjNeu7c8l3IvHBeGcmkmMvHdlfa9TYhwEN3d0wMo61Gd64pQUiAmFNc0S6gwoVnRtf6n2qqMRlySJGCRRyln2GARqQ-PAAAgAmfcKSXSDNA0sDCsl2ZjXixoIfzKZ7RkEjtU_B07iAX2K4rqw-vrh1CluIjcN1BiIIlULCbmB_62qxyg_SaFyIGvVKFChr97TGISt_7Mjf4N6r_PMcgU0iCD2xRQRDkwS_ZfUlrZrTRz7FPrfafjyUfDlkeCZdWU0"
-  },
-  {
-   "titulo": "Em pleno verão, veja o que fazer no Rio para fugir do calor",
-   "url": "http://api.cxense.com/public/widget/click/Z6WvmbYxzxamwxVL8eVOSbkMh30KF_nOsZJLTLBAxgZtjl6a1UcVUCA1nHRBXcuApdL7IVZvhju8B4zIWvUDAryTS95h6WzAWmB8ohfauqyXA3XVCxBD_gG2w3R8hnwr0p6wsa7eTZUzXqPbQacKX2yWFcRULh6XWDKGZT_jD86wiNNzAwW8BV0yiTQM487c783j1VUqSNehfPxkgXqfZrVBgwlgSojf_kdEUY3Hw4VPvdbc_daal7dTgVkN_HkfnR8GBtFKsz0LqPXs9tXZQTLy_zOzC8ZVs3Gtit2RwS6CLmpl3oEpTJT74Yk-ua2aRhx7nMZk4JRBuS5BEOVS_8xLWAAoZPCsUpOx1hYhibYaDx8MeskSteDbqFydDIN_-goN70qvV-1XDa1cB59Qf9ULSngWcxqjCddqm2ZTjV0nBMbT85FUoeoJ38KQy965b9be89dUE2ODj1x1hCv-FpykRNf_RZwEAhmoPUswBVmFo8ky98WVWXu1kEttjf6qPC5AmBxUCgti10hYzG7WehFSZ-2mIMPc67s3ZgAYtJzflSmYHEHvBT40xPPUiHDQY_dnJiI14o-VvBy4sfoF-ZsUcul-w7ma6KrXcHSpAGzqd0ZBBhGbH8nwnyVL9At5EyH8L8SnbSqM4kh7E93olAj-hViU1SSA_GzkzM0NpxYk76EN6PRAF53g-dLDpTbpZic7z2rOWwaPxUpWQpoqtaiIJYGGWbcQE5gbCubyELETmQ-7xbO7Seew0"
-  },
-  {
-   "titulo": "Nicole Kidman comemora o aniversário da filha caçula: 'meu bebê tem 16 anos'",
-   "url": "http://api.cxense.com/public/widget/click/-T4Xdg16gh-6ahq2ykL7lR7s1QIzWpF3rSIFNmIUyVYwTzs9bingJU8HzLUWzMh5cnzDNg_JHPG3Sa3F3cdwPT-FvHQQcHXrvM-3g7U9E1EF6Q_6XCPR7ZeBIX2LZumVUs_yhyiaLFcdFKSOX_n0H_eFOj-JvD8Gwd4o7WjqKXQbqAaapB0DbfZ3nv_8aBkxg0S7kj46-65Tf48G7s-EZREKLuiTHKRGZ1j_hN0joglN21cP1PspprrHlgN6ARM8GNm1emGnvDK-WIZUKT2ns-jU9NeYlpc7dVakJ3i_yKt15C_eb0EkORmgjr5nZnlUq_BU3pUA4-PUiviB3nruiQWl-GW_IPI5wkS49W1wcGGJdbuFvu5qTS6jfZouyIMVihhZbmARFDiBMlTufmjP1zLsVJsDK1IQr86W_C_9eSa_YzurT1oDU07Icqom2zFNOcqtZrE8ZcM1vuR1llt_a_85WAawlUoUN9W3G4tJxVzWLRxLWjTykElvySrYC5TApLSo0Tl8vgS2Fz3MEQ5lp3Y_STLfGt4MKoSnYIg6B6ZM_KE2BXLefQYZrUhN2l0VjwEYWV3sWsIelPAgxsLjkXt_NcRjwC-R347PaqQp5OTLInDvkewp82QTgxPXA9yg5PK-pQ_0lGZiP48o9xU8UtBML9awVlPojMk1LfVWgT4JTP-5hiBYAabLrNblnuFfBqp4LtjCx-V4PhQo8_FAs3Sdd94o9_6H2p5aEjgfxUdkJC3xDMRAvT57mahXN9YpvNnMDmgeEQYUz-9Ycg0"
-  },
-  {
-   "titulo": "Moraes nega reduzir pena de Daniel Silveira com base na Lei da Dosimetria",
-   "url": "http://api.cxense.com/public/widget/click/TbyBw9ZETGSXWSUOWGab_WtojePvZbkqqh3YSLU-7A6bL6P53upOHyNu30NaJeq-NauEgy61TLc1q0jMbbaQ1fKceNIIEKYb31pdZeklz0PTrOe3e9M5FIqm9CjHvc_GK96jLI9ToDGgyAyLJEcrpAiMUGdmyzfgqHNtm_rIFAJK2x9G7SaOL-g2t793BSt4vvPNma5e6oMwU24K65RLrbfQbLEHEKrBaUxXUk-0KYlSncC4rukDHz7T9bvBnGnpNC24DfLRk5tIALy5m9KQz1VeBKI4qDNJv-nh4xJwiDCXH6yEVF5YIAGRTC4ZmsIaC-CotsdJqlhIw2d_C3PmX6VLGI7MdeqjyTYSHeLD-uGojEDJjoACOcgpwgzD1epKjGYe_iUBuEn9zPVQflpLSOLkK6Y6buJ4z0ggKROts1vmNVaUBtrW1XF5AMEdJC8F3D1vgOK7JR6SaOAl0rGvpg2FoqeNPSfKejs9txUtVNav6x7aG_jNwygituRnXiTJsFB5fBbNDCcLLGWlOGQrEnHQ5PHRbDqhGUXT4eMVAelgT_rLOzDxXXB1mKtKPDTvmPjp_dlFP4OpggSGHAxhnRqMYJB0tui_zmNUNReRXFDR-XtEy83ovtTi_3ky2_2UPuaPWet23reY7HsARC4FiHFz6c9ifTWvvPeJQWVUBZe41twR7cNgMnQGfoahYnL1MgXajbSL_DjZuC-HyC_6v8uG5rTl8fR223jXura09L2EPC4p8o1XRadbGsEazDRf5QYC0KEDJITLRREmG5k0"
-  },
-  {
-   "titulo": "Falta de luz no Rio: Cavaliere diz que entrará na Justiça contra a Light",
-   "url": "http://api.cxense.com/public/widget/click/R4ih8RQQ3vqdq7IJXrx0RHfVNzW2sB2zO53eaf6ee_9e-jnM1mdFfBVShpnbq2w2LXHJd643jvx2aM3pQG8Sa2UYC5PLbL_sAs_xEEdfpHm82fxQJ9jSDlWMYT1CdwlqsvMvqnmy8h-iLzjqVa32jN_8q5ypmdqIT-j53HTsYq43sjMAFB8KATLRJaZqaqb8ehf-PjuIkUFAIpWgimHAmSPN6_36i_Wy2BD4yP4qumrevc_oHobcefdv7bzb8NQB80UPph8LIDBym2nbNnyiPmoPJo1yBDeS9Gzvk5TLJploK2XRY-cHz9K3O5LtT_5xWZQEWrNZqywOjGSEkw5lHjNdX-cQ1dOaoD52gYcIG0J4lQ25P_Sw82wNhF8_Btm-VhDOpn_5X0XD7xOWOxm3Y5F1oz9HnFUFPj0AbwFul0ZrJq0_xFPvfKFWEK6VRdLd53SUpc7UWIDRG36vmqeCJzQecQzHXnDZXt_lFudeHLOO0L_EfX1JKtqEY-XHf4HfuAIMbQDnyM3wJW0gNxXQHWeJbs4V7DmHB-YOrBbtmw7uDw6pLW4WJa1uKsh4tCMm2IN700ys55tEcw0mGIONiEM6_MNcBLpJgE1E7xaoHWo96Bx-EaeoDs4KL7DLUiJ1JU_vKfrYvurBsPhMblZnJKiyI_TBhDJbQgD9XB4Mbh2URfCD47o-oswG0PkeZagnt2RZ_zucx1s55zUbfXROfrWDjYd-4InRWTEUwW_9nVZDRcIb2XGIElLndECLOEZYQjKBDHdcpg0"
-  },
-  {
-   "titulo": "José Sarney segue estável em hospital de SP, e médicos avaliam transferência da UTI para quarto",
-   "url": "http://api.cxense.com/public/widget/click/EP5Cmeuh7DkAE-uPoel8H1gjZjcJlPcsyCT0InLVeWRogtPoME3mheiHuLvkNkCxbrKSSfbgKinlDxDh0s9q2RlXM8ukOA6iMXuzQa48fTcpZjcXfANdkgkFyy4c3GrzzStjbhlm30fzzYkyHjagUWIY3pNcPsrX7qPRTC-POXEJxtaqUOIjZ5jMdtWqdN-aZJkIGRvMhOvfi-2erAbIF7ivRumjlnYrWfyVg2pBQjIo2rKJs0z5oIDz8CE_Z-85QqFUhEzWI505mpbHlEUiy6sKeYkF3bH0SYMAu_6a2gWv0LP-pz9OnrrD7i8G0b8QtvM2wFwaB3dYaVU_EaFNFO8TBYWj4_ujZ9Y2g9bcIpmQ9eAMSQ9o8z8pdQE0iSZb78S84mqSKNRlm1eNpkADYcJfg_iwxXxD5H0cFw-jeNS0B_aAOnLzKGgzWo2xO9lpzpbpzfYI7SQyjri_pKhczorvsKUmU9pZGaRbdenAHrQXlJxqb_a_Edr1UpVCaw1AHt5Cjk0Wyicn8ujRofIgNhkgBFabRVnAU5L8iZPWOIEvRMqsawvIULAco_wE8JxTYtZQPpmk4yEo6WfwUp8U-CnmSt6bXChJ2I_J3zt4vhEyrsn6xpvamgx-GxFYSLlUthC-FZc-Tm8qXD9yilayB8o9r-cGudBdPErzlEt2pi7URagcGsWtCsJaMNKCtds2SMJ4INyi1FKfkxfocL_5yQFSxVk8EFu97pbtIkRGE2Pr85HwbSUNYzsCblFKl0Qua5sZhO6Tp-cFMVpdvCd-jkWsPia1kLOllN-3C-9Ezre0RWg0"
-  },
-  {
-   "titulo": "Quem era Vando Lipert, ex-The Voice que morreu em acidente no RS",
-   "url": "http://api.cxense.com/public/widget/click/-fSMrKrclNgDVsKTN1CkEqWStKPas0O1wK95inyB_vvQVVFspA-6HJD_NbqnNGWKpqFrgQ0uPmFMeC65-WUFOJJZ8n4JoA9cCMixZnBVfTnIKMBblCy2qTD3pmsmp4cTB1WB04AXQmOXNpLvF2Sm_r0aR6pYS29coozpjvYgF2bGZmCCxwGPzmCkreVqwp0iyWK5CblXtlBBC6SSn5EKYux-HjsxWBgGDQxGRy4UiN6anjewvXGab97UBNutDW1gRtCminaNWeuBP8Vt0Gctf4VZl8J3E-66eNzX99TrgNpNeK1WnfVEghxPkahRppK7fXgHu2sPImHuXgxMCOI5uxOKFr4VSxIfvGHNdDPQIq2bIKrb6BHJII8A6r82MZ-h7OJgj03i3j7y8gEasRgz3T3EeaGBPXsL8ot28rC4OxDZzrvr-vCYYUvh3oUPYXMz0tyQeYF6T_AomsxOG7J9MbLsMqiYq5xrvIMBTFWOkPn6O-2l2Kycox8QEP1MauwK4qbmTxNl36ULEiIxmai2lxYw5PqTen7bPZ58qnAqg65fILqm6TjWulHzwEl22u6VykbMpAVKze41T9Pwuk3hh9Je7SzfbYrvj4wPEjNZvZUz3PWJiXBPN4rJas_dZSyaCs37soQX42aV_WceWjF_nqR_vtDE7qqsG-l4ambqVmn4N1z1PBiU1rBoxfTCBKfR7uyuwFV6-N3RB-yrFkisR4DyXe90r84UFwYYq-DU2M6iY6xPDsjZrz8wfAnSatAHl5Dc0"
-  },
-  {
-   "titulo": "Lula vai reunir ministros que vão deixar pastas antes de nova leva de anúncio",
-   "url": "http://api.cxense.com/public/widget/click/VoofhkzsagFCByfw8JdXDHu8wHkPWN_Dv0mtSosuIpMGecIva0fm44lCl4T5KOTuYRlGCuK-qkTS_QnLzU36n45ueDmcRAH6EF3gK5LjQg9fkUCLMI0k47OvqFq2gESXOhmhT9val5VeN6XMAyoNG69SkjqSHXJ0HLq4OKvDCd3VdLuBFZ6l4nT1wOTEdPPQwfxlPbBLCEJa7yDqucoqN9XEvFB9DJpf03CJ66G9HK-zoeVj9BGoF6zJs_lBr2AeWpCYpPoatC5eUBmvxFjjzee-Z_oy9niOmG-TI5pK1TzJeqFmBXB4VSNDk_5vemyHUvq2be99Z7B2u5BlCPdJHsMTBHw5rj9DEUsYlpf3U1ifeIDd6jmVHDsrbiKnA1kqU8Ntq7C-A8ACM7wDnBpmyJ4lB0CFvAAFRVjZykjwtMx5i4zfmHc_Q1qmlgh7MGs6csV_2MV9xOSIURujZ-UAj2qgUtAyDcMCSHPmmLHpaQr-XH1vRIYuq8jy6YJwUSzDmLNbekpeURcEXApBhPzcuDNADgdvrCAxrWLfNeWr5nvHPmHVGuULnOG77a7g_FUB4zhevI07ThRBnwV_aNjRARiNdxVm9IprA-vS0kxSK0sxMNXyh0l4IDrnT1xAXfWbYCCA6UEqm-aljBTkhw7aEVz9TFFDFRoNeE6dFWYAV1M_PVOBUZBvLwUm-OZif9pOxkeeVY1JN-fNaK50qqXP6ei3OIF57U_npWfiIDWCA9rgUWKdslO3X9yoGk7TBmePMsRNNObllGriYCguQJGI8ssk0"
-  },
-  {
-   "titulo": "Você é 'rolha presa'? Calma... Às vésperas do réveillon, especialista ensina a abrir corretamente um espumante",
-   "url": "https://oglobo.globo.com/blogs/saideira/post/2026/12/voce-e-rolha-presa-calma-as-vesperas-do-reveillon-especialista-ensina-a-abrir-corretamente-um-espumante.ghtml"
-  },
-  {
-   "titulo": "MPRJ cobra medidas emergenciais da Light para solucionar apagões em bairros e ameaça ações judiciais",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/mprj-cobra-medidas-emergenciais-da-light-para-solucionar-apagoes-em-bairros-do-rio-e-ameaca-acoes-judiciais.ghtml"
-  },
-  {
-   "titulo": "Justiça determina que Prefeitura do Rio ofereça água gratuita em todos os polos do Réveillon",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/justica-determina-que-prefeitura-do-rio-ofereca-agua-gratuita-em-todos-os-polos-do-reveillon.ghtml"
-  },
-  {
-   "titulo": "Morte do goleiro Diógenes: imprensa internacional repercute acidente de lancha que matou atleta e familiares em Búzios",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/morte-do-goleiro-diogenes-imprensa-internacional-repercute-acidente-de-lancha-que-matou-atleta-e-familiares-em-buzios.ghtml"
-  },
-  {
-   "titulo": "'Enquanto a multidão olha para o céu, nós olhamos para as pessoas': como o GLOBO prepara a sua cobertura de réveillon",
-   "url": "https://oglobo.globo.com/o-globo-por-dentro/noticia/2026/12/30/enquanto-a-multidao-olha-para-o-ceu-nos-olhamos-para-as-pessoas-os-bastidores-da-cobertura-do-reveillon-do-globo.ghtml"
-  },
-  {
-   "titulo": "Réveillon 2027: Justiça obriga prefeitura do Rio a fornecer água gratuita em todos os polos da festa",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/reveillon-2027-justica-obriga-prefeitura-do-rio-a-fornecer-agua-gratuita-em-todos-os-polos-da-festa.ghtml"
-  },
-  {
-   "titulo": "Tarifas de táxi ficam mais caras no Rio a partir de 1º de janeiro; veja os novos valores",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/tarifas-de-taxi-ficam-mais-caras-no-rio-a-partir-de-1o-de-janeiro-veja-os-novos-valores.ghtml"
-  },
-  {
-   "titulo": "Caso Diógenes: Maioria dos tripulantes estava sem colete e condutor 'se desesperou', afirma delegado",
+   "titulo": "Maioria dos tripulantes estava sem colete e condutor 'se desesperou', afirma delegado",
    "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/caso-diogenes-maioria-dos-tripulantes-estava-sem-colete-e-condutor-se-desesperou-afirma-delegado.ghtml"
   },
   {
-   "titulo": "'Cavalo Russo': conheça a região de Búzios onde ocorreu o acidente de lancha que matou goleiro do Santos",
-   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/cavalo-russo-conheca-a-regiao-de-buzios-onde-ocorreu-o-acidente-de-lancha-que-matou-goleiro-do-santos.ghtml"
+   "titulo": "Quem é o condutor da lancha envolvida em acidente em que morreram o goleiro Diógenes e mais três pessoas",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/quem-e-o-condutor-da-lancha-envolvida-em-acidente-que-matou-mae-baba-e-filho-de-goleiro-diogenes-do-santos-em-buzios.ghtml"
   },
   {
-   "titulo": "Réveillon terá operação especial de ônibus, com linhas para as zonas Norte e Oeste, Caxias e São Gonçalo esticadas até Copacabana",
+   "titulo": "Réveillon: linhas para as zonas Norte e Oeste, Caxias e São Gonçalo serão esticadas até Copacabana",
    "url": "https://oglobo.globo.com/rio/rio-no-radar/noticia/2026/12/30/reveillon-tera-operacao-especial-de-onibus-com-linhas-para-as-zonas-norte-e-oeste-caxias-e-sao-goncalo-esticadas-ate-copacabana.ghtml"
+  },
+  {
+   "titulo": "Tarifas de táxi ficam mais caras no Rio a partir de 1º de janeiro",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/tarifas-de-taxi-ficam-mais-caras-no-rio-a-partir-de-1o-de-janeiro-veja-os-novos-valores.ghtml"
+  },
+  {
+   "titulo": "Passaporte do metrô para o Réveillon de Copacabana esgota; saiba como ir à festa sem o bilhete",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/30/passaporte-do-metro-para-o-reveillon-de-copacabana-esgota-saiba-como-ir-a-festa-sem-o-bilhete.ghtml"
+  },
+  {
+   "titulo": "Hot in Rio: como se dar bem com este calor insuportável",
+   "url": "https://oglobo.globo.com/rio/leo-aversa/coluna/2026/12/hot-in-rio-como-se-dar-bem-com-este-calor-insuportavel.ghtml"
+  },
+  {
+   "titulo": "VÍDEO: Câmera flagra lancha com goleiro Diógenes, do Santos, momentos antes do acidente em Búzios",
+   "url": "http://api.cxense.com/public/widget/click/Z8iWuyq-hK2WYxQJ5TrgXvPjKBHkPoeyZ4DmlLK-WT4Kx0faGWb2U2XIhR6GGy2KzDA8eZxHb8LqNNUqqpNT47QzOictcoVnnbjOUCHpgkq6d0xbV0Mbb9MA31Z-ZgOg_c2toLhRVvNFpK0wf6_VnUI9zTUjPiliDPjRW23nrt45IpAzmK6aT9inmO8XzkbwIyaywzsb6yGZPxsLm7jcJutFD46Amcp41_IeasNOLGL0oSVg4--hJGgDr7NwaxicH_BYN3rfDZPpxHuNn3hf0RX2pXmwacY_VxlYMzLQ5kXHvji1cyIrC-Trn2xXO6G4mXFGDLUfE38ypkUoDT55ISe7LdEXiBQIzVSosQi69OQx62jygSGJX9FYEr_eIt0fdlgueW8c6cFklPOTDdQgdoZB4PM2wk0v2Wr-dZNzeTDrPB4efK9tqc2cUwYw_dHK5OB-BVeqJtAjfQmSe1ff01dviiNR2Mq7l1RoR61ZyWkQ3cNkCDhVYGKCZ3f6XNHawzwIoLJYGAmFCpfmWyvwM4X7U0N7MH0bTH11WfdWlZlMsKS-HZNL7kdppm3pNRKGpP7bMg9CLM8j74QgGuB4cT_F1BKZuwVk7FrN315CVblCuZv7RhoUvKSqUIDtNp2hAIlj1Oql_5DUE_jiDbuYUxy7lUkVWtev2CqkGK8UPmZIf5vDvy_XCRbz1IAS7h9k6dgvKdNgEIdSQDvE6Mgs_1GX3PCuCjx_SmG9v7atYLZok5yl9KLtw_J1fLypD2bb6Pge3Kc2XRYtXM73w6y-bq4MCErNaPoma3anNaREtg0"
+  },
+  {
+   "titulo": "Mensagens de ano novo 2027: veja frases para celebrar a virada",
+   "url": "http://api.cxense.com/public/widget/click/Bw0yQlrBfWY1hRad0VfPusaZwVXRavpBRStGCZJnhQwnP3Ig43cpTgx8zzqy5V_U7w8c8Pz4-SNQL59d7NPuLeScIdiWR4ZENUNlj-G5x7JzqyZzRbT2C7oarAhGVtxD4oFh-PTpVTbCJew6AJfnLi2Nw4rO9orzWvk3jaGjA0te4tCyfQJy7U07Yrwbo4FXCHZY0SCYjO5F-LahLoICm1t8HvCkHZXRKnLSoVYXd8KU4fVkD6-kJiVMxjqmIA3ojKee7HXEQYvKKc-fPFcmETYxBbIWA0HdDjIS5YZMNfbwpRMcJ1ixBe_SxKXnLqNmreqldPn_OqJNuI6hIUS7LYhfSCVIA77xaPSkwNzNBOhTCCG6gI4s4Eh3XqRpCiCWRxxbPohBtFrgyw8P6JbbjVfKPmjvbzbQEVjAvHVLou0pRF9klQs6IfUQ3i-CnCu_C6_mxNija5LgN_kGjOW_TovfaJ-dHNGyDmSKM6qZ_70jNVj7YhJTT2YAxhyz1vuCy8tXq1X3DkPyZa_BlA-HnicJPE5OzH9rtLFj5teRYPiNi0DckfMPOQv_aVEKaBuO0M-AJM3lAcOfge2mq8lR4sbEbFgeh-JahjpwVbegg3wMZlX-cmliG9MHuiR-B5FX7gNPwIuFPsoliUFCQn5FuWjJ4Xusyoaa2dnRzNYZ5SbkS7m5q9jw-uK79W0NmVMJEz4WG2rmtGEHJOZAWN3X_A1Bt4Iprpa4_WvCcul4x4B_B6xRy8vmY9_ESgcBv3lbFZAeJA0"
+  },
+  {
+   "titulo": "O que fazer no Rio no primeiro dia de 2027: veja o que abre e onde passear",
+   "url": "http://api.cxense.com/public/widget/click/pBdz7C7-y5rvysY0P_1snUeSOxpdf7VPjpMKP05j5sVpTUAVGfcAV-TS5xdFxKzOf8T7W41BWbNAbOk4jgz0yXG44oDhssoh5-5shsQmo99J5f6rAz2MOrIQwXH05VYeLCvZhXfZWmijOpTqxAda6c_gisjRyynajdnpozOsF_WkvWCwXpyEl8xJi-eU_HXzgeUQeu7Dh9VvXQ1R8A20H5nRNnUsd6fwV2pX_DMLoBwbT3gtlJAXP7iO5O_PaBLJLRvqEPaIOQxnOCPVS0tX6gMcng0BeKuQB1XYTwGY2JDWyNo6f1KpdKK1ALZfUZY_Zm7OfCWEFih1-JxswX40sL-BlW2TPaGzb5G13QUucliUbHRCStMysZTyHANVODe7ybHjf-NX57LtR02qgHTV_skqhqVD4MUmDorUDEVrVdKZ62uIgh9aLsnNGI69-o5AkluIOrIMm6jMC7M_JpZg54S5Y06OkiRqg-XToiwtwgWo4BDIgdBjblUShYTpu-nH2zikIWRpYEuVazIcEzivj54LT-AX0x52U4VBf7cbMvyW85eyfJ9kiJ0whVyHoPJFGQt2a6q4RRJhQLE-oPgTbxgX5Pi6UJKjiJKklXR7LhXikKN4OodscrzNzI8z3i0dIlYDomhsB-1XYTvRAgkgW-tzzWty2OPQlCtb2TY2CjKtCISz4xBii0NPd_pCFc0AZfcieSSGgxq8T5PyRmf_XjuX0pQbKWAEPiNb8lDwFBdv7a31BWNMqncKSPFWmdKLY5iW5zOpmsg1plKP0"
+  },
+  {
+   "titulo": "Caso Diógenes: Maioria dos tripulantes estava sem colete e condutor 'se desesperou', afirma delegado",
+   "url": "http://api.cxense.com/public/widget/click/k3hqg8e1HSrHVMoAzpLfJ3W5MRskTY0ZwpwvI3XTp_1IrTaR0nFoKGHX8u7dUkpDCpxxPrGMLnAPeNR7zrfk0MqNjnUWOFm7o4xeCU2z9W_wv_p9K8YVK6I-GMvdZcrVMaqZx5PNTjFLOVhO6CmoxIH8UyXzW5TzQz2hy-7iZdfWi_3-5NLvJNZd6AnJgpgS2rsOgtM8ltPnGwuUmGoke3xwI8b7WIRjfUd4_O4-Ay16UBhnifgBXlnpoQl5YFE4Y7szaHy_EoncA6U-GDSwlie9AV_adqPd3usaRH3zVfo9s3BOl3VNj_crH-Xdvx7PTvcR5ydhwe2eroYQNUp1jkPk2RRcof_Af2ogV0MzbXIWGb6F8RRujgSdyqFvOjdANS6tiwcL2rrvg3gcWjqhztss0rCZz-gKGnUM-JC2Nu1KkOYZpe7sqoSL8Owt0T0LTiIpGXOnBysTN8Vvf0wkq2WmlmnZSEjkmh38x4l_bGuaiGew15FLjfzx_8gcRRHxxrRMOU-tiZpLAqN25rzC6EAWmkzNpXXfWUGS7pxF_yOURmeATPlk5mAPMvs2TtwTOZjCUd6Z44aXnPGqxvcH38ggv_h0iFpD1u1A0e9R4MpC01C1TCIx36qe-CtvZ9QC6keiFe1wWZfpMVou2c9tS-ebz2K1jmWSNYlDdojZ-QPdGvBJYHgTI4d6s7rXu6LSJVxgR8fDohzs2hAzEyZ2zqhsjXWWVQrYFUP-Gb9gs5zaPR9bJ75A7vHnHesRud73gvzzDu6egIePm9R_kh-Yo6NP-vHZV76SrTqKwqZxFZ3b0"
+  },
+  {
+   "titulo": "Autor do Praça Onze Maravilha propõe um Rio com menos asfalto e mais árvores em meio à onda de calor",
+   "url": "http://api.cxense.com/public/widget/click/qRCpP6iH_7V1zS53LBoe43ZvL1kO8zPLFhU62M961cc-n_7G75NHrzdVyTGYAJWvsxD1H4TDWQWNM0wq3Z8DvJVMqh8uqFIxaPRWyMlwdc1oOaZvG6NM51YwNZ0KDWbPSnq0zIr6OIle-7ehB8UwVu6aKaxFJiiJYd4-XxenoVHou08o8eKdkdlEx4H-b7tXvhOlBhxCEYs2mKtYyp1DaDzxC6ykL-wAukevKiWP-AJL7ob7czv1j2ESpNI2KsJYOj6zY_6jAIUHK5Irg6be5PlPtARy0C0cu9bcASBkN-1TLFn5evJMqQblHbFU6Y3A1Vvaw3mca4GeV2wju9Rgqtf1MNxC4DiQcNdHvttAftzRDXKeUiujsweCqbaOPcfoZ5MKc0DZn02RHDaTyozwX6a0CmZJ1J8eidTEMcPytlrQV4JD08lhbGKp0SZPnPEiDhj0LAjq1PDla6UQM2CM0sXh-tH_KokIbB8RlkhZleBbWJxwvjAdg8wkrHhh8pqIhhtnxYxwl-svuk9xBdMOdWKM8CQDGCvPz3rtM8lS7ODle5xh0Y-bPt74c9x7bSYujeRi98AUNrV_f_evRcux_OqSkGwZc2XH5uRfJcBj__z8DUt3_0Xukp2LFlK5TsZaP-8UpFLjxaqQXSe3WfS9cbbcz-2i6r0vCOo94HSHttxP-_O6KbZdiTwJvNp5DN__e3NqI0VwWtSQGr3ZyaRKPgv65jbNHcHa4tGpBS_wRU5H_LBqdlmFFlM31-EELnlekFuZ8ErhpReSZZ9E06ysdMfR3_gfMM1GrMotGhNiTS2YTxc8HlfgIhdb-r-b_x2E0"
+  },
+  {
+   "titulo": "Quem é a herdeira mais velha de Gloria Maria que namora filho de Drica Moraes",
+   "url": "http://api.cxense.com/public/widget/click/lWTbJaH1SNWb0kxs79LMsNpNovEJMXXYYvWEZdK7QSz6ZMVRbizgCx053vI5Fmlzvv1r8fyytXws4-TE515kPdlehqSidSDpeWl2YqMcEe_M6Mm7GdraKSU1DtO4xWdeMbaxcOhl-Pm4udRwbHAQhOjLlRtLSNDZL49m8gdEkMNvgFUCENSvStdNQOQXh-7U1Q1esKXVuCZ0D6OuqR6Jb55Guq_xhwHiCqn0RFRUQgyXqBvzQGL_3gw9Kt_k70zidGCW7wfTDFkGN8NeCLR9M_JS77DUpfoU4eJmYY76gjF_55ahKnU44PafrYi67PkgMps2yGT9XnPPOqMpRLkV0JIH70QfjElrNXnNrub6E75t3UNHHqZCrUu2doGHPtsKYZ-GFhp7SQHFg4-vIA3V4uMnMPg-FuxXZCItvXL-69R6GrOGnxclpRO81iY6A87e9q2ufHoqghxoBNZ4DnTVwphvlPKmgSkMrNzYE-3GVScZi9cmFVa4Rln9b-pohHuPFrjt2I8bFxORK-1pnhUMwb8QGKG_EnM7eo9qUwIYCgIQgRqqgrUX8JojoSwXh1e1KEM9uLJgceyguyy7_PZgLv4n9BDjEmXMKO6A549oiS4dogDYa6YJwwmPLS-T7prPv6EmDVty-95y4t2x2Mn20fRiO8b-f0jEEAMnuLqjVBJb0n15-AlhZtNON6bUXCLgXSCF55IbBG-Ua9FOCdb_IZjYkMjmS63McjI4CLDYNGbaWnxjMNVHkfsXDSLvf9jRHQfKfulBVm2zz4pL4j-NIxBq0"
+  },
+  {
+   "titulo": "Posse de Lula terá atiradores de elite, sistema antidrone, reconhecimento facial e três pontos de revista na Esplanada",
+   "url": "http://api.cxense.com/public/widget/click/XQuwt_ru6VLwfux1-H1LrUDQWSEp4MsjPC0PZS6rvja1VqraVArnytbvtYwmVUwocvnwRHDtdv--WyVLBnJOFfNhTmoUxGtj6qiJt8I4KadQ9uZgST0Q4UHmqyxK699MrCzaFDYMgOEQJFgmwLzDcAQ1G-j2o5INbtm23eucv36MuJrPHRTh1vQST1ZP70I31-CXAnYtCoHau9-sppoquZgrYKkDx3zYQ6b3WzfKQ9LpYTBx18ywkXT3kqmkNUrjLl9Fz26YTvu_XZMguj9MojDbIGpGjsw2chwEJ8JFSmK3kyb6ym62fLlMtpNzMFwj5x4dKRvDc8fNma0M53uiV0wDwsR-tvpi4TBmzH83KPZgwbYzeKDK7etc_b4ICOXKEFE1FfTfzP4JtTvVrFlkeu6p4TyPpIurja5Cz4soHfZVzJTZBCO2rY65x7mQwPAXXY6A90bBj3TzqIDwELKj1CcWu_N1meHBAESuda-rEKAB5MgZEzeSwp6BY71RobY1fgPqs0A6iv49_o_gMfmvApnBqKaak-PJhsqr1LeIfkz8454lJS28uTttroXOj0vwaiL23p2a_OHw_WmWr8UFLvGRZIzH03Afq_Skvo_UKtRx8rPpTTxNUEERUMih37Ths0oPnPDxEantZFDpaxMmyYZcE2wX1NEjD_nfKl5A2nMY4s6VA34K8WlvSRZPxNWOI2KoTP8x9ZYo3-eBb8RAbA0TE0EuQ3SzW89R5Scyk9XqJwRrywRTwqnpxxpdgGAkI-xVQyltghrItqcDCwlxiU6G6HF-oxlZ6ie9qwD6VmyA9BwSwU4hrtv8Yej_zU_5ffVpt9jy_pv0ZQ0"
+  },
+  {
+   "titulo": "Quem é o condutor da lancha envolvida em acidente que matou mãe, babá e filho de goleiro Diógenes, do Santos, em Búzios",
+   "url": "http://api.cxense.com/public/widget/click/bj4WW_NfKr8yg9Kg0XiU9iwurk27GSVIVReBgXqgahNOQ-M_m8Ni64oeaq1sD9JZPGBmz_kWYPHWuYuTmugocx-pq22NVLFuST6SBwVSRMwMNdaUdjydj4FP2vVYjH5q5eR99gvLkdryw5-eRCjj9cCOaugf09QDj6t3_iI3Y8BUaqNeECUIs2Hy6K1710p8saBdVNAJo0RyTq57nSkPkXAp2I5RmG1dZ-ipT3Wht7R8ow7l4TIKYX4d5DVhdsiDG3-qKVNgwN5_msWt0MpKKcguAwHvYwpAGaivonbEWPp19J0J4kdt9-TTLTlvxQ9NJ2QcqVENl-3ku9r7VfHaYzML4WIvhPPvXtDO0tqKp5hDCC6QMDWlTL58RQ-du6mi5rHT4ERA1BX_FprfS4-7LAA17Twq2CNo6rSilfeAiUq6LFdUcSPD6awBoTwcugFxNTfagtLHhUBQgVcnsMvbI1W6YBsQrAFuFYKzfxW9auvq_0CPt6lniB6OmtNuyJB1_BhIDMTd04fz1_BnMP3sDKH5EjVzBD09WNT7twYCLU2Ea6_ujRtdNEuChqRn71o9hMhpJ7ffv5MEXR_bQgwzFtHOuQ3_W-LfYmWgGyGAhc2Y0DDYSRO9qdF5XG48Qd-ik0rczvz3YW3kJYMMs4nch_XJRm11fiQtPO3keQBcO3LZYAgQs1nsipGiXwo3t91L-T5jFBYxxhjXY48gaTZN-EpPeR7ej-15sLwq1Og-PCj2BnIPmMOZzBav0XKlCEeSnpA5GSWeWTXBnzxoqx_HZRuGNXKpn0YJmsZxB2i7kZlfAVoq9XylKIRxHTiletiCQGAJ9jM0"
+  },
+  {
+   "titulo": "Médica que atendeu família de Diógenes critica falta de estrutura local e faz alerta",
+   "url": "http://api.cxense.com/public/widget/click/gaAiwPdCBZmkZmoZwk3gMfZgUnD9YA6_62cIn2ZtQ3P04aCIjtJ8Od4_qs4wuzDJ5CTLLlekVdGImAIKUB3avEkHL0dynLX2ZirXorA_LxJ5pO9AmE4tS40IvAXZkKUisbwNTTawyn8wipbjHr3KCFPm1Bd-YLHjugUcrgcs9Ob0mLA_HhJD4E93VlZ5TUF62foqR1Qz8oQitwtYsViiDnYOFSR8loGGA_Tdjx79w9nwaOvkl0dtsU2CN0y2UlohshEU5_tgOUxSvxWvdWNP7RbVPGWV-OJ5da-E1hcLaPtk-qo9T6pHf5OO7M7KbYx1Prn55X54Wf1dxnqJ86ShWGd92M0Kk-0ySEsDmirbJPREWSZ-yTzEM1QRXjYilCOVd89FbRUTcWYqanb7l9BcOoTKIFPCLNgTMdEU95jcM-K8nHVUgjFPG7Joqm3xOpLdFe8rr94JxJuNEVXrmYwNjdR2C3f_WE2W9RihU6Dyo9a_fjhC9Zgp9319tvOkVr4990GXPImIzoj4JHCSh7u8TR4Yb9GTIPrOgVZ_d7mS3TadDOZT8k-2V_pqtIFmUvslck36w81Ri_VtCZTk5De-AwHuhEY3B4V6w813Q4JnpuWFVeAtzW-KZUUnBwtZet4flPAUDjrXmeJ4YINTMttHYJCI0tDkjcexk2YeceBw37jTBhNoGwsic8uNR3CQsLlta-sKbygFElqsNDRREN4MgzuyRjWCs1ez1X7P8j12TfMh8VotOSODKDyVMdUIpoJw3fVBxF_5bxpP11XXA_lhC1OW_knBnZg0"
+  },
+  {
+   "titulo": "De Rio a Mariah: Os nomes dos filhos de famosos que nasceram em 2026 e tentaram fugir da moda",
+   "url": "http://api.cxense.com/public/widget/click/GzK2b3bLypWkqLFk8B1zNqJd8qqTOrgu6Y-OmN1EGOtBIMutDxxEn3SL4qljyAfoI6Eo6XmzbQ07rICeBQvTbcarNdWEO_tC3iULt2zeSu-_yAohMCz-ddXz4TPunh1wNa9t6zipYUQsEy5msRyJoIVITdixq5m0hYYf1_ObhZ0F46Vro5494mvhxJiZuMZBaDb8rGFa6tXRP7og4E-5mAQN1bmoFtCvTEiLjG-9ETdwXfbAq_reSdPV-nujMSmhOjynRJ_Wxpbw-oKGC_yfdof2MTc2NQQFAnchMMO5rYISXy8_FDjUkZozm47nmp-Z50GA-h8VN81TmcsHU68DJhsnny8sF4p6TPCMZp_krWDTpMM7bStF6OBJA0ksNhsG1908ORCp_FdBuS_dV4sGhIuXFGWHFfoDcSxV77pgWMAQWYWUKwboCbHiZIVO3zQ96Ur2c_HuJwOBZAUtUo5hdlB059pC0WYkrQ5FZVSSX7y3ubhOgmn3YICtd_hxkHxCrmGOVw-zbfuPS89QHQYtQO7hHqvrZpSjxdbbhftaqRKw9-iG6A8tsJmkbZCqKV1Mw4tfnlJzgM9tJhnYjsvWixiHomCRY1tGpDP6Ype1aQlMFPQf5jGLQ2fERG3zXp2evl8jAznxIt_LeBQwEofvZD7nMZri06heWQc-akEXk0ckwXGui70OmobZjbJe_3uwCbLoC6PWW4AZEThqrQQxVnO3PwdcCWb9FPnKq1-pUDYMyzEAsIR_hDTCuE8tf0dLb85Ri2zqgg9SzIDWlAz2QrsoYegGZ9dDoXx2MS7rOvZM0"
+  },
+  {
+   "titulo": "Vai chover no réveillon do Rio? Veja a previsão do tempo para a virada",
+   "url": "http://api.cxense.com/public/widget/click/0vMmNKvxkCvxCb6o4rNT-wYooJFh7RDUElQOCAl2nSsVFT2tRavmXemKdpDaQ_-uo8nv8orKNmRdcuxfLrUbLSzLrzL3kwzTx9JJ0zEwy8-FgelW0mxdNBCdogsRyNqFThz_zsdD6o_STULuXj892H1LndrPKeX45TvRw1SudKQ8Ts7yYR9WExImLkdTu3ngoWrtD1pK4-77UjB65IrxrOAs0dHungBs93ReSfAtjaqTDO--Y9lKaHVlU7zfMrKGrWwMdI08WDM3bF87b-LQq-ZhlSWi4ME4wi1kzixKDEpiWT6I0zFK9VMEaMbfR_vpiBSciruce3FnolnGDgfw1qDTSP3OAmrYMpipt8R7JgJuPbyVAzmeKk8qgrSGrI7i0vq0MHygK5IRleJ3ljvpbtaDR8w9F9nHphIcFjJrCorqUOQQW81T3GU79SXEIJRad2QJblW7HFvf3sCU27OXgMOJ_FHu3S5MFz2idNw2mg_UJN94Ll74tReBFMtqexeyCqY0Me05BQnfcj1lkoJyJlCoUkzR29hmZiNKB-WlK2bqgtZqdFh0QKPWFClqoFqRaPHMQVPIrwRdUIffXbpCtOsUges0zvp_qk0KZNPRJwiZSfQzEUSAAxwqCIkvBUvN9xl1JNRpXD17Hus8GthHohSg8p6ApgVTzarV6LpGlCTgV7b-ZNB3bk6TYcd6l9jpC0_5soZcP7t78glz29obhYVrLsBs2atdFJRQLGL0sZUyhVcbzDyNgYS6hFANVNeOxO2f3w1TrSB90"
+  },
+  {
+   "titulo": "Vídeo gravado por mãe de Diógenes mostra goleiro nadando com colete horas antes de acidente com lancha em Búzios",
+   "url": "http://api.cxense.com/public/widget/click/-0UeSK_ODvajiVXEQjcQe4yUC6lx-A4jnHiVACvs-rzokgrh3irNcb0Mqn52mHVFQozSewjyPZk7pqutW1-iKbzZ286Ez4snLmxnxPFYPeigydGmee9jheieeTkp7Ap-cSNqn2XQYbWe0B3NRZ9m9iZJsnX_m0E96OiSyv-PyOR0qlwqIR7w4I6FnAzPMJ4m3anbgOfC4ctJlcJVd7nZdJC9u7zsnjUs1260NawVDjwLqmAfeXWb7t7ZKa0w8_jef1ggc1pI5Uuq5rNKacQIUuZ8M6vFs2JQLYfzhnxqPUYcD9eRMp7bYzhfEAJNPvBpOgeJP8hmkvL33m6HnWd0DbvoQphF0b9gYuBRPUXnz3S51AwVnaHfwspfj_G1ezkdB6xk1A33BBSZLTvLc97LEuH5-_qFnZFeiNFbmAm_nbqNc1LUH4r0Z0y7cqVAmC-ZgvC-__ag09EyeP4mCCNxJxPrGr0KKfkVne2u4_LU7F8Rkj4GKysWG5lgzqDZd4sbyZ4ucJDoNYZ8bWMSABjY48gHPQA0hIAdKZzmHIybZKgUOm2huDq9vrrNwJZkoMlCMuZqBHbnycfGc2TtLyNpk7ITqbRxSdADTTv4VkfGv9xlWxWYyxvlFDJMQ9Eow1UA8aG01Q4kwQFno28vk-hS6phCdVJGVDtBqMmxRIW78OoWS7WYALRaDb5mFlNVp09XZqlRkd4RInY_yOCGw6lUrbTcfZWtRSedC1RGatlL85eenOYHY_Y3ZUNR6Xx7nFMeWTnSXegk7rcv9Z1DYgCGbY-fB07dkN8kTVKPoS1kWc15IMUJs8NHc6WhPpSiEG2Kokw0"
+  },
+  {
+   "titulo": "Confira os horários dos shows de réveillon nos palcos de Copacabana e Flamengo",
+   "url": "http://api.cxense.com/public/widget/click/nBpo4wZLhktIgo3wpZzdsCMJEdGWsG88Mayc3HhhTklpGOk5RuAuFLZl1r0rxn735GujEmXqDdEuILfTF5kiew_7uEqDVtCB2IPewDSPg_Lnx6i8bt2haIYHpWsbYN2AUrgF62TWGqsI5afzA4cbzNHoxU4LGroq0tocsGuBpT2sVl6uVuUtS_g-Id0rOoJjQYLnpzTwHHLa5L94_-yOnRJPxBrrm7R-RUbl--hQ2N7BLa412lbmOyGA9ijxW4Yi49lyAlpdlUSZUu-8Pv7PkNVLCTW2HIDMfK42kz3pbOJU07_UAt50Y6yvlN9TkyYGhIYDEN_kS_CZVNwL02IzYIWN-oYIR_wjEwHdLgIMYIZxnN73VrVAipgGe18qW5MBVoE25ohtNb7BWjVJs94y0qtX1MEWhYPa2oW4w77czO0CYqDJmjIApBOTBieQpslyX__kH7YvVqGJXDwsq9E2vC_kHMn7JfZmECMgE44WDOAomfO69X-u0OicgNWC5TYMnbFKQzEw2XnRji9jFRsgXrdsWchUBC-LHphQn-_J4hWiuYFXjMztrMr6g2GWVPAZ15JLETux_Yn-MAIC_2185BJtFF4yAO36Mfr8wl_ojHA0vGZT1-R_tLe7rZA0H5tB3ARq-l0vM-fMRwF_Imfh07gmdik7ac-Y39-CcSSmQ0fZRf7k776oL7l7XzWB7uI6CLPn7VtS6NjbFcEgR8lXGQEjsG-JZ-tu_8eX1o6-pEYMmh02pnOlLamG7-seZPCncbmJVKjTV5snXcHNU8furwwr0"
+  },
+  {
+   "titulo": "Lula deixa aliados sem espaço na Esplanada e diz que quer aproveitar nomes em outras funções",
+   "url": "http://api.cxense.com/public/widget/click/4fNK3nU4fBBI7IOoQzcvvYxY1eVpuolxHvCpY1GGC0RZH8NOmbYYlEtmJm8OJrfrYgTzex-tJxuc8bol2a4bEfWoPyH6x6pT5sJutrleiVNkjFKCBInQRpR1ZXmmqx95eQyI_Nz9srQz5hXdVwcVKYjTEJhzP625BCHpc1E32yXqHjNSVT0A9Y9bV16kTDk_8LJUQXCDVlvTyn7703Y0vEKTVrPg9-aHwmXAB873rtvehivlBAGJWeBll73j4z-sfIvb2UHyFtr54pP5lAx8CmDZ0fx9wOAMFuYWmvjADyx5X-9h6NCxdIplHuiRv31-E5PZQ3JQ2Z9C8cxI86Cx8OQv-sSqnTh_-5NnA_0zCSKxRA-d3mrAn7YbdJ1O9h70KEUKRZYvx-QAQo-slbUa9m4HIkad46QV_SeyZrlgVR3lEbZFmaa9BwKhXwp1didGSim8SI0MYIR0V2aRog9dwPeEBEHrnrPBR3gVn7_fc4_ZnBvXEpa17Ta1URyQGFghJu7OH7jHzp0Upc-lN77HfxujbcL_65x75hw_M4pyq_nQ_8oANWq7ukx-jsAOdWVTatwRC_QIW8G5X3CqIz0J3hBtfsn6vwWJ-1QAMB-9vpfX5_2OMFsl5gR38pKkacLlQTqd84GvSe3PJiYs7srQzV2dahjsS9s55ZVFoNgk7pCCnKipPKKEXKeVM2MGUaPYjHZwccMUzeWLX9HdTyviMSR-tjxHJ2zf5rF0tiFToasDFFi290svUvGGoraGaWdt-hg-bl6Fem80zH_6bp99guwTMCx_XfrLJOubWN0KNuxDTAdZYQ0"
+  },
+  {
+   "titulo": "Marcelo Cinelli de Paula Freitas é o novo Procurador Geral do Estado",
+   "url": "http://api.cxense.com/public/widget/click/ULxHmqhbEPYLne90H2DobRlNf9DTFud1OyS7oOAAi8nDFGfhxy--pP2BbPkaZRRzP974_tdH3qTu3OeHYrMcTZzmKK7AZqHkyTweeA9wyAKcEeU2eDo9HqyYMtoL0he3-ESNmbTgvbY0ljroVkHxmQcD9g77bFPioquW-oYQ57DAyZe0fJoyL7KmpG4E5mcbIQolGLByfemXRW8cH0_RTB_Uwr5t5X2aUxifU0ITQTjDGf0eAjQHcXXvQvC7GwEb0OGTzGtKC_3hZ0LB1zFYx5F6LOiP6ZO0exUSWbivEwg0qCBZBgYq8Z_40RZyKE363BfCtWtDlWLQ9FpJiy2DFiA-hN4B_3GQb1N-JIrJYngvTrXPDZ3wWSqXs7i3Ff6KEli_8EE9s7UKVJRE4MFXDMzzvmZmC0iIl3PDaiUxvm5yIcN2KNvfzLFX9cl1tSL3Yqh67ajq_oudAb693dR3SaYnr6jCoX_psSEXWoNUK1VGKsXDAAUy7gPrjiM0xlcXdhdP9bfdRW_OqwwBUktHFJI78M9ipI1qKOdc8dvhlHBny1apNt0CK83N3Ms2oypNpBghsJP-r0z0zuiAyIF1eA29TiAItWf_w4tyG56ZphqXX-fOpmShVrmuYsXRQFJftVLfwkX5fJPbJJ01_Z4R5m3wXnLpNDzqXP7yEOFYkDgADltcesXWC3pCBjr_PsNVnpL1yqyaUMJg4vaKgeakJGHOxIQm-gmLXdzFKp_PSs3Ong7eza4McfMQ8TxQhtRcs1dT2tofiy3OBMfu_t1r0"
+  },
+  {
+   "titulo": "Aneel cobra da Light explicações urgentes sobre falta de luz no Rio",
+   "url": "http://api.cxense.com/public/widget/click/C9D3bKAS6Df70t1XEAJRGLZqWLz8xH-ry22tLMtySW77MBWkKYS5syWtQB6IHM2H2bKi_Jrao7w9CNcf-oYyFPma1bFMf4U5jzZmVcFs-dyhd_91VTZGH08RZYRKnoRr9d0bLgrTuofRmMlTfu0IYAkqlENLXySxhvgrb0JEZFJKVfVwlUt65idvhSXH3btC04GSKXbUiRMYuwM6T7WMsiKdKismXSuMpg1PzTSHXLcWo-b-eIBXhNFVho5yeO4ycx3HOCFvz4llCowPx4coPGYhzORV1VWTMiLW-TC4og2dUo-sdYoZ79tBifAwq-o0R9ldKNTNKcumhGjQcIqiub91ZMJSpegBoH75lN9NjCgDrHgnHKRO0l04TS6gbvnCoYViDGoB-IkljRQNVhSQlJbFPjmne3nRkyYdgdM0f1HBqArDMe8iNynDSTWeSmab-Av3RNLk8hm-x5TiaN8B2igLV3SideuDrLziUsB50eI10ggmlBA2XwQ-jPc9_0akcM9yFRLJscXgAMBjhxXPX_WfU3mGs6JNRhL8vKpRxUCVgy9T7Rww9CtWWWrdIm1lo-TAPykVUxm0lMRWBAJ9VSzrNHdc2czgr1OrrShBKB6WN2ar1TI9moDGjC197bElkTH66gZctOC3kVKL-N5WbYIt4cTHJqEGF-8KS_sZ68bUA3FqXfGpF_DKnaPSWr9LBbXG9aan8bk07So6CES1JodnHe049BXMa2mVg1izigIiRnVRyrdGc-TLNFTF56bINIkV5Uk0"
+  },
+  {
+   "titulo": "Decisão de Moraes sobre Bolsonaro tem respaldo na Lei da Dosimetria, mas há caminhos para a defesa contestar, avaliam juristas",
+   "url": "http://api.cxense.com/public/widget/click/3zvX1cHkZJAwTdB2Wo5v2Kc52UI-qtXLb5L3DSpUr_ao0MRcnmsYnivvU98QaThysA7pJXedt3bDGfivbRUKesfCxjcPOH5cYIT8UKTFOdinJ4OgKqcb_jQghoRIpMEJy5TIeI2GxEZgHrwln-RO4lDznRwlom8XEadABQd4IQGwLGu4OaGXueHRltfyfHN77RO5EHDrx94_h91_Wdii-HpSK55ADU72wAvmRhUq_K1TCX12RaBVn6p0tZnsPNnIQCSk0ndd-Xcnjp_k2DzErNgFDB49sOHmLmCREfT324f9b1ULHrZhpK2PTppM1_vseUOhPDagcOENxfo0fIrpA98KLkL_zt49LoOUMGDLzANQs2WA42Zn4bBuHX74EBI8gJ5S4sw9Vv37afa8kFD9I7f39gfoqCeqOuzvGLFcZerzG-zP4PGa4xLfkgMC7j_RAFGOieljvysu3PgvMVRSMXchIw80LyX8-Wpyv9KPANBWx_N5twJjOxSYifMvMW-LEltKQWDyiWM29qTMLUKItjG_B-LUZEmYVNDM-IvsAP61OdPBpxV_AZILIynPLhJ1L0Ac5lsizhE15B9hzNIaZg_x26djvsg5iULhiezhVPZi4q-4S0KncTFvPWGXBgVeP5pyYwCGMnLaEm7dnii_HNlJHMyZsg9a_udrlGBy_cy9DFtFOYCWGn6dA1fA1tDyGv5OUejILM5KWa80vsoyKHjjbQMn2zNV5IVR1pqBRlCDuc2xei4MiHoB8IHMYJaHER0cu1P4T0UxgO5kQ3cSJ1KnwJyUbEVpgmTXIT-eDOLz6Z3bt0b58721TzYhfC2wShDJYtzq3julpC3YlS79yt9_JA0"
+  },
+  {
+   "titulo": "Apagão no Rio: dono do Grupo Belmonte perde R$ 1,5 milhão",
+   "url": "http://api.cxense.com/public/widget/click/Yc_vhee8NrzXqNwcs0RPWo1cIXkUXASBxakrpW4TYMSgb1ZvODR_ptFf-AfszHglkeSJuPWudPbaM_OsOSztqw7dHUCxdgixIGLUQiJEMnRTNOS7XRq3t7p-PFOZN44e02H_5oFpmNRKv_foeCi8aDnCpXG4-te-Mx2tYo7Wmvc33g4ZETlgvMpfqkiWy-UJZ1wYaHTg6r50_BkEWoDoeB6X6EdmSvlewxq2n7MxlffokTs-lk2azpGcEK3qhT_Ct1nf8KuFIKci_6RfAb1Dw_NhTvUQcA0afOy-lqfPf4IKNjoWK0KgfkR5yky3tO3PWprTM2XRM4W_61ppUsD9wHKf_Zi2MLGnqLvcWCwKa3_QW24umck58qTxA6qUAsBrOiZWthhFzPRPz0AAyUu_qkvF7wTj3QEQRpN-zutmjnM-gzL1Ys_lHXEPtgUiYAKojh2Y8ouADdncvSxhUDtW8t9mtl1fcoMQbWlLCtlUrALbT2DqF5o3KNOhpPEzoJKVlh-fEh2MTzfq19o4GIVcqoKXUY0x7SiqRZrJJZYa_ACIVu4VBXguVHJI181WfBTUMUNMwArP7HNeCv277CbQlp3bYkrmQkgU-mJ8gpXykmfYS04TDpaVR6BSBPIKbmIvmVf6W8WMoc4ZAdSovRoKn2Hb-W9kPSx1EaNa_8GpKDasgAvpGoSM1zmppn3CbrSCKzGaAgFaxuntPI_6tm-cf6REHy0Dxpry-NQlkGIzVJv1_s6rrX3ekTtyyku_h07pGKi4DJCI0"
+  },
+  {
+   "titulo": "Governo do Rio repassa quase R$ 900 milhões para os 92 municípios fluminenses",
+   "url": "http://api.cxense.com/public/widget/click/h1B7Mgbe-GWSWtJrOHTHAHfwCKSgK-wRh4WVGLnGmLFZT-Vh3HD5QR9P53FCLqtvPNZg_EkwkgnZJGTUAN1zWlooZSIKkyyiksjDR8N8GPLQfajNGzINTsDPge5koVFInpgBUx26Z3XsCEHekjzKDvDxZd7JPJMVFiCJQN-vxrZk2crR8SjK-KYDEDugYXJh9Bgo4oLFjxAam3q17jX4z31AqGHzfDJmx0OcNesOvvZkAGno4JL7dZLVqlY-6QjNpz-Wg7--XgxLEO_hEFEjfenuyvItmEd1lJgluAXzrKAV_YydjfoGDzfg8CLHOP7jxTCz-Opa-W6cymmaHLAQUJwhkKM9CuyvE8HLKIB5njhU0W_a5AXgQknopTaclDtdsI7wQONq3XSeIkfhqrx-M872lWZqqUhj_v5erYfLglJNX3yRxqs3bPeGbFB6F08YgrO0lNxIdrlFB4KNNVR1ejvoyMRSOjqaS-4nX2KwIPPYmYUzQZt2GIjc7IiA1ETCGWZqWOjqtIEIyCKvUA0Ng8Uro-VqlVjkNsWspknoLNs8oCFoDUq1Tfkq-Jcj-k-BUz06R5hcyIE7tmmPKemv2258H3vH7w06P5V8-2gHMIfAzi9wbyR_xXPNbpKvWkkRRCRiCiVleti0pVTSYcoYYwAC6SE_UtESP8vjpDbfiXhhSLHV2W4MC6OWY4NuETJtoDWep7RuFs1KzU_QAGVorU24HMZBYxEY51PPWXFJ4yie1-21c4EMQHnunV5w37sYeOlsQxw6ao_xhM8l82UfYAGDMKysmDT9bA0"
+  },
+  {
+   "titulo": "Justiça dá prazo para governo de SP explicar 84 mortes em operações na Baixada Santista",
+   "url": "http://api.cxense.com/public/widget/click/iGNeGMMthXepVf05ltTk2qUcf76J0JFaxJonm95Gl6CFkmPciLAwKf446dTRwvOeE5Ysq1eTmzLZCj3CvQrgTlErDrsoUktlCp7rrK9lawx161hN4dGVyDvvp8q68607HsGIOCaGZkF8E4cgghXgfqAsU370TuOHZN_Ry0W7HHiRoXS4AMf1-qXqhG7j0LiwdjP9XVrZyoFV_SpDqz0x9FIgPeByBUhFvDVNFjNvpJKI_ZetKR4oR4LEt2nbA8wYM8tzNreclicFiFVYtOtwJNmtTUrjA40NrrABIInvdmaIBarVKhTT5-GcYATjqXpQiR5ZXOqFmLgWWPdIaZyAXDB0XQgR1vPu5CY-GWuScagKq42A3CUYrgirWFpoaWLmsVKj5qaChb8QHZSURMUlSxjf0o5FmkLyQkjllcd3RoMFPmgT6FFXvBnkTtZ4h0gn6zoWUuJh9H69-9FeQlKQtyaEUG9wh0v3vHTMOBJ270oqDtwt97q8BCQ-LmhPA7Z6y3BtU3fbzQrcstT-stOcecRfHSpM21dl-KpA6dY94agA42lInwCV6B55YAzfL2JE2nwj2A1pBoT0hiNszBhCeHauDIeVV6YKwh7axV-QXg6S_8LkfCy5X6wwJ-sa793jtTutePoavokEqkqCr7b-Q2Si0jg7JhF8g_CSFrYr7QaxgA7J4QiSPFONSRL1NRLUeg9W9zPIjpHSQVKWxn7o6buNeMi8egeVdD-iahPzc56dQWt1w9cyY3vZQUHGOZDX6YXuGPme-_fQzhSOizvQR8TMRGjfxNdk8aWZj3UUHGNFHw0"
+  },
+  {
+   "titulo": "Hugo Motta aciona Ministério da Justiça e pede escolta policial para Anielle Franco e familiares",
+   "url": "http://api.cxense.com/public/widget/click/Nkj0c6P0d5Bs8t7m0yVcHGwR3EchBHAr2apP-nyZBG516ngmrzbYczJokvkY6PxiEf0CMrJX6F5vXTLabfcSBxLYMnrdIQ4ajFvFHJY6Hv4GYRvQeUr6X1I9aKj4OCoalvDrWnX0yA2HfALlV1SIyB0GRO1mGs-RE43cBBzMOCyx7k_ekAlx6iPwhNQ0R7e9y4_jOshP-5QTOo9xKZWEeXGiJR2bP83txkxweFT_sPnCNxFSQZCfiO8F18-6Ok3EsQp7PHzKouvk0VhcmD63HHjf9wA6TjT8IX7asmZyRNw27up-SBfV9SlH4VLCswzBf-r8DUV7TEd6k4Y1VdKUoO2VY6TyGs4yIdfhi1yxmUesjTbpQI0QG8YjXTbijOWkfKUcjBdmPxnMwo4_fM-UMNosDtJe7POfNuaEVR-aB9N1X0wT3pjpea5_e_ksmC6Gzmju1Sa0V3-_qSRJqsOzOYEy56-aad8Oj-w94oYFWCybvHMCsal_mpPFRiq_QluVYFcnXqusQlatJVy7YBRac1cYdVe2XxSGuISQy70HQJ_t8fbkh_Gzu6N_eWSlywc4geApdM8L1N6DfilfpYNrUk7MJaLBqptCGxIrNzHkRFwCQKjkFYO6QdAhnTJu6bi08OonAGiey8WPMhS8GcO3TcVLwtO_yTjORXXe5WJFlDUrGiY4MxtPK5igCXZ1V9vAxbAiWup4sGgRUimWIYoE4OwTVAp9MwN7V16V-gLuNM4krbNqvWos5LuIA8wk84L_wXthjHUlomXFYiUSkjsykQHjImXWEkLTOOQPcI2DYBxNT5iZwmd2jOUWzw0"
+  },
+  {
+   "titulo": "Réveillon em Copacabana: os melhores pontos da praia para ver os fogos e o show de drones",
+   "url": "http://api.cxense.com/public/widget/click/zu72jWPt-u-1REUQuedfF_LnsYwzAbGv1B3yXsJrG0AFJR2G4EuLGUULYf6wJNqz6o5OqHusDm-RjS3d29AwrTpyIZjcnPWrads56ebMpgilfS4McOOMsKHDw8W9LD--X6fBqjjgkdRmnEgT6Jf7HviRJpso9juPhrf4jT1jh8hP46K8gRgB8sa7dcdYs5SBbQu5oWKtbDLNg4FUplfoJVoDx6uaquU6Zqa8nHWrCvsIdivPAJ-83I--Wc-QVrYtwxoJ2JJBMvrAYODDukbVcO4aPdioOE_xDhs-k25mYHOZSjoWLKxWylcQLTsRhW-VPasCk5HkpNSI-_X0eNDppNyV6DCY1ZjsrhBTVf3deVdnqrQ3Xncnab1mCeJvx3riNoXpnDpCq6BwenhR69fPA8_grAUBgpldA_uevRJyIMBRTEEmwLmPJ1h4JfP7ahgvNBg-8mN_zy_1n7HmbjPrULLjZoO9sr1By--uSqqbGSM1FuM0EPcRf-Fm6u4TiD7PAur0mFOMHGNOoAWT3sKnX6rtQBqvtHvmWhAPM5r960wN1W4flWHUyeGwRbL4QzyQXVHjTUwHX759-jOzNJUkiC99VYQdSq03fCywG3Ofw1COM86zBQHdMg8Id_tcNyrVmbe0oLLkmO_lS8_hHtzJDoqd0IU_9dXWcY9WrhhQkheTLyPAGBhR4j4Uf-DQ5nRPw2gl8reeSlkBt_hqPxYi2iPvAZlsexT2UJndGNS4HoeMXHFjyBqCSX-igum9u0ZycKxWbgSGTChv7Fy3FhfRQn7sFAXZ6kEk4sM4-g0"
+  },
+  {
+   "titulo": "Onde passar o Réveillon de graça no Rio: veja a programação por bairro",
+   "url": "http://api.cxense.com/public/widget/click/Uq4-J2VGIcwv7iWCJ9FO9qyYhjuaI4sbrJc82dORI5GcAzAV6KvWoB-uEaVdTp_lD9CZxzjNq9eBtGHwp-ZR4iVPr1DhJRnfvPEHP1YrqL7NbRwvYzYP1xy4zYOUay8CHRkcfLn4d3inFXuW6z5yrx-uwNpLicThvuhx-tJUjgn0aofb4EK9pFZW-xnB2qG4x-yovOiib-hYAR1d2QkoR3Nbr_q0-UceSi4CbGz4ClJYMeygX6Ker2-ODNpjpGoZz13_9Ipxj2BlUtq8yVc4zzI6NVVI2tyZuIQ8x05mLAoNqsdY3yIFMdcOIUlylTKxg5K8mNrQKFmTT2bbG8xYj0UrepRqMJqg7gWLxarKZd8RGg_UmTzaTlr_daHPkOXcjMLs4RnJlcAyv1p0MISJNYyPQPgxAlnJ-cQO6eqevA9ccFLTSb6rqrmGEnXJcIOyl1nUjlAsT_C3r5J1zI3kzz-ODpFbiLNIo3JBsUD7dulnK-XRBUoHDrWPKs3YWwDhvpkYXXe4znkYjDIONtr8H_Sl8PWR6Q7wgMaXUuum52xV5_udAsUkFt_rocK_gjvYxU1j_gSAQ659xWf7VwulXfF02ddPMgvsQd5-1m0bHE922mVDRR_Vfg30VCUzGky1qVoEjtOr-AFa4TcLlR4-B_GypItdTUrkaZZYurzY-s1wXvjA62XSGA9IGwirEQsOl-xkgR-MjmBH9bTe46HFb4oLkYgFuSl-RuUuWFJ8_wwrk2qffkfazYR6GJUvXq5UN7-5mux_HFMg0"
+  },
+  {
+   "titulo": "Réveillon em Copacabana: saiba quais ruas serão fechadas e até que horas será possível chegar de carro",
+   "url": "http://api.cxense.com/public/widget/click/PW-k5zeNEz4XM2wVKMvwn17TdxrYS8-CbdUO8qtZfRTNGyF_sWrZcOT_lbCNgTDkfdswW-lbfFVpOmlOGa4Z-rLnVM2OxwdZ44X-5_a8eV26fP66DEIhn0ruWUCm2VPBS3cD_zQh8tqx8NulV3WB0pPYb2sdkES0go-E8RtLmuMsU7vX4qkPICD5AV3_kZSYLoJvgZPweBUdlWP4RwKlEFdYWRubl14v1cjN77YDDeK57xmQShczEKV5ojN8qxRCElwi3gLhsIP-5ZucWEpY1vLpqdVy7c01soAPe2Ue9s7J5bbMiOHWCp3EnsHhAIdEJRQLFZzvHEcrpePaS3iab3J5ZN_f9HBnb1JEmxqJd2Do9coK_5KdwTOtCNwwEAylwOJKrzoHeiMwDEjg2fcBAaLqb9fFJesew-7pKRDKahgjp5srUSK_kYawBLNdMj_lawMDdDw_QFUHomogW6bNjQkdWD79DBx383sJvuCjLNC-Q8PUC-S4PuGxLVc_M_7URMeP8EnWvAGYIv-AnohQhccgczBC3fRB_j4yhA5Bj-Uf4Y-x5Hq9C1pqD5OtGMqa5bDST9qC9KUw69nMTG9y2fJoTw1YAnXZmxt8KUS7-nGhYI2gjU1B7EwrLH_iQk5WJ2_RyIuMKznDdOEPQbzp5IHwcKOmLRYPuFAtad8WWz2j1Dw8KORlgFi9B_pgzWZcHxRxW9FXOroaIUzT-vxTaRs-ESNvXiVg1BNHHsU4M6JwfJVFIrwxTIhFfgE1cSZq6WFjoMSfWTCaNfJ4JXfDF0Z3fxQihzkcu9kVruVtmeYeargUQNVzwRA0"
+  },
+  {
+   "titulo": "Marina rebate Lula e diz que não está 'cansada' de lutar pela causa ambiental",
+   "url": "http://api.cxense.com/public/widget/click/OMtbWmvBdlND3jPAsu9Bzj3Pre7dhuOfKMfUP_vwLrWfU6N67VvoT6_bsznzEpfyCjs9BJiXwN1VqQL48tnNIIVVR7Xs4moy1vyB6x8-j6-2nrXaowQhIpGj3q-3OnsRhOht0_o663MFvr2IEZHpP4rIPJjNHnxFF-wPY4rx4YeWGBPXZ-7Xek5VQsrapNGzFnjEHWuk7Q8nvmUsC2nkrypLN_5FCX2HUReh_aEBm8EFNUZ_1JTJn1pC3HCNATODnVO6tDybUGA3XELdkhFbtluQqNmvJbBH7Rv-Wk4pNgZoXGfKSm4Us6343qHP40M4gFOjKIsISSockexleOHZ66OLiLwSjlQ6xtHouDsLGFDr2eTmunLtUxfWJve-Ev6MtTlBkHnPHN5JJYr036Uuzhs7VFsDWPk4sY4Udc8hZS33arT5Dp25fWgroIcr-gYv8rzQEZOXdMOswMn7aDCx_bnKENtelgf6wAfawCYpHsMpFZQRSuQzsBM2oJccrVlgWtDAU1NAnAsrxQTYHZLub88jcZA1YMXDMtchupsMbCwWluEMIAMNJ-1DTtSRVZd3zH7sw2I_jlxh8wTWu4PMiMqlEDKCkR_uDtDH7onPufBU6ZEo58576Ah73CYgzVoWkTq80297qXUktaVnc6vK7J1--JZ8u3FWEkrf1HgmHx5MRp5u-oeqTFmk-UsBYDN0PPeH8zSPBJ5DH5fRo2hxu6ynX17cFymkkvt7HW2ERyvSvHmOc2hYHWCaAj4I5-3v4Sm0_7Dg2CfYqxhrxyR-5xtN0"
+  },
+  {
+   "titulo": "Energia volta no Leme, mas pelo menos 73 bairros ainda seguem sem luz nos últimos dias do ano",
+   "url": "http://api.cxense.com/public/widget/click/V7r6bettMe4shTBcN23BQ78Tt9beOtGzRWeum5JiHEs7xbvtsI40Ahy49u-DcmxSHldxe7y289A1P78e0fCKV5iXA5BJMJZVMDLvlwsMEvh0tRjhdXZupcrP3czw1HQvdVC2BAm249w0Dik0-GFEyK-JJOKgr9F8Tri-nONnunyZ23QbTsS9OBqyjcDTa1Q77_sUSa9ErTkmTpsmzpvjxBxCm4JSstu1FB7Egwvm1Kn1RVbUumWJOG4GL3aV8P1bNnm16d-t_c7N01Y710HJbnnOdznYJ1GxcKQrRvz_KWezrbgV59zRxX6RmxlI64PojyLzjQxvnyTw482AUTa4rF-8vhXehXYKkoTCi0RD-il3_q5jlvvOqZcWhyWYPFHwbO4rZRaDOS5q75d-rNq1h0zSCorPzCBXrO82ag36VukC1G5XeFnqxtbRznFVI7wowxOBNy8Mmxk5OvfOD0ftE2vvmhD8FEuKGLwFaP8ZbO5bKlDSIcwIdBvSoZ0cD79XJsAKniVnUCaiIZ5p4qScbDlXdAU0Pjpw2RpFfCqM6mf3mL-vnIy0QUQeZgOzkOFxHTK2gEJqQme6yAUjcw3AHj-9Ys-Igx7NhgOiaxNQZhx56AK9ijnzLoJefPpq2--ivs5A9yXnbv3uo1awCKiGKxl388TctfcFxuppdLbe7ZtI8oAXhNezUc75MYt6OiL8hWnSjZm0WiZmb5EMaKynosuP0y_E6saSVhF1gsj_CjtXuKqrRRsQsDCULU_o6UV0n7G_ARVF6dO86MpAkufSFIOZTdY_e_p0xRCKXMqj0"
+  },
+  {
+   "titulo": "Réveillon 2027: confira os horários dos shows e queima de fogos, além da localização dos palcos",
+   "url": "http://api.cxense.com/public/widget/click/lecnQfwsjE7RqEwXOIVtkUZw38bzQDYNKeX2SW179TfYpXQwd_zATJ7KKQVZH8bAZFM_puPt2pLt8KoSPFdXuzVD2npABuGPUuXEAvtCdc5J7X7KTn8pVEFZwkJEUmOsyCRWAWBA2xtT8WoOhj1FulDHHuw49pauvoWFFgykRl3jr0sh7C-HKJpGZ37juHrZyqykn9Uk2hzPIDBwbOtujdFfC1j002uYE-7_6t4Zd10N_3_cz7YdwwzvcV3Kz93kc0um49fSXdQU9WBxTyZQXzg69HC7sBCuoMpxYO-tCxs5YWHzmitoVm996SOkWx3HaIVKNwGwGowgKmDCA4Bozfr1nlZ59YkKWQyyuEox4HlCXg6cX3KnA-PM9F7XDB60B0d44z032w9JzsxBy_AoSWubxmMkQrZiuqD2S5QvHom0BPuDKlRERxTagfwOMYtbEwZpQt_o0Rm6H9rg7fglqAj3j35gycaXF19qq2AU9-NyCXW6j5CGe7abWYo7EzQAlDdI_xI0R6laPlwD3U4j9Ik_lhsVK3zQRTiSnNFs623Wpow08EWkK_-9tddu0JyWyTf4WxavEF84CzKC0Y7oXGM_9Ty0vml7_c8Hiix-5fjHe8jT3zHo0K4Zd_n2GM8sEDyeWWwuwdUaZ5IsZsuaileoVFKeTTvqauAM8UShPWwy9xB0YaFYDRqTnY2VRL00AmCt13bTB4HTacyJmNnWl55_U7WNYavIXSgn4BPL38C-Fa2Fa-cqx_Taws_kqJoGBZ0T3Tu8sxE8b9QI2v75bKJgIKbn9jP4Cyfl2UB1lbqK0"
+  },
+  {
+   "titulo": "O que fazer no Rio no primeiro dia de 2027: veja o que abre e onde passear",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/o-que-fazer-no-rio-no-primeiro-dia-de-2027-veja-o-que-abre-e-onde-passear.ghtml"
+  },
+  {
+   "titulo": "Autor do Praça Onze Maravilha propõe um Rio com menos asfalto e mais árvores em meio à onda de calor",
+   "url": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/autor-do-praca-onze-maravilha-propoe-um-rio-com-menos-asfalto-e-mais-arvores-em-meio-a-onda-de-calor.ghtml"
+  },
+  {
+   "titulo": "Médica que atendeu família de Diógenes critica falta de estrutura local e faz alerta",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/medica-que-atendeu-familia-de-diogenes-critica-falta-de-estrutura-local-e-faz-alerta.ghtml"
+  },
+  {
+   "titulo": "Vai chover no réveillon do Rio? Veja a previsão do tempo para a virada",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/vai-chover-no-reveillon-do-rio-veja-a-previsao-do-tempo-para-a-virada.ghtml"
+  },
+  {
+   "titulo": "Governo do Rio repassa quase R$ 900 milhões para os 92 municípios fluminenses",
+   "url": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/governo-do-rio-repassa-quase-r-900-milhoes-para-os-92-municipios-fluminenses.ghtml"
+  },
+  {
+   "titulo": "Confira os horários dos shows de réveillon nos palcos de Copacabana e Flamengo",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/confira-os-horarios-dos-shows-de-reveillon-nos-palcos-de-copacabana-e-flamengo.ghtml"
+  },
+  {
+   "titulo": "Réveillon em Copacabana: os melhores pontos da praia para ver os fogos e o show de drones",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/reveillon-em-copacabana-os-melhores-pontos-da-praia-para-ver-os-fogos-e-o-show-de-drones.ghtml"
+  },
+  {
+   "titulo": "Onde passar o Réveillon de graça no Rio: veja a programação por bairro",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/onde-passar-o-reveillon-de-graca-no-rio-veja-a-programacao-por-bairro.ghtml"
+  },
+  {
+   "titulo": "Réveillon em Copacabana: saiba quais ruas serão fechadas e até que horas será possível chegar de carro",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/reveillon-em-copacabana-saiba-quais-ruas-serao-fechadas-e-ate-que-horas-sera-possivel-chegar-de-carro.ghtml"
+  },
+  {
+   "titulo": "Réveillon 2027: confira os horários dos shows e queima de fogos, além da localização dos palcos",
+   "url": "https://oglobo.globo.com/rio/noticia/2026/12/31/reveillon-2027-confira-os-horarios-dos-shows-e-queima-de-fogos-alem-da-localizacao-dos-palcos.ghtml"
   },
   {
    "titulo": "Uma imersão nas mais curiosas passagens históricas com o Rio como cenário",
