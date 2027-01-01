@@ -1,0 +1,41 @@
+{
+ "data": "2026-12-31",
+ "id": 1021,
+ "extra": true,
+ "cadernos": [
+  {
+   "descricao": "Diário do Executivo",
+   "secoes": [
+    {
+     "descricao": "Leis e Decretos",
+     "ordem": 1
+    },
+    {
+     "descricao": "Editais e Avisos",
+     "ordem": 999
+    }
+   ]
+  }
+ ],
+ "chaves_resposta": [
+  "anoEdicao",
+  "ativo",
+  "cadernoPrincipal",
+  "cadernosPublicados",
+  "dataAtualizacao",
+  "dataCriacao",
+  "dataHoraPublicacao",
+  "dataPublicacao",
+  "extra",
+  "id",
+  "numeroEdicao"
+ ],
+ "sistema": "novo (api/v1/Edicao)",
+ "id_edicao": 1008,
+ "ano_edicao": 134,
+ "numero_edicao": 252,
+ "paginas": 3,
+ "data_validada_no_pdf": [
+  "2026-12-31"
+ ]
+}
