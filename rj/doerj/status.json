@@ -1,7 +1,12 @@
 {
- "coletado_em_utc": "2026-12-31T18:19:54",
- "hoje": "2026-12-31",
+ "coletado_em_utc": "2027-01-01T10:28:03",
+ "hoje": "2027-01-01",
  "cadernos": [
+  {
+   "dia": "2027-01-01",
+   "caderno": null,
+   "nota": "sem cadernos listados"
+  },
   {
    "dia": "2026-12-31",
    "caderno": null,
